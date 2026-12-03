@@ -1,0 +1,613 @@
+schema_version: short_drama_ir_v2
+episode_meta:
+  episode_id: EP01
+  episode_num: 1
+  title: 狼王归来擂台破锤
+  duration_sec: 239.07
+  recap_overlap_sec: 0.0
+  pacing_pattern: 开篇高能揭开身份悬念，中段立住男女主强强人设，末尾通过实力打脸与惊人求婚将节奏推向顶点。
+  core_arc: 隐居狼王Lucan教训劫匪后带女儿 Mia 重返视野，并在比武招亲中救下力竭的Selene，因其实力震撼全场被当众求婚。
+  primary_twist_time: '03:15.4'
+  cliffhanger_time: '03:52.4'
+appearing_character_ids:
+- C01
+- C02
+- C03
+- C07
+- C08
+- LOCAL_劫匪
+- LOCAL_劫匪头目
+- LOCAL_挑战者
+- LOCAL_观众
+- LOCAL_贝恩随从
+- LOCAL_劫匪2
+appearing_location_ids:
+- LOC_01
+- LOC_02
+- LOC_03
+beats:
+- beat_id: B01
+  time_range: 00:00.0-00:37.6
+  location_id: LOC_01
+  time_of_day: night
+  narrative_func: hook_setup
+  camera_and_visual_style: 中景跟随男主Lucan在雪地行走， lantern火光在黑暗中摇曳，劫匪出现后切换低角度压迫镜头，反击时采用金币发光的圣洁特效。
+  audio_atmosphere: 寒风呼啸伴随沉重脚步，劫匪挑衅时音效急促，金币震飞敌人时伴有神圣力量感的音效。
+  events:
+  - t: 00:00.1-00:03.1
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C03
+    tone_or_expression: 沉稳有力 / 行走在风雪中
+    content: Lucan怀抱着熟睡的女儿Mia，手提马灯行走在积雪没踝的深山小路上。
+    is_recap_overlap: false
+  - t: 00:03.6-00:05.6
+    event_type: onscreen_text
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 画面出现花字介绍人物：MIA (LUCAN'S DAUGHTER) 与 LUCAN。
+    is_recap_overlap: false
+  - t: 00:08.6-00:09.1
+    event_type: action
+    actor_or_speaker_id: LOCAL_劫匪
+    target_id: null
+    tone_or_expression: null
+    content: 四个身材魁梧的蒙面人挡在山路前方，双眼在黑暗中闪烁着诡异的白光。
+    is_recap_overlap: false
+  - t: 00:10.1-00:13.6
+    event_type: spoken
+    actor_or_speaker_id: LOCAL_劫匪头目
+    target_id: C01
+    tone_or_expression: 不屑与贪婪 / 近景闭目嗅味
+    content: Mm. No wolf scent! Easy prey, boys! 【译：嗯。没有狼族气息！伙计们，这是个容易上钩的猎物！】
+    is_recap_overlap: false
+  - t: 00:14.1-00:16.6
+    event_type: spoken
+    actor_or_speaker_id: LOCAL_劫匪2
+    target_id: C01
+    tone_or_expression: 嚣张狂妄 / 咧嘴大笑特写
+    content: Hand over the cash and the kid. Now get lost. 【译：把钱和孩子都交出来。现在赶紧滚蛋。】
+    is_recap_overlap: false
+  - t: 00:17.6-00:20.1
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: LOCAL_劫匪
+    tone_or_expression: 极度平静甚至带有一丝警告 / 中景温柔地看了眼Mia后直视敌人
+    content: Keep quiet. She just fell asleep. 【译：安静点。她刚睡着。】
+    is_recap_overlap: false
+  - t: 00:20.6-00:23.1
+    event_type: action
+    actor_or_speaker_id: LOCAL_劫匪头目
+    target_id: null
+    tone_or_expression: null
+    content: 劫匪头目被激怒，面部瞬间狼化，咆哮着化作黑狼向Lucan猛扑过去。
+    is_recap_overlap: false
+  - t: 00:24.6-00:27.1
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: null
+    content: Lucan单手托着女儿，另一只手优雅地弹出一枚金币。金币在空中翻转，爆发出耀眼的圣洁白光，瞬间将冲上来的巨狼全部震飞。
+    is_recap_overlap: false
+  - t: 00:31.6-00:32.6
+    event_type: spoken
+    actor_or_speaker_id: LOCAL_劫匪头目
+    target_id: null
+    tone_or_expression: 惊恐万分 / 满脸鲜血倒在雪地中
+    content: A royal coin. 【译：一枚王室金币。】
+    is_recap_overlap: false
+  - t: 00:35.6-00:37.1
+    event_type: offscreen_speech
+    actor_or_speaker_id: LOCAL_劫匪头目
+    target_id: null
+    tone_or_expression: 震撼且卑微 / 远景拍Lucan离去的背影
+    content: The king has returned. 【译：狼王归来了。】
+    is_recap_overlap: false
+  plot_state_delta: 揭示Lucan狼王身份及深厚实力，确立其护女心切的人设。
+  relation_deltas: []
+- beat_id: B02
+  time_range: 00:37.6-01:24.4
+  location_id: LOC_02
+  time_of_day: day
+  narrative_func: persona_contrast
+  camera_and_visual_style: 白狼跨越冰瀑布的灵动姿态，切入Selene人形转场，光影柔和却带寒意。
+  audio_atmosphere: 激昂管弦乐伴随瀑布鸣声，对话时转为忧郁小提琴，凸显紧迫使命感。
+  events:
+  - t: 00:39.1-00:44.6
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: null
+    content: 一只矫健的白狼在如镜的湖面上疾驰，随后逆着巨大的瀑布飞身而上，在光影中高高跃起。
+    is_recap_overlap: false
+  - t: 00:45.6-00:51.1
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: null
+    content: 白狼在半空中逐渐化为人形，Selene身着纯白蕾丝睡袍落在水面上，脚下荡开魔力涟漪。
+    is_recap_overlap: false
+  - t: 00:51.6-00:54.6
+    event_type: onscreen_text
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 画面花字：SELENE HEIRESS TO FROST VALLEY PACK。
+    is_recap_overlap: false
+  - t: 00:55.6-00:58.1
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C02
+    tone_or_expression: 急促且忧心忡忡 / 侧拍双手捧着衣服
+    content: My lady, the trial of suitors ends tomorrow. 【译：小姐，比武招亲明天就结束了。】
+    is_recap_overlap: false
+  - t: 00:58.6-01:02.6
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C02
+    tone_or_expression: 压低声音强调利害 / 插入Selene抚摸狼头项链的特写
+    content: If you haven't chosen a mate by then, Ryker will have grounds to strip you of your succession. 【译：如果你到时候还没选好配偶，Ryker就有理由剥夺你的继承权。】
+    is_recap_overlap: false
+  - t: 01:03.6-01:05.1
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C08
+    tone_or_expression: 落寞且怀念 / 俯首看手中的红宝石项链
+    content: The Wolf King. Still no sign of him. 【译：狼王。还是没有他的音讯。】
+    is_recap_overlap: false
+  - t: 01:07.1-01:10.1
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C02
+    tone_or_expression: 小心翼翼的否定 / 眼神闪躲
+    content: Everyone says... the King is dead. 【译：大家都说……狼王已经死了。】
+    is_recap_overlap: false
+  - t: 01:12.1-01:15.1
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C08
+    tone_or_expression: 坚定如铁 / 抬头直视远方
+    content: Only he can hold Ryker in check. Keep searching. 【译：只有他能压制住Ryker。继续找。】
+    is_recap_overlap: false
+  - t: 01:16.1-01:18.1
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C02
+    tone_or_expression: 迷茫而无助 / 望向Selene
+    content: And if we still haven't found him by tomorrow? 【译：要是到明天还是找不到他呢？】
+    is_recap_overlap: false
+  - t: 01:19.1-01:21.1
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C08
+    tone_or_expression: 傲气凌人 / 嘴角露出一抹自信的微笑并扣上项链
+    content: Then I'll keep winning. 【译：那我就一直赢下去。】
+    is_recap_overlap: false
+  - t: 01:21.0-01:22.5
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: 动作干练优雅
+    content: Selene在脖颈上系好狼头红宝石项链(P01)，撩动浅金色的长发。
+    is_recap_overlap: false
+  - t: 01:22.0-01:24.0
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: 冷峻高傲 / 抬头仰望，充满压迫感
+    content: Until their rules catch up to my blade. 【译：直到他们的规矩也追不上我的剑锋。】
+    is_recap_overlap: false
+  plot_state_delta: 交代Selene继承权危机，确立其对狼王的寻找与不服输的斗志。
+  relation_deltas: []
+- beat_id: B03
+  time_range: 01:24.5-01:50.0
+  location_id: LOC_03
+  time_of_day: day
+  narrative_func: hook_setup
+  camera_and_visual_style: 全景俯拍擂台打斗，快节奏蒙太奇配合异能爆发的强光特效。
+  audio_atmosphere: 厚重打击感BGM配合人群欢呼与金属碰撞声。
+  events:
+  - t: 01:24.5-01:25.5
+    event_type: onscreen_text
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: THE MATING TRIALS 【画面花字：比武招亲】
+    is_recap_overlap: false
+  - t: 01:25.5-01:32.0
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: LOCAL_挑战者
+    tone_or_expression: 身手敏捷，毫不拖泥带水
+    content: Selene身着银灰色礼服在擂台飞速旋转、踢击、躲避，连续击退多名体型巨大的男性狼人挑战者。
+    is_recap_overlap: false
+  - t: 01:33.0-01:34.5
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: 眼神凌厉，异能觉醒
+    content: Selene双眼瞬间爆发出刺眼的白色/浅蓝色光芒，发带崩开，长发随风狂舞。
+    is_recap_overlap: false
+  - t: 01:35.0-01:41.5
+    event_type: sfx_or_bgm
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: 震撼且神圣的音效
+    content: 冰霜异能爆发，Selene瞬间换装为银色精钢胸甲配白色皮草披肩的战斗姿态，释放出强烈的能量冲击波。
+    is_recap_overlap: false
+  - t: 01:42.0-01:46.0
+    event_type: action
+    actor_or_speaker_id: LOCAL_挑战者
+    target_id: null
+    tone_or_expression: 溃不成军，神情惊恐
+    content: 挑战者们被能量波震飞，纷纷倒地不起，Selene傲立于格斗场中心。
+    is_recap_overlap: false
+  plot_state_delta: 展示Selene强大的武力值与Moon Power。
+  relation_deltas: []
+- beat_id: B04
+  time_range: 01:50.1-02:11.0
+  location_id: LOC_03
+  time_of_day: day
+  narrative_func: persona_contrast
+  camera_and_visual_style: 擂台全景与台下Lucan父女中景切回，捕捉Mia可爱的面部特写。
+  audio_atmosphere: 环境音平息，突出Mia清脆的童声。
+  events:
+  - t: 01:50.5-01:53.5
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: 轻蔑且带有一丝疲惫 / 居高临下环视四周
+    content: This many men, and not a single one who can actually fight. 【译：这么多个男人，竟然没一个能打的。】
+    is_recap_overlap: false
+  - t: 01:59.0-01:59.8
+    event_type: offscreen_speech
+    actor_or_speaker_id: C03
+    target_id: C01
+    tone_or_expression: 兴奋崇拜 / 坐在Lucan肩膀上
+    content: She's so cool! 【译：她好酷啊！】
+    is_recap_overlap: false
+  - t: 02:00.0-02:02.0
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C01
+    tone_or_expression: 天真笃定 / 抓着Lucan的头发撒娇
+    content: Daddy, she's the only one good enough to be my Mommy. 【译：爸爸，只有她才够格当我妈。】
+    is_recap_overlap: false
+  - t: 02:03.0-02:04.2
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C03
+    tone_or_expression: 温柔宠溺且从容戏谑 / 仰头看女儿
+    content: Oh, you think she's cooler than Daddy? 【译：噢，你觉得她比爸爸还酷吗？】
+    is_recap_overlap: false
+  plot_state_delta: Mia单方面确定了Selene作为“妈妈”的身份。
+  relation_deltas: []
+- beat_id: B05
+  time_range: 02:11.1-02:44.9
+  location_id: LOC_03
+  time_of_day: day
+  narrative_func: cliffhanger_reversal
+  camera_and_visual_style: 中远景展现Gorren沉重登场，特写给到被推搡的Mia及Lucan逐渐冰冷的眼神。
+  audio_atmosphere: 石锤砸地的重音，Gorren嚣张咆哮，最后在Lucan的应允中沉寂。
+  events:
+  - t: 02:11.5-02:14.5
+    event_type: spoken
+    actor_or_speaker_id: C07
+    target_id: null
+    tone_or_expression: 咆哮、充满敌意 / 手持巨锤登台
+    content: Gorren! First warrior of House Bane! 【译：戈伦！贝恩家族的第一勇士！】
+    is_recap_overlap: false
+  - t: 02:15.5-02:19.0
+    event_type: spoken
+    actor_or_speaker_id: C07
+    target_id: null
+    tone_or_expression: 嚣张跋扈 / 目中无人
+    content: I am entering this trial for my master, Ryker Bane! 【译：我替我主人Ryker Bane参加试炼！】
+    is_recap_overlap: false
+  - t: 02:20.0-02:25.5
+    event_type: spoken
+    actor_or_speaker_id: C07
+    target_id: C02
+    tone_or_expression: 卑劣狡诈 / 步步紧逼
+    content: By ancient law, if I win, Selene must marry my master. 【译：根据古老的法则，如果我赢了，Selene必须嫁给我主人。】
+    is_recap_overlap: false
+  - t: 02:26.5-02:30.0
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C07
+    tone_or_expression: 愤怒驳斥 / 站在台下护主心切
+    content: Cowards! My lady's fought 300 men straight. 【译：懦夫！我家小姐已经连战三百人了。】
+    is_recap_overlap: false
+  - t: 02:31.0-02:34.5
+    event_type: offscreen_speech
+    actor_or_speaker_id: C08
+    target_id: null
+    tone_or_expression: 焦急忧虑 / 画面给到Selene闭眼支撑的特写
+    content: Her moon power's drained. You waited for exactly this moment! 【译：她的月神之力耗尽了。你们就是故意挑这个时间！】
+    is_recap_overlap: false
+  - t: 02:36.5-02:39.0
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C01
+    tone_or_expression: 气恼委屈 / 手指前方指向人群中的推搡者
+    content: Daddy! He pushed me! He can't win! Go beat him up! 【译：爸爸！他推我！不能让他赢！去揍他！】
+    is_recap_overlap: false
+  - t: 02:39.4-02:41.9
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C03
+    tone_or_expression: 低沉宠溺 / 弯腰摸头微笑
+    content: Deal. Daddy was already planning to. 【译：一言为定。爸爸本来就打算这么做。】
+    is_recap_overlap: false
+  - t: 02:42.4-02:44.9
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C07
+    tone_or_expression: 从容微笑 / 镜头跟随步入场内
+    content: C01微笑起身离开C03，大步走向格斗擂台。
+    is_recap_overlap: false
+  plot_state_delta: Gorren趁虚而入，Lucan为女出头决定下场参赛。
+  relation_deltas: []
+- beat_id: B06
+  time_range: 02:44.9-03:08.9
+  location_id: LOC_03
+  time_of_day: day
+  narrative_func: verbal_confrontation
+  camera_and_visual_style: 正反打特写展现众人的嘲笑与Lucan的淡然，增加反差感。
+  audio_atmosphere: 台下起哄声与紧张的弦乐背景。
+  events:
+  - t: 02:45.9-02:46.4
+    event_type: offscreen_speech
+    actor_or_speaker_id: C01
+    target_id: C07
+    tone_or_expression: 坚定响亮 / 镜头拍C07持锤转身
+    content: I'll fight you! 【译：我来跟你打！】
+    is_recap_overlap: false
+  - t: 02:46.9-02:48.9
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C07
+    tone_or_expression: 神色淡然 / 中景
+    content: C07提起P04侧身望去，C01独自从人群后方走上石砌擂台。
+    is_recap_overlap: false
+  - t: 02:49.4-02:52.4
+    event_type: action
+    actor_or_speaker_id: C07
+    target_id: C01
+    tone_or_expression: 轻蔑冷笑 / 近景肩扛镜头
+    content: C07上下打量C01后发出一声不屑嗤笑。
+    is_recap_overlap: false
+  - t: 02:52.9-02:53.9
+    event_type: action
+    actor_or_speaker_id: LOCAL_观众
+    target_id: C01
+    tone_or_expression: 嘲弄喧哗 / 人群镜头
+    content: 台下围观村民交头接耳并喊出无狼族，看轻C01。
+    is_recap_overlap: false
+  - t: 02:54.9-02:56.4
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C01
+    tone_or_expression: 尖锐讽刺 / 伸手指点
+    content: A wolfless Vagrant like you 【译：像你这样没有狼魂的流浪汉】
+    is_recap_overlap: false
+  - t: 02:56.9-02:58.9
+    event_type: offscreen_speech
+    actor_or_speaker_id: C08
+    target_id: C01
+    tone_or_expression: 轻蔑质问 / 切C01侧脸微笑
+    content: thinks he has a chance with Frost Valley's heiress? 【译：也妄想有机会迎娶冰霜山谷的继承人？】
+    is_recap_overlap: false
+  - t: 02:59.4-03:03.4
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C08
+    tone_or_expression: 戏谑从容 / 交叉双臂
+    content: Is there a rule against a wolfless man stepping onto this stage? 【译：难道有规矩禁止没狼魂的男人站上这个擂台吗？】
+    is_recap_overlap: false
+  - t: 03:03.9-03:06.9
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: 困惑低语 / 面部大特写
+    content: Why... does he feel so familiar? 【译：为什么……他让人觉得这么熟悉？】
+    is_recap_overlap: false
+  - t: 03:07.4-03:08.9
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C07
+    tone_or_expression: 挑衅微笑 / 抱胸直视
+    content: Hate to break it to you, she's mine today. 【译：真不好意思，今天她是我的了。】
+    is_recap_overlap: false
+  plot_state_delta: 众人的鄙视与Selene微妙的直觉形成冲突。
+  relation_deltas: []
+- beat_id: B07
+  time_range: 03:08.9-03:22.9
+  location_id: LOC_03
+  time_of_day: day
+  narrative_func: power_reveal_first
+  camera_and_visual_style: 道具裂纹特写与急速快切，捕捉C07瞳孔地震般的表情。
+  audio_atmosphere: 沉重打击音效接石锤碎裂的清脆声。
+  events:
+  - t: 03:09.4-03:10.4
+    event_type: spoken
+    actor_or_speaker_id: C07
+    target_id: C01
+    tone_or_expression: 暴怒嘶吼 / 咬牙切齿
+    content: Courting death! 【译：找死！】
+    is_recap_overlap: false
+  - t: 03:10.9-03:11.4
+    event_type: action
+    actor_or_speaker_id: C07
+    target_id: C01
+    tone_or_expression: 凶狠猛击 / 巨锤迎面砸下
+    content: C07怒喝并全力挥动P04朝C01头顶重重砸去。
+    is_recap_overlap: false
+  - t: 03:11.9-03:14.9
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C07
+    tone_or_expression: 轻蔑淡定 / 单指顶住巨锤
+    content: That's... your full strength? 【译：这就是……你的全力？】
+    is_recap_overlap: false
+  - t: 03:15.4-03:16.4
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C07
+    tone_or_expression: 极具冲击力 / 锤身特写
+    content: P04接触C01食指瞬间布满裂纹并轰然炸裂飞溅。
+    is_recap_overlap: false
+  - t: 03:16.9-03:17.4
+    event_type: action
+    actor_or_speaker_id: C07
+    target_id: C01
+    tone_or_expression: 极度震惊 / 瞪大双眼
+    content: C07手握空锤柄呆立原地，满脸惊骇。
+    is_recap_overlap: false
+  - t: 03:17.9-03:20.4
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C01
+    tone_or_expression: 天真狂喜 / 跑上王座旁蹦跳拍手
+    content: Daddy, go get him! Win me a mommy. 【译：爸爸，冲啊！帮我赢个妈妈回来。】
+    is_recap_overlap: false
+  - t: 03:20.9-03:22.9
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: 错愕低问 / 转头低视
+    content: When did this kid get up here? 【译：这孩子什么时候跑上来的？】
+    is_recap_overlap: false
+  plot_state_delta: Lucan展示碾压级的肉体力量，石锤被毁。
+  relation_deltas: []
+- beat_id: B08
+  time_range: 03:22.9-03:43.4
+  location_id: LOC_03
+  time_of_day: day
+  narrative_func: climax_combat
+  camera_and_visual_style: 360度环绕升格镜头，爆发金色冲击波覆盖全场，切入Selene惊愕特写。
+  audio_atmosphere: 狼嚎咆哮与重击爆炸声浪交织。
+  events:
+  - t: 03:23.4-03:26.4
+    event_type: action
+    actor_or_speaker_id: C07
+    target_id: C01
+    tone_or_expression: 狂暴变身 / 近景特效
+    content: C07怒吼咆哮，全身暴涨长出黑毛化身为巨型黑狼。
+    is_recap_overlap: false
+  - t: 03:26.9-03:28.4
+    event_type: action
+    actor_or_speaker_id: LOCAL_贝恩随从
+    target_id: C01
+    tone_or_expression: 凶狠扑击 / 中景跳上台
+    content: 台下两名贝恩家族壮汉跃上擂台并变身灰棕巨狼协同进攻。
+    is_recap_overlap: false
+  - t: 03:28.9-03:30.9
+    event_type: action
+    actor_or_speaker_id: C07
+    target_id: C01
+    tone_or_expression: 围攻合击 / 环绕镜头
+    content: 四头巨狼凌空飞扑，将静立不动的C01团团围在半空。
+    is_recap_overlap: false
+  - t: '03:31.4'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: 威严自信 / 眼部大特写
+    content: C01双眼瞬间亮起耀眼金光，嘴角微扬。
+    is_recap_overlap: false
+  - t: 03:31.9-03:33.9
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C07
+    tone_or_expression: 碾压绝杀 / 全景气浪
+    content: C01周身爆发无形金色冲击波，将四头半空扑来的巨狼悉数震飞出场外。
+    is_recap_overlap: false
+  - t: 03:34.4-03:37.4
+    event_type: action
+    actor_or_speaker_id: C07
+    target_id: null
+    tone_or_expression: 狼狈惨败 / 众目睽睽
+    content: 狼群重重摔落人群前并变回人形，C07捂胸口吐大口鲜血。
+    is_recap_overlap: false
+  - t: 03:37.9-03:38.4
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 震惊失神 / 上下分屏
+    content: 分屏呈现C02震撼凝视与C08捂嘴惊呼。
+    is_recap_overlap: false
+  - t: 03:38.9-03:40.4
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C01
+    tone_or_expression: 欢呼雀跃 / 奔跑过镜头
+    content: Yay! Daddy's the best. 【译：耶！爸爸最棒了。】
+    is_recap_overlap: false
+  - t: 03:40.9-03:43.4
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C02
+    tone_or_expression: 惊叹结巴 / 俯身低语
+    content: My lady. His strength... 【译：小姐，他的实力……】
+    is_recap_overlap: false
+  plot_state_delta: Lucan彻底打败Gorren一行，确立场上唯一强者的地位。
+  relation_deltas: []
+- beat_id: B09
+  time_range: 03:43.9-03:59.0
+  location_id: LOC_03
+  time_of_day: day
+  narrative_func: cliffhanger_reversal
+  camera_and_visual_style: 前景过肩拍Lucan背影，反切Selene近景，画面最后定格在Lucan的玩味笑容上。
+  audio_atmosphere: 史诗感BGM骤停，突出关键台词的分量。
+  events:
+  - t: 03:43.9-03:45.9
+    event_type: offscreen_speech
+    actor_or_speaker_id: C02
+    target_id: C08
+    tone_or_expression: 赞许认可 / 画面拍C01抱起C03微笑
+    content: This wolfless drifter is the strongest one 【译：这个没有狼魂的流浪者，是这三个月来最强的那个人】
+    is_recap_overlap: false
+  - t: 03:46.4-03:47.4
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C08
+    tone_or_expression: 神色坚定 / 特写
+    content: to show up in three months. 【译：这三个月内出现过的人。】
+    is_recap_overlap: false
+  - t: 03:48.4-03:50.4
+    event_type: offscreen_speech
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 急切果断 / 拍C01抱娃转身背影
+    content: Stop right there. 【译：站住。】
+    is_recap_overlap: false
+  - t: 03:50.9-03:51.9
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 平静回眸 / 抱着C03
+    content: C01停下脚步，抱着C03回过头望向走来的C02。
+    is_recap_overlap: false
+  - t: 03:52.4-03:55.4
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 清冷果决 / 凝视对方
+    content: Marry me. 【译：娶我。】
+    is_recap_overlap: false
+  - t: 03:55.9-03:58.9
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 微露玩味微笑 / 闪白转场定格
+    content: C01闻言嘴角微扬露出一抹从容笑意，画面闪光转场定格。
+    is_recap_overlap: false
+  plot_state_delta: Selene为了守护家族与获取强者支持，当众向身份成谜的Lucan求婚。
+  relation_deltas: []
+continuity_hooks:
+- Lucan会接受Selene的当众求婚吗？
+- Selene是否会发现这个“无狼魂流浪汉”就是她苦寻的狼王？
+- 贝恩家族在Gorren落败后会有怎样的报复行动？
+- Mia会如何继续助攻这段契约婚姻？

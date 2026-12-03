@@ -1,0 +1,349 @@
+schema_version: short_drama_ir_v2
+episode_meta:
+  episode_id: EP05
+  episode_num: 5
+  title: 强敌来袭单手擒凶
+  duration_sec: 113.45
+  recap_overlap_sec: 0.0
+  pacing_pattern: 先抑后扬、危机骤起并极速反转的高压爽感节奏：前半段承接餐桌暗战余波并穿插夫妻默契互动，中段反派破门强压制造全员溃败危机，结尾以隐世狼王瞬移擒凶达成震撼高潮。
+  core_arc: 卢肯轻描淡写化解岳母飞刀攻击后，贝恩家族少主瑞克·贝恩突袭城堡重伤冰霜领主夫妇并威胁女儿米娅，彻底激怒卢肯单手将其凌空锁喉制服。
+  primary_twist_time: '01:45.1'
+  cliffhanger_time: '01:50.1'
+appearing_character_ids:
+- C01
+- C02
+- C03
+- C04
+- C05
+- C06
+appearing_location_ids:
+- LOC_05
+- LOC_07
+beats:
+- beat_id: B01
+  time_range: 00:00.0-00:06.8
+  location_id: LOC_07
+  time_of_day: indoor_lit
+  narrative_func: cliffhanger_reversal
+  camera_and_visual_style: 近景特写与特写切回，捕捉悬刺餐刀被卢肯以餐叉优雅化解的瞬间及塞琳娜的惊愕。
+  audio_atmosphere: 凌厉的金属颤鸣戛然而止，配合塞琳娜紧张的画外告诫。
+  events:
+  - t: '00:00.1'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: 极端冷静且略带戏谑的眼神
+    content: 卢肯坐在餐桌前，数把锋利的银质餐刀在其面门前不足十厘米处被无形力量定住。
+    is_recap_overlap: false
+  - t: '00:01.1'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 急促且担忧的警告
+    content: No. Lucan won't be able to block all of that. 【译：不，卢肯无法挡住这一切。】
+    is_recap_overlap: false
+  - t: '00:04.1'
+    event_type: sfx_or_bgm
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 金属碰撞声：餐刀纷纷掉落在餐盘中，卢肯手中仅用一把餐叉就化解了异能攻击。
+    is_recap_overlap: false
+  - t: '00:05.1'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: 慢条斯理地切割肉食
+    content: 卢肯像无事发生一样，低头优雅地用刀叉享用盘中的烤肉。
+    is_recap_overlap: false
+  plot_state_delta: 卢肯轻描淡写地化解了领主夫人的杀招，展现出深藏不露的防御力。
+  relation_deltas: []
+- beat_id: B02
+  time_range: 00:06.8-00:11.4
+  location_id: LOC_07
+  time_of_day: indoor_lit
+  narrative_func: persona_contrast
+  camera_and_visual_style: 中景双人镜头，呈现领主对卢肯实力的初步改观与夫人不满的对比。
+  audio_atmosphere: 背景音乐转为沉稳的低音提琴，伴随领主意味深长的低语。
+  events:
+  - t: '00:07.1'
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C05
+    tone_or_expression: 意味深长的赞许与提醒
+    content: My dear, I told you. 【译：亲爱的，我告诉过你。】
+    is_recap_overlap: false
+  - t: '00:09.6'
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C05
+    tone_or_expression: 深邃且带有些许欣赏
+    content: Our son-in-law isn't as simple as he looks. 【译：我们的女婿不像看上去那么简单。】
+    is_recap_overlap: false
+  plot_state_delta: 冰霜领主开始正视卢肯，承认其并非泛泛之辈。
+  relation_deltas:
+  - source_id: C04
+    target_id: C01
+    change: 由于卢肯化解攻击，领主对其由轻视转为深度好奇与谨慎认可。
+- beat_id: B03
+  time_range: 00:11.4-00:31.9
+  location_id: LOC_07
+  time_of_day: indoor_lit
+  narrative_func: persona_contrast
+  camera_and_visual_style: 越肩镜头与正反打切，强化母女间尖锐的立场冲突。
+  audio_atmosphere: 争吵声伴随背景沉闷的战鼓回响，情绪紧张。
+  events:
+  - t: '00:12.6'
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C02
+    tone_or_expression: 被冒犯后的盛怒
+    content: You've stepped on me? 【译：你竟敢反抗我？】
+    is_recap_overlap: false
+  - t: '00:15.1'
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C02
+    tone_or_expression: 言辞犀利的斥责
+    content: You've been married for only a day, and you've already switched sides. 【译：你才结婚一天，就已经倒戈相向了。】
+    is_recap_overlap: false
+  - t: '00:19.1'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C05
+    tone_or_expression: 表面顺从而柔中带刚
+    content: Calm down, Mother. I was only worried you'd hurt your hand. 【译：冷静点，母亲。我只是担心你会伤到手。】
+    is_recap_overlap: false
+  - t: '00:22.1'
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C02
+    tone_or_expression: 高高在上的威严感
+    content: You've clearly grown up. You don't listen to a single word I say now. 【译：你显然长大了。现在连我的一句话都不听了。】
+    is_recap_overlap: false
+  - t: '00:27.6'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C05
+    tone_or_expression: 坚定地维护卢肯
+    content: Mother, he's my mate. I can't just let you attack him. 【译：母亲，他是我的伴侣。我不能坐视你攻击他。】
+    is_recap_overlap: false
+  plot_state_delta: 塞琳娜公开与母亲抗衡以保护卢肯，两人关系正式确立为生死契约。
+  relation_deltas: []
+- beat_id: B04
+  time_range: 00:31.9-00:43.6
+  location_id: LOC_07
+  time_of_day: indoor_lit
+  narrative_func: persona_contrast
+  camera_and_visual_style: 侧拍特写，卢肯与塞琳娜在私密互动中的眼神交流。
+  audio_atmosphere: 轻松戏谑的轻音乐，中和了餐桌上的硝烟味。
+  events:
+  - t: '00:33.6'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 悄声责备伴随自矜
+    content: Lucan, if I hadn't stepped in just now, you'd already be flat on the ground. 【译：卢肯，如果不是我刚才及时出手，你早就被打趴在地上了。】
+    is_recap_overlap: false
+  - t: '00:39.1'
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 从容且暧昧的戏谑
+    content: Is that right? So, wife, I owe you one now. 【译：是吗？那么，夫人，我现在欠你一个人情。】
+    is_recap_overlap: false
+  plot_state_delta: 塞琳娜误以为是自己救了卢肯，卢肯顺势以‘夫人’相称，两人关系产生化学反应。
+  relation_deltas: []
+- beat_id: B05
+  time_range: 00:43.6-00:54.8
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: hook_setup
+  camera_and_visual_style: 大景别俯拍广场，随后快速切入城门被爆破的慢镜头特效。
+  audio_atmosphere: 巨大的爆炸声SFX与急促的警报式配乐。
+  events:
+  - t: '00:44.1'
+    event_type: offscreen_speech
+    actor_or_speaker_id: C06
+    target_id: C02
+    tone_or_expression: null
+    content: Selene! Get out here! 【译：塞琳娜！滚出来！】
+    is_recap_overlap: false
+  - t: '00:46.6'
+    event_type: sfx_or_bgm
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 巨大的爆炸声，冰霜城堡的大门被暴力炸开，碎木横飞。
+    is_recap_overlap: false
+  - t: '00:51.1'
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C06
+    tone_or_expression: 愤怒且震惊的质问
+    content: Ryker Bane, how dare you trespass on Frost Valley's territory? Are you declaring war?! 【译：瑞克·贝恩，你怎么敢侵入冰霜山谷的领地？你是要宣战吗？！】
+    is_recap_overlap: false
+  plot_state_delta: 贝恩家族少主瑞克突袭城堡，冰霜山谷面临战争威胁。
+  relation_deltas: []
+- beat_id: B06
+  time_range: 00:54.8-01:09.3
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: hook_setup
+  camera_and_visual_style: 低机位仰拍瑞克·贝恩，凸显其狂傲自负，背景是残破的城门。
+  audio_atmosphere: 压抑的暗黑色彩配乐，强调反派的力量压迫。
+  events:
+  - t: '00:57.1'
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: null
+    tone_or_expression: 不可一世的傲慢
+    content: I'm a three-time champion of the Alpha Trials. 【译：我是三届阿尔法试炼的冠军。】
+    is_recap_overlap: false
+  - t: '00:59.6'
+    event_type: onscreen_text
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 花字特效出现：RYKER BANE, ALPHA TRIAL CHAMPION
+    is_recap_overlap: false
+  - t: '01:00.6'
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: null
+    tone_or_expression: 野心勃勃的宣言
+    content: Once I get my fourth win tomorrow, I'll be crowned Supreme Alpha of the entire North! 【译：一旦我明天赢得第四场胜利，我就将被加冕为整个北方的至尊阿尔法！】
+    is_recap_overlap: false
+  - t: '01:06.6'
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: null
+    tone_or_expression: 残忍无情的驱逐令
+    content: I'll exile every Frost Valley wolf from the North. 【译：我会把冰霜山谷的每一只狼都驱逐出北方。】
+    is_recap_overlap: false
+  plot_state_delta: 瑞克透露其即将加冕至尊阿尔法的野心，并宣布要彻底吞并/驱逐冰霜山谷。
+  relation_deltas: []
+- beat_id: B07
+  time_range: 01:09.3-01:30.0
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: cliffhanger_reversal
+  camera_and_visual_style: 快切与特写结合，呈现瑞克诡异黑烟力量瞬间击溃领主夫妇的视觉冲击。
+  audio_atmosphere: 沉重的打击声SFX与凄厉的哀嚎，BGM转为极度危急。
+  events:
+  - t: '01:10.1'
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C06
+    tone_or_expression: 尖声咆哮
+    content: How dare you! 【译：你竟敢如此！】
+    is_recap_overlap: false
+  - t: '01:13.6'
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C02
+    tone_or_expression: 带有强迫性质的利诱
+    content: Of course, I could also let Frost Valley continue existing as is, if you become my Luna. 【译：当然，如果你成为我的露娜，我也可以让冰霜山谷照常存在。】
+    is_recap_overlap: false
+  - t: '01:21.1'
+    event_type: action
+    actor_or_speaker_id: C06
+    target_id: C04
+    tone_or_expression: null
+    content: 瑞克随手挥出黑色雾气，瞬间将试图反抗的领主和夫人震飞数米吐血倒地。
+    is_recap_overlap: false
+  - t: '01:27.6'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C06
+    tone_or_expression: 极度的愤怒与痛恨
+    content: Ryker Bane! Bastard! How dare you hurt my parents! 【译：瑞克·贝恩！混蛋！你怎么敢伤害我父母！】
+    is_recap_overlap: false
+  plot_state_delta: 反派瑞克展现实压倒性的恐怖力量，重伤领主夫妇，提出以塞琳娜为代价的交换条件。
+  relation_deltas: []
+- beat_id: B08
+  time_range: 01:30.0-01:35.8
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: silent_sabotage
+  camera_and_visual_style: 瑞克的侧脸冷笑特写，切至卢肯平静的反应镜头。
+  audio_atmosphere: 充满羞辱意味的寂静，伴随反派轻蔑的笑声。
+  events:
+  - t: '01:31.6'
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: 极其刻薄的审视与嘲讽
+    content: So this is the mate the Princess of Frost Valley picked. A wolfless vagrant. 【译：所以这就是冰霜山谷公主选的伴侣。一个没狼魂的流浪汉。】
+    is_recap_overlap: false
+  plot_state_delta: 反派将矛头指向卢肯，公开羞辱其平民身份。
+  relation_deltas:
+  - source_id: C06
+    target_id: C01
+    change: 由于卢肯身上毫无狼王气息，瑞克对其产生极度的不屑与轻蔑。
+- beat_id: B09
+  time_range: 01:35.8-01:42.8
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: persona_contrast
+  camera_and_visual_style: 仰拍萌娃米娅的纯真表情，随后急转为瑞克狰狞的威胁特写。
+  audio_atmosphere: 米娅稚嫩清脆的声音在肃杀场面中极其突兀，随后是瑞克暴怒的吼声。
+  events:
+  - t: '01:36.6'
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C01
+    tone_or_expression: 天真烂漫且补刀狠辣
+    content: Daddy, this guy's so ugly, I can't eat now! 【译：爸爸，这家伙长得太丑了，我都没胃口吃饭了！】
+    is_recap_overlap: false
+  - t: '01:40.1'
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C03
+    tone_or_expression: 恼羞成怒地恐吓
+    content: What was that, you little bastard? I'll kill you! 【译：你说什么，你个小杂种？我要杀了你！】
+    is_recap_overlap: false
+  - t: '01:42.1'
+    event_type: action
+    actor_or_speaker_id: C06
+    target_id: C03
+    tone_or_expression: null
+    content: 瑞克一挥手将米娅手中的蜂蜜棒击碎成冰屑，企图对幼儿动手。
+    is_recap_overlap: false
+  plot_state_delta: 米娅的童言无忌激怒了瑞克，反派将杀意转向了孩子。
+  relation_deltas: []
+- beat_id: B10
+  time_range: 01:42.8-01:53.4
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: cliffhanger_reversal
+  camera_and_visual_style: 极速运动模糊特效呈现卢肯瞬移，紧接着卢肯单手掐脖举起瑞克的特写定格。
+  audio_atmosphere: 音效骤然失踪（耳鸣感），随即爆发卢肯低沉有力的警告音，背景音改为极其沉重的狼嗥般音效。
+  events:
+  - t: '01:45.1'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C06
+    tone_or_expression: null
+    content: 在众人反应过来之前，卢肯已瞬移至瑞克面前，单手如钢钳般锁住其喉咙将其悬空提起。
+    is_recap_overlap: false
+  - t: '01:49.1'
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C06
+    tone_or_expression: 冰冷彻骨且极度厌恶
+    content: Where'd you crawl out of, mutt? Quit your barking. 【译：你从哪儿爬出来的，杂种？别乱叫了。】
+    is_recap_overlap: false
+  - t: '01:50.1'
+    event_type: action
+    actor_or_speaker_id: C04
+    target_id: null
+    tone_or_expression: 极度震撼
+    content: 画面分屏呈现领主、夫人、塞琳娜三人瞠目结舌的表情特写。
+    is_recap_overlap: false
+  plot_state_delta: 卢肯因米娅遇袭彻底爆发，瞬间反压制反派，真正的狼王气息开始展露。
+  relation_deltas: []
+continuity_hooks:
+- 卢肯单手锁喉制服瑞克·贝恩后，冰霜领主夫妇与塞琳娜将如何面对其隐世狼王级别的恐怖实力
+- 瑞克·贝恩被擒后是否会引出贝恩家族更大规模的报复，以及明日阿尔法试炼第四场对决的后续走向
+- 塞琳娜与父母对卢肯真实身份的认知将发生怎样的颠覆

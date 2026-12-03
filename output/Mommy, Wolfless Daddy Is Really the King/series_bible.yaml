@@ -1,0 +1,231 @@
+drama_title: Mommy, Wolfless Daddy Is Really the King
+genre_tags:
+- 狼人奇幻
+- 隐世强者
+- 萌宝助攻
+- 打脸逆袭
+- 契约婚姻
+proper_noun_glossary:
+- Lucan
+- Selene
+- Mia
+- Cara
+- Gorren
+- Ryker Bane
+- Frost Valley
+- Frost Valley Pack
+- Frost Valley Castle
+- House Frost
+- House Bane
+- The Wolf King
+- The Mating Trials
+- Trial of Suitors
+- Moon Goddess
+- Alpha
+- Alpha power
+- Alpha Trials
+- Alpha Trial Champion
+- Supreme Alpha
+- Luna
+- Guardian bloodlines
+- North
+characters:
+- id: C01
+  canonical_name: Lucan（隐世狼王）
+  aliases_and_titles:
+  - Lucan
+  - The King
+  - Wolf King
+  - Daddy
+  - Son-in-law
+  gender: male
+  voice_signature: 低沉磁性、微带沙哑且从容戏谑的青年男声，危机时刻依旧语调平稳。
+  visual_anchor: 深褐/黑色微卷短发，留有络腮胡茬，常穿黑色或墨绿色连帽斗篷配深棕色粗布/皮革内衬，情绪波动或动用力量时双眼曾闪过金色光芒。
+  persona_brief: 传说中隐姓埋名的狼王，看似毫无狼族气息的落魄平民，实则战力深不可测；表面散漫淡定，实则极度护短且宠爱女儿Mia，接受Selene求婚并随其回冰霜山谷应付家族试探与强敌入侵。
+  reference_frames:
+  - episode_num: 1
+    t_sec: 34.4
+    note: 第1集初登场风雪夜清晰正脸
+  - episode_num: 2
+    t_sec: 63.5
+    note: 第2集城堡拜见岳父母时清晰正脸
+- id: C02
+  canonical_name: Selene（冰霜山谷继承人）
+  aliases_and_titles:
+  - Selene
+  - My Lady
+  - Mommy
+  - Frost Valley daughter
+  - Princess of Frost Valley
+  gender: female
+  voice_signature: 清冷孤傲且带有优雅英音质感，面对家族危机与Lucan陷入险境时会转为焦急清脆。
+  visual_anchor: 浅金色或银白色长发常编成侧编发配银叶/星芒发饰，佩戴家族标志性的红宝石狼头项链；战斗时穿银色铠甲配白色皮草披肩，日常与宴会穿银灰/灰紫色露肩镶钻礼服。
+  persona_brief: Frost Valley Pack的继承人（冰霜山谷公主），性格坚毅果敢，为保住族群地位在比武招亲连胜百场后向Lucan求婚；虽嘴硬顾及家族颜面，内心已逐渐被Lucan吸引并极力在父母面前维护他。
+  reference_frames:
+  - episode_num: 1
+    t_sec: 53.4
+    note: 第1集带名牌花字前后清晰正脸
+  - episode_num: 2
+    t_sec: 60.5
+    note: 第2集城堡礼服造型清晰正脸
+- id: C03
+  canonical_name: Mia（Lucan之女）
+  aliases_and_titles:
+  - Mia
+  - Little bastard
+  gender: female
+  voice_signature: 稚嫩清脆、天真直率的女童声，对父亲充满盲目崇拜。
+  visual_anchor: 5岁左右幼童，棕色双马尾辫，身穿米白色羊毛/毛领连帽短斗篷内搭深绿或深色连衣裙，常手持蜂蜜棒或棒棒糖。
+  persona_brief: Lucan的亲生女儿，古灵精怪且毫无畏惧，积极撮合Selene当自己妈妈，在外祖母质疑和反派Ryker Bane挑衅时毫不犹豫站出来维护父亲并嘲讽敌人。
+  reference_frames:
+  - episode_num: 1
+    t_sec: 200.4
+    note: 第1集比武场观战清晰正脸
+  - episode_num: 2
+    t_sec: 96.5
+    note: 第2集城堡大厅维护父亲时清晰正脸
+- id: C04
+  canonical_name: 冰霜山谷领主（Selene父亲）
+  aliases_and_titles:
+  - Alpha of Frost Valley
+  - Father
+  - father
+  gender: male
+  voice_signature: 浑厚低沉、具有压迫感的中年男声，实力受挫或被反噬时会流露沙哑惊恐。
+  visual_anchor: 50岁左右，灰白或棕色后梳短发与浓密花白络腮胡，身着厚重皮草领华丽王室黑皮甲长袍与金属腰封，常手持狼头权杖。
+  persona_brief: House Frost现任Alpha领主，起初表面客套实则用紫色Alpha魔力握手试探Lucan，反遭力量反噬后开始意识到Lucan的不凡，在抵御Ryker Bane入侵时被击伤。
+  reference_frames:
+  - episode_num: 2
+    t_sec: 88.5
+    note: 第2集城堡主殿迎接试探清晰正脸
+  - episode_num: 3
+    t_sec: 26.4
+    note: 第3集力量反噬惊愕正脸
+- id: C05
+  canonical_name: 冰霜山谷领主夫人（Selene母亲）
+  aliases_and_titles:
+  - Mother
+  - Mom
+  - Grandma
+  - mother-in-law
+  gender: female
+  voice_signature: 威严冷傲、锐利极具压迫感的中年女声。
+  visual_anchor: 45岁左右，棕色盘发头戴珍珠王冠，身穿银色雕花胸甲礼服配白色皮草披肩，佩戴同款红宝石狼头项链，发动异能时双目泛起蓝光。
+  persona_brief: House Frost女主人（Luna/王后），高傲严厉且看重血脉实力，极度嫌弃毫无狼族气息的Lucan配不上女儿，在餐桌借规矩发难并御使飞刀攻击Lucan，后在抵抗Ryker Bane时受伤。
+  reference_frames:
+  - episode_num: 2
+    t_sec: 90.5
+    note: 第2集城堡主殿初登场清晰正脸
+  - episode_num: 4
+    t_sec: 40.5
+    note: 第4集餐桌发难清晰正脸
+- id: C06
+  canonical_name: Ryker Bane（贝恩家族少主）
+  aliases_and_titles:
+  - Ryker Bane
+  - Alpha Trial Champion
+  gender: male
+  voice_signature: 嚣张跋扈、阴郁狂傲的青年男声。
+  visual_anchor: 22岁左右，黑发，面色阴冷孤傲，身穿黑色束腰皮革战斗服。
+  persona_brief: House Bane核心人物、三届Alpha试炼冠军，此前派手下Gorren逼婚失败后亲自率众入侵冰霜山谷，凭借诡异力量重伤Selene父母，企图强占Selene并伤害Mia时被Lucan瞬间制服。
+  reference_frames:
+  - episode_num: 5
+    t_sec: 63.4
+    note: 第5集带名牌花字登场后清晰正脸
+- id: C07
+  canonical_name: Gorren（贝恩家族第一勇士）
+  aliases_and_titles:
+  - Gorren
+  - First Warrior of House Bane
+  gender: male
+  voice_signature: 粗犷暴躁、充满嘶吼感的壮汉男声。
+  visual_anchor: 35岁左右，浓密红胡须，全身穿着黑色重型板甲，手持巨大石锤。
+  persona_brief: House Bane第一勇士，奉主人Ryker Bane之命在比武招亲擂台上强逼筋疲力尽的Selene出嫁，被Lucan一根手指击碎巨锤震慑全场。
+  reference_frames:
+  - episode_num: 1
+    t_sec: 212.4
+    note: 第1集擂台对战清晰正脸
+- id: C08
+  canonical_name: Cara（Selene侍从）
+  aliases_and_titles:
+  - Cara
+  - Selene's Attendant
+  gender: female
+  voice_signature: 急促忧虑、关切主人的年轻女声。
+  visual_anchor: 20岁左右，传统欧洲女仆平民装束，棕色背心内搭白色泡泡袖衬衫。
+  persona_brief: Selene的贴身侍从，在冰霜山谷瀑布湖畔照顾Selene并焦急提醒比武招亲面临的危机。
+  reference_frames:
+  - episode_num: 1
+    t_sec: 58.4
+    note: 第1集带名牌花字清晰正脸
+locations:
+- id: LOC_01
+  name: 雪山崖边
+  visual_desc: 漆黑寒冷的风雪山路与陡峭雪崖，积雪没过脚踝，视野荒凉险峻，为Lucan父女归来及教训劫匪之地。
+- id: LOC_02
+  name: 冰霜山谷·瀑布湖畔
+  visual_desc: 冰霜山谷领地内的寒冷瀑布与湖泊岸边，环境清冷开阔，供Selene战前休憩及与侍从Cara交谈。
+- id: LOC_03
+  name: 村庄中央圆形格斗场
+  visual_desc: 冰霜山谷举办比武招亲的露天石砌圆形竞技场，中央为格斗擂台，外围环绕观战人群与高台席位。
+- id: LOC_04
+  name: 月神殿及殿外雪阶
+  visual_desc: 供奉月神的庄严石砌神殿，顶部设有新月形天窗将圣洁光束垂直投射至祭坛；殿外连接被白雪覆盖的石阶通向山谷。
+- id: LOC_05
+  name: Frost Valley城堡·外围与广场
+  visual_desc: 冰霜山谷城堡大门外围及开阔的石砌广场，背靠城堡主建筑，用于家族迎宾及Ryker Bane率众入侵的对峙冲突。
+- id: LOC_06
+  name: Frost Valley城堡·主殿
+  visual_desc: 城堡内部带有高挑哥特式拱窗的宏伟主殿，石砖地面宽阔，前后纵深明显，领主夫妇在此居高临下接见并试探Lucan。
+- id: LOC_07
+  name: Frost Valley城堡·石砌宴会餐厅
+  visual_desc: 城堡内部厚重石壁环绕的宴会大厅，中央设长条木石餐桌，主客座次分明，为晚宴御刀对峙及全员遇袭的核心室内空间。
+key_props:
+- id: P01
+  name: 狼头红宝石项链
+  owner_or_rel: C02, C05
+  symbolic_func: House Frost女性王室成员的家族信物与高贵血脉象征。
+- id: P02
+  name: 狼头权杖
+  owner_or_rel: C04
+  symbolic_func: 象征冰霜山谷Alpha领主的至高权威，在第三集被Lucan轻易捡起并钉入地砖，形成强烈的战力与权威反差。
+- id: P03
+  name: 蜂蜜棒 / 棒棒糖
+  owner_or_rel: C03
+  symbolic_func: Mia随身携带的零食，强化其天真无畏的萌娃特质，反衬周围残酷的战斗与权势压迫。
+- id: P04
+  name: 黑色重型石锤
+  owner_or_rel: C07
+  symbolic_func: Gorren的招牌重武器，第一集被Lucan单指击碎，作为展现男主顶级实力的直观载体。
+- id: P05
+  name: 月神誓言符文布带
+  owner_or_rel: C01, C02
+  symbolic_func: 第二集月神殿绑定血脉誓言的仪式道具，系结后二人胸口涌出星河般的红线，暗示二人命定伴侣的深厚羁绊。
+- id: P06
+  name: 银质餐刀与餐叉
+  owner_or_rel: C01, C05
+  symbolic_func: 第四、五集餐桌冲突核心道具，领主夫人以蓝眼异能御使群刀悬刺Lucan，却被其轻松以餐叉化解。
+episode_map:
+- episode_num: 1
+  working_title: 狼王归来擂台破锤
+  summary: 隐姓埋名的狼王Lucan(C01)在风雪崖边(LOC_01)怀抱女儿Mia(C03)归来并教训劫匪。冰霜山谷继承人Selene(C02)在瀑布湖畔(LOC_02)听取侍从Cara(C08)的忧虑后，赴圆形格斗场(LOC_03)参加比武招亲，虽连胜百场却已精疲力竭。House
+    Bane第一勇士Gorren(C07)挥舞巨锤强逼Selene(C02)嫁给Ryker Bane(C06)，危急时刻Lucan(C01)登台一指击碎巨锤，台下Mia(C03)直呼Selene(C02)够格当妈妈，Selene(C02)随即当众向Lucan(C01)求婚。
+  ending_hook: Selene(C02)直视Lucan(C01)大声宣告“嫁给我”，Lucan(C01)怀抱Mia(C03)露出一抹似笑非笑的淡定神情，全场陷入死寂。
+- episode_num: 2
+  working_title: 月神立誓城堡试探
+  summary: Selene(C02)与Lucan(C01)在月神殿(LOC_04)由月神殿祭司(LOCAL_月神殿祭司)主持立下血脉誓言，二人胸口涌出如星河般的漫天红线令祭司震惊不已。随后二人带Mia(C03)前往Frost
+    Valley城堡(LOC_05/LOC_06)拜见父母。领主夫人(C05)怒斥Selene(C02)带回毫无狼族气息的Lucan(C01)，Mia(C03)大声维护爸爸是最强的狼。领主(C04)表面欢迎却暗藏紫色Alpha魔力伸手试探，被自信的Lucan(C01)直接握住。
+  ending_hook: 特写画面中，Lucan(C01)握住领主(C04)闪烁紫色魔力的手掌，紫色能量瞬间消散，留下实力深不可测的悬念。
+- episode_num: 3
+  working_title: 权杖钉地血脉反噬
+  summary: 城堡主殿(LOC_06)内，冰霜山谷领主(C04)试图在握手时释放Alpha血脉之力震慑Lucan(C01)，不料力量遭遇神秘反噬而瞬间丧失，连狼头权杖也脱手掉落。Lucan(C01)云淡风轻地捡起权杖并将其轻松钉入地砖，领主(C04)无法拔出而颜面扫地，领主夫人(C05)在旁震惊观望。Selene(C02)上前关切查看Lucan(C01)伤势时面露红晕，但为维护家族立场随即又冷酷拒绝Lucan(C01)的示好。
+  ending_hook: Selene(C02)冷冷转身离去，主殿内留下Lucan(C01)一人对着镜头露出深不可测的微笑。
+- episode_num: 4
+  working_title: 晚宴飞刀御刃对峙
+  summary: 石砌宴会餐厅(LOC_07)内，冰霜山谷领主(C04)向领主夫人(C05)解释Lucan(C01)无视了自己的Alpha之力。领主夫人(C05)借口长辈先食斥责率先吃肉的Lucan(C01)并怒掷餐刀，Lucan(C01)仅凭一把餐叉挡下飞刀并顺势替Mia(C03)切下烤肉。Selene(C02)焦急劝Lucan(C01)低调认输，彻底动怒的领主夫人(C05)双目泛蓝光发动异能，操纵桌上所有银质餐刀飞刺Lucan(C01)。
+  ending_hook: 数把银质餐刀悬浮停在Lucan(C01)面前数厘米处，刀尖直指其面门，Lucan(C01)侧脸神色平静。
+- episode_num: 5
+  working_title: 强敌来袭单手擒凶
+  summary: Lucan(C01)在宴会大厅(LOC_07)轻松化解领主夫人(C05)的群刀攻势，令冰霜山谷领主(C04)刮目相看。随后三届Alpha试炼冠军Ryker Bane(C06)带人闯入城堡广场与大厅(LOC_05/LOC_07)，以诡异力量重伤领主(C04)与领主夫人(C05)，并狂妄威胁要强占Selene(C02)及驱逐冰霜山谷众人。Mia(C03)当众嘲笑Ryker
+    Bane(C06)丑陋引发其杀意，就在Ryker Bane(C06)企图伤害Mia(C03)时，Lucan(C01)瞬间出手反制，单手死死掐住其脖子。
+  ending_hook: 画面呈现三等分分屏，中间是Lucan(C01)冷酷掐住Ryker Bane(C06)脖子的特写，上下分别是领主夫妇(C04/C05)与Selene(C02)目瞪口呆的惊愕神情，悬念留给Lucan(C01)的真实身份。

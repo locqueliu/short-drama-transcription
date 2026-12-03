@@ -1,0 +1,456 @@
+{
+  "schema_version": "short_drama_ir_v2",
+  "episode_meta": {
+    "episode_id": "EP01",
+    "episode_num": 1,
+    "title": "画室夜遇惊鸿邀约",
+    "duration_sec": 182.62,
+    "recap_overlap_sec": 0.0,
+    "pacing_pattern": "强烈对比型：从喧闹喜庆的西式婚礼转入死寂压抑的画室，以极致的视觉冲突与结局的破格邀约形成节奏高潮",
+    "core_arc": "鹿家二小姐鹿鸣于在被迫为姐姐绘制婚礼画时，以一幅血红色骷髅画宣泄反叛，并偶遇段氏少主段休冥，主动发起惊人邀约",
+    "primary_twist_time": "02:55.7",
+    "cliffhanger_time": "03:02.3"
+  },
+  "appearing_character_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "appearing_location_ids": [
+    "LOC_01",
+    "LOC_02",
+    "LOC_03"
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "time_range": "00:00.0-00:33.7",
+      "location_id": "LOC_02",
+      "time_of_day": "indoor_lit",
+      "narrative_func": "hook_setup",
+      "camera_and_visual_style": "二楼回廊俯拍视角结合中远景切换。中式浴袍装束与楼下西式礼服形成视觉反差。",
+      "audio_atmosphere": "恢弘的婚礼进行曲背景下，交织着司仪的播音腔与段休冥低沉磁性的调侃。",
+      "events": [
+        {
+          "t": "00:00.7-00:02.7",
+          "event_type": "pa_or_phone",
+          "actor_or_speaker_id": "LOCAL_司仪",
+          "target_id": null,
+          "tone_or_expression": "庄重喜庆的职业播音腔",
+          "content": "让我们掌声欢迎，两位新人入场。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:07.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C02",
+          "tone_or_expression": "恭敬中带有一丝无奈",
+          "content": "哥。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:08.2",
+          "event_type": "onscreen_text",
+          "actor_or_speaker_id": "C03",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "詹祥 暗脉文将",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:08.7-00:10.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C02",
+          "tone_or_expression": "提醒劝告的语气",
+          "content": "你穿浴袍来参加婚礼。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:12.2-00:15.2",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C03",
+          "tone_or_expression": "低沉慵懒带调侃 / 俯拍视角",
+          "content": "怎么，嫌我丢了你暗脉文将的脸？",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:17.2-00:18.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C02",
+          "tone_or_expression": "谨慎提点",
+          "content": "哥，咱们这是在外地。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:19.7-00:21.2",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C02",
+          "tone_or_expression": "面露难色，半开玩笑",
+          "content": "你这么高调我害怕。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:22.7-00:25.2",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C03",
+          "tone_or_expression": "随性漫不经心",
+          "content": "行，那我不下去了。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:27.7-00:28.7",
+          "event_type": "pa_or_phone",
+          "actor_or_speaker_id": "LOCAL_司仪",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "请两位新人交换戒指。",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "交代段休冥主仆身份及不羁性格，确立其作为外来强力人物的入场。",
+      "relation_deltas": []
+    },
+    {
+      "beat_id": "B02",
+      "time_range": "00:34.2-01:01.2",
+      "location_id": "LOC_02",
+      "time_of_day": "indoor_lit",
+      "narrative_func": "persona_contrast",
+      "camera_and_visual_style": "特写镜头聚焦珍珠发簪与纯白高跟鞋，渲染女主清冷孤傲的氛围。",
+      "audio_atmosphere": "交响乐转弱，詹祥的声音作为侧面烘托。",
+      "events": [
+        {
+          "t": "00:34.2-00:37.2",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": null,
+          "tone_or_expression": "清冷决绝",
+          "content": "鹿鸣于在婚礼高潮处选择离席，裙摆摇曳，脚步清冷。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:41.2",
+          "event_type": "onscreen_text",
+          "actor_or_speaker_id": "C01",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "鹿鸣于 鹿家二小姐",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:44.7",
+          "event_type": "offscreen_speech",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C02",
+          "tone_or_expression": "客观评价",
+          "content": "好乖啊。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:47.7-00:48.7",
+          "event_type": "offscreen_speech",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C02",
+          "tone_or_expression": "审美观察",
+          "content": "就是衣服有点不太合身。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:52.2-00:54.2",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C02",
+          "tone_or_expression": "行动派",
+          "content": "哥，我先下去看看，一会回来。",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "女主角鹿鸣于正式登场，并因其独特气质引起詹祥与段休冥的初步注意。",
+      "relation_deltas": []
+    },
+    {
+      "beat_id": "B03",
+      "time_range": "01:01.7-01:29.9",
+      "location_id": "LOC_03",
+      "time_of_day": "indoor_lit",
+      "narrative_func": "silent_sabotage",
+      "camera_and_visual_style": "画室空旷幽暗，低角度拍摄女主提笔动作，强调压抑感。",
+      "audio_atmosphere": "背景中段休冥的低语带混响，画室内鹿芊语调尖锐。",
+      "events": [
+        {
+          "t": "01:06.2-01:06.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C04",
+          "target_id": "C01",
+          "tone_or_expression": "傲慢命令",
+          "content": "听说你很会画画？",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:08.2-01:10.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C04",
+          "target_id": "C01",
+          "tone_or_expression": "跋扈刁蛮",
+          "content": "那你画一幅婚礼现场，不画完不准出来。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:14.2-01:15.2",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": "戏谑嘲讽 / 混响",
+          "content": "这么听话，一点灵魂也没有。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:17.2",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": "嫌弃感",
+          "content": "无趣。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:21.7-01:27.7",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": null,
+          "tone_or_expression": "冷冽沉默",
+          "content": "鹿鸣于沉默地坐在椅子上，拿起画笔蘸取颜料，目光冷冽盯着新人草图。",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "揭示鹿鸣于在家族中的卑微处境，段休冥此时对其产生“无趣”的错误初象。",
+      "relation_deltas": [
+        {
+          "source_id": "C04",
+          "target_id": "C01",
+          "change": "强势压迫，将其视为家族卑微的工具"
+        },
+        {
+          "source_id": "C02",
+          "target_id": "C01",
+          "change": "初次评价为“无趣”，产生认知偏差"
+        }
+      ]
+    },
+    {
+      "beat_id": "B04",
+      "time_range": "01:30.3-01:43.1",
+      "location_id": "LOC_03",
+      "time_of_day": "indoor_lit",
+      "narrative_func": "hook_setup",
+      "camera_and_visual_style": "对比剪辑：画室的静默上色与宴会厅红色气球爆裂、人群欢呼的视觉对冲。",
+      "audio_atmosphere": "司仪高亢的亲吻指令与宾客起哄声穿插在死寂的画室背景中。",
+      "events": [
+        {
+          "t": "01:30.3-01:33.7",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": null,
+          "tone_or_expression": "平静中带嘲弄",
+          "content": "鹿鸣于在画室中静静地给一副婚礼油画上色。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:34.3-01:35.3",
+          "event_type": "offscreen_speech",
+          "actor_or_speaker_id": "LOCAL_司仪",
+          "target_id": "C04",
+          "tone_or_expression": "高亢画外音",
+          "content": "新郎可以亲吻新娘了。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:36.3-01:37.3",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": null,
+          "tone_or_expression": "侧脸讽刺",
+          "content": "鹿鸣于停下画笔，转头看向声音来源方向。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:37.3-01:41.0",
+          "event_type": "offscreen_speech",
+          "actor_or_speaker_id": "LOCAL_宾客",
+          "target_id": "C04",
+          "tone_or_expression": "喧闹",
+          "content": "亲一个，亲一个！",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:37.7-01:41.3",
+          "event_type": "action",
+          "actor_or_speaker_id": "C04",
+          "target_id": null,
+          "tone_or_expression": "娇羞幸福",
+          "content": "宴会厅台上，鹿芊与新郎相拥亲吻。",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "强化鹿鸣于在家族中的“边缘人”处境。",
+      "relation_deltas": []
+    },
+    {
+      "beat_id": "B05",
+      "time_range": "01:43.3-02:13.7",
+      "location_id": "LOC_02",
+      "time_of_day": "indoor_lit",
+      "narrative_func": "persona_contrast",
+      "camera_and_visual_style": "跟随镜头跟随段休冥脚步，色调随之变冷。段休冥端酒杯审视的侧影特写。",
+      "audio_atmosphere": "婚礼音效隐去，取而代之的是充满压迫感的低频BGM。",
+      "events": [
+        {
+          "t": "01:44.7-01:45.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": "冷峻慵懒",
+          "content": "喜气沾完了。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:47.7-01:48.3",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": "低沉果断",
+          "content": "我也该走了。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:55.7",
+          "event_type": "onscreen_text",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "段休冥 段氏暗脉少主",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:00.7-02:02.3",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "审视探究",
+          "content": "段休冥被画室内正背对着他作画的鹿鸣于所吸引，停下脚步。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:05.2",
+          "event_type": "sfx_or_bgm",
+          "actor_or_speaker_id": "ENV",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "【脉冲重音转场】",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "段休冥正式与鹿鸣于视线接触，两人的交集从偶然转为必然。",
+      "relation_deltas": []
+    },
+    {
+      "beat_id": "B06",
+      "time_range": "02:14.3-03:02.3",
+      "location_id": "LOC_03",
+      "time_of_day": "indoor_lit",
+      "narrative_func": "cliffhanger_reversal",
+      "camera_and_visual_style": "手部快切：鲜红颜料涂抹画作。大幅特写骷髅画作的狰狞全貌。眼神对峙特写。",
+      "audio_atmosphere": "危险与张力并存的电子律动。",
+      "events": [
+        {
+          "t": "02:14.3-02:16.3",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": null,
+          "tone_or_expression": "叛逆快感",
+          "content": "鹿鸣于用大面积红色颜料将画作涂成巨大的血红色骷髅头。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:23.7-02:24.3",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "赏识玩味",
+          "content": "漂亮。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:34.3-02:35.3",
+          "event_type": "inner_os",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "猎人视角",
+          "content": "这具身体还不错。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:40.3-02:40.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "直白冷淡",
+          "content": "单身？",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:43.3-02:43.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "玩味回视",
+          "content": "是。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:55.7-02:56.3",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "慵懒挑逗",
+          "content": "睡一个？",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:58.7-02:59.3",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "略感意外",
+          "content": "什么？",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "鹿鸣于通过极端反叛的画作吸引段休冥，并主动发起充满危险气息的成人邀约，命运正式锁定。",
+      "relation_deltas": [
+        {
+          "source_id": "C01",
+          "target_id": "C02",
+          "change": "从完全陌生转为将其锁定为放纵与利用的对象"
+        },
+        {
+          "source_id": "C02",
+          "target_id": "C01",
+          "change": "认知从“无趣”彻底反转为“极致的兴趣”"
+        }
+      ]
+    }
+  ],
+  "continuity_hooks": [
+    "段休冥是否会接受鹿鸣于这充满挑衅的床第邀约？",
+    "鹿芊发现被毁掉的婚礼画后会如何爆发？",
+    "鹿鸣于的这一举动是为了逃离鹿家还是单纯的自毁倾向？"
+  ]
+}

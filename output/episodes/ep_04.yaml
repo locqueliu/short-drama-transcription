@@ -1,0 +1,516 @@
+schema_version: short_drama_ir_v2
+episode_meta:
+  episode_id: EP04
+  episode_num: 4
+  title: 客厅问责断发逃离
+  duration_sec: 211.39
+  recap_overlap_sec: 0.0
+  pacing_pattern: 压抑审判转决绝逃离，由高压豪门规训转场至破釜沉舟的公路出逃。
+  core_arc: 鹿鸣于在鹿家客厅经受长辈的羞辱与禁足后，利用闺蜜造访的机会重获自由，并果断断发抛饰前往机场。
+  primary_twist_time: '03:18.1'
+  cliffhanger_time: '03:30.1'
+appearing_character_ids:
+- C01
+- C04
+- C05
+- C06
+- C07
+- C08
+appearing_location_ids:
+- LOC_05
+- LOC_06
+- LOC_07
+beats:
+- beat_id: B01
+  time_range: 00:00.0-00:32.4
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: hook_setup
+  camera_and_visual_style: 全景交代客厅环境，以马头雕塑转场，快切捕捉C04与C01的肢体与眼神对峙。
+  audio_atmosphere: 中速且略显不稳的悬疑感BGM；C04语速极快且声调高亢。
+  events:
+  - t: '00:00.2'
+    event_type: onscreen_text
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 第二天
+    is_recap_overlap: false
+  - t: 00:00.7-00:02.7
+    event_type: offscreen_speech
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 尖酸刻薄且得意洋洋
+    content: 昨天晚上你可真是大出风头啊
+    is_recap_overlap: false
+  - t: 00:03.2-00:03.7
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 愤怒质问，气势汹汹
+    content: 敢在我的婚礼上闹事
+    is_recap_overlap: false
+  - t: 00:03.7-00:04.2
+    event_type: action
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: null
+    content: C04恼羞成怒挥手欲扇C01耳光，手臂被C01迅速格挡架住
+    is_recap_overlap: false
+  - t: 00:04.7-00:05.7
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C04
+    tone_or_expression: 眼神清冷平静
+    content: C01紧紧握住C04的手腕，近景切至两人僵持的脸部
+    is_recap_overlap: false
+  - t: '00:06.2'
+    event_type: onscreen_text
+    actor_or_speaker_id: C06
+    target_id: null
+    tone_or_expression: null
+    content: 鹿秋良 鹿家家主
+    is_recap_overlap: false
+  - t: 00:07.7-00:08.2
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C04
+    tone_or_expression: 语调淡然
+    content: 鹿芊姐
+    is_recap_overlap: false
+  - t: 00:08.7-00:11.7
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C04
+    tone_or_expression: null
+    content: 我昨晚整晚都在画室画画，没有出风头
+    is_recap_overlap: false
+  - t: 00:12.2-00:12.7
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C04
+    tone_or_expression: null
+    content: 更没有闹事
+    is_recap_overlap: false
+  - t: '00:12.7'
+    event_type: onscreen_text
+    actor_or_speaker_id: C07
+    target_id: null
+    tone_or_expression: null
+    content: 杜文馨 鹿家夫人
+    is_recap_overlap: false
+  - t: 00:13.2-00:14.2
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 指控
+    content: 那画上都被涂了个骷髅头
+    is_recap_overlap: false
+  - t: 00:15.2-00:16.2
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: null
+    content: 你为什么不在原地给我守着
+    is_recap_overlap: false
+  - t: 00:16.7-00:19.7
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C04
+    tone_or_expression: 随口应付
+    content: 我就是饿了，所以提前离开回来
+    is_recap_overlap: false
+  - t: 00:21.2-00:22.2
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 不屑冷笑
+    content: 谁信你说的鬼话
+    is_recap_overlap: false
+  - t: 00:22.7-00:25.2
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 声调拔高
+    content: 我 today 回门老公都没有陪我，都是你害的
+    is_recap_overlap: false
+  - t: 00:29.2-00:31.7
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C07
+    tone_or_expression: 撒泼告状
+    content: 就不应该让她参加我的婚礼
+    is_recap_overlap: false
+  plot_state_delta: 鹿芊借画作被涂改向父母告状，成功将家族矛盾引向鹿鸣于。
+  relation_deltas: []
+- beat_id: B02
+  time_range: 00:32.5-00:54.0
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: persona_contrast
+  camera_and_visual_style: 俯拍展现C07端坐姿态，与站立受审的C01形成阶级压迫感。
+  audio_atmosphere: 沉闷的瓷杯碰撞声；C07嗓音带拖尾，尽显豪门傲慢。
+  events:
+  - t: '00:32.6'
+    event_type: sfx_or_bgm
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 清脆的瓷茶杯盖扣合声
+    is_recap_overlap: false
+  - t: 00:33.2-00:34.2
+    event_type: spoken
+    actor_or_speaker_id: C07
+    target_id: C01
+    tone_or_expression: null
+    content: 鸣于
+    is_recap_overlap: false
+  - t: 00:35.7-00:39.2
+    event_type: spoken
+    actor_or_speaker_id: C07
+    target_id: C01
+    tone_or_expression: 刻薄讲理
+    content: 作为世家女子，应该注意外在形象
+    is_recap_overlap: false
+  - t: 00:40.7-00:44.2
+    event_type: spoken
+    actor_or_speaker_id: C07
+    target_id: C01
+    tone_or_expression: null
+    content: 你看看，一场婚礼下来，大家都在讨论你
+    is_recap_overlap: false
+  - t: 00:44.7-00:46.2
+    event_type: action
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: null
+    content: C06手扶文明棍，另一手转动文玩核桃，眼神锐利
+    is_recap_overlap: false
+  - t: 00:46.7-00:47.7
+    event_type: spoken
+    actor_or_speaker_id: C07
+    target_id: C01
+    tone_or_expression: 凌厉侮辱
+    content: 要不要脸
+    is_recap_overlap: false
+  - t: 00:48.7-00:50.2
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: null
+    content: 就是，不要脸
+    is_recap_overlap: false
+  - t: 00:50.7-00:53.7
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C07
+    tone_or_expression: null
+    content: 对了妈，她昨天还想去后院看祖母呢
+    is_recap_overlap: false
+  plot_state_delta: 鹿芊揭发鹿鸣于私自探望祖母的禁忌，加剧了家主对鹿鸣于的嫌恶。
+  relation_deltas: []
+- beat_id: B03
+  time_range: 00:54.1-01:43.7
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: silent_sabotage
+  camera_and_visual_style: 二楼俯拍视线与楼下近景交叉，表现C06近身施压的微动作。
+  audio_atmosphere: BGM压抑，伴随核桃转动的摩擦音，气压极低。
+  events:
+  - t: 00:54.2-00:54.7
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: null
+    tone_or_expression: null
+    content: 够了
+    is_recap_overlap: false
+  - t: 00:56.7-00:57.7
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C04
+    tone_or_expression: null
+    content: 礼数呢
+    is_recap_overlap: false
+  - t: 00:59.2-01:00.2
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: null
+    tone_or_expression: null
+    content: 都出去
+    is_recap_overlap: false
+  - t: 01:01.7-01:02.7
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: null
+    content: 鸣于留下
+    is_recap_overlap: false
+  - t: 01:10.7-01:12.7
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: null
+    content: 你想去后院看祖母？
+    is_recap_overlap: false
+  - t: 01:15.7-01:19.2
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C06
+    tone_or_expression: 反讽且克制
+    content: 大伯，我也是鹿家人，不能在自己家走动吗？
+    is_recap_overlap: false
+  - t: 01:34.2-01:35.7
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: 低声威胁
+    content: 你想通了？
+    is_recap_overlap: false
+  - t: 01:38.2-01:42.2
+    event_type: action
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: null
+    content: C06伸手轻抚C01鬓边的发簪，C01眼神微颤忍耐
+    is_recap_overlap: false
+  - t: 01:42.7-01:43.7
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: 断其后路
+    content: 做梦
+    is_recap_overlap: false
+  plot_state_delta: 家主鹿秋良展现绝对掌控力，明确拒绝鹿鸣于探视祖母及脱离家族的潜在诉求。
+  relation_deltas: []
+- beat_id: B04
+  time_range: 01:44.7-01:54.7
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: persona_contrast
+  camera_and_visual_style: 侧拍特写展现窒息的掌控感，光影柔和却肃穆。
+  audio_atmosphere: 悠长忧郁的钢琴曲。
+  events:
+  - t: 01:44.7-01:47.7
+    event_type: action
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: null
+    content: 鹿秋良站在鹿鸣于身后整理发丝，鹿鸣于眼神冰冷顺从
+    is_recap_overlap: false
+  - t: 01:52.1-01:53.1
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: 低沉严厉
+    content: 关禁闭。
+    is_recap_overlap: false
+  plot_state_delta: 鹿鸣于被家主正式下令关禁闭，家族压迫达到顶峰。
+  relation_deltas: []
+- beat_id: B05
+  time_range: 01:55.1-02:10.7
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: hook_setup
+  camera_and_visual_style: 远近景切换，鹿霖从明亮的落地窗外走入，打破僵局。
+  audio_atmosphere: BGM转为轻快转场基调。
+  events:
+  - t: 01:55.1-01:56.7
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C06
+    tone_or_expression: null
+    content: 爸。
+    is_recap_overlap: false
+  - t: 01:58.1-02:00.1
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C06
+    tone_or_expression: null
+    content: 徐家小姐来找鸣于。
+    is_recap_overlap: false
+  - t: 01:58.7-01:59.7
+    event_type: onscreen_text
+    actor_or_speaker_id: C08
+    target_id: null
+    tone_or_expression: null
+    content: 鹿霖 鹿家大少爷
+    is_recap_overlap: false
+  - t: 02:03.1-02:05.1
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C06
+    tone_or_expression: 乖巧试探
+    content: 大伯，我可以出去吗？
+    is_recap_overlap: false
+  - t: 02:09.7-02:10.7
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: null
+    content: 当然可以。
+    is_recap_overlap: false
+  plot_state_delta: 徐素月的到来为鹿鸣于提供了临时的行动自由，家主松口准许其外出。
+  relation_deltas: []
+- beat_id: B06
+  time_range: 02:11.1-02:26.7
+  location_id: LOC_05
+  time_of_day: day
+  narrative_func: persona_contrast
+  camera_and_visual_style: 俯拍翻书特写与名表特写，强化古板与奢靡并存的质感。
+  audio_atmosphere: 纸张翻动的清脆SFX，鹿秋良语速极慢。
+  events:
+  - t: 02:15.1-02:17.1
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: null
+    content: 这徐家可是西子城的名流。
+    is_recap_overlap: false
+  - t: 02:16.7-02:18.1
+    event_type: action
+    actor_or_speaker_id: C06
+    target_id: null
+    tone_or_expression: null
+    content: 鹿秋良翻开名为《齐家治国 女德为要》的书籍
+    is_recap_overlap: false
+  - t: 02:18.7-02:19.7
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: null
+    content: 你可以多去社交。
+    is_recap_overlap: false
+  - t: 02:21.1-02:22.1
+    event_type: action
+    actor_or_speaker_id: C06
+    target_id: null
+    tone_or_expression: null
+    content: 鹿秋良查看其劳力士黑水鬼手表
+    is_recap_overlap: false
+  - t: 02:21.7-02:22.1
+    event_type: spoken
+    actor_or_speaker_id: C06
+    target_id: C01
+    tone_or_expression: null
+    content: 两个小时。
+    is_recap_overlap: false
+  plot_state_delta: 鹿秋良设置了两个小时的时间限制，鹿鸣于虚与委蛇获准暂离。
+  relation_deltas: []
+- beat_id: B07
+  time_range: 02:27.1-02:50.1
+  location_id: LOC_06
+  time_of_day: day
+  narrative_func: persona_contrast
+  camera_and_visual_style: 户外全景。白色宝马轿车与徐素月洒脱的个性形成鲜明对比。
+  audio_atmosphere: 汽车引擎声，徐素月声音清亮有力。
+  events:
+  - t: 02:40.1-02:41.1
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C05
+    tone_or_expression: 殷勤讨好
+    content: 素月，你们去哪玩啊？
+    is_recap_overlap: false
+  - t: 02:40.7-02:41.7
+    event_type: onscreen_text
+    actor_or_speaker_id: C05
+    target_id: null
+    tone_or_expression: null
+    content: 徐素月 徐家大小姐
+    is_recap_overlap: false
+  - t: 02:43.7-02:46.7
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C08
+    tone_or_expression: 直爽拒绝
+    content: 不用，我们自己去，烦死了。
+    is_recap_overlap: false
+  plot_state_delta: 鹿鸣于成功与好友会合，并摆脱了鹿霖的跟随。
+  relation_deltas: []
+- beat_id: B08
+  time_range: 02:50.7-03:17.1
+  location_id: LOC_07
+  time_of_day: day
+  narrative_func: cliffhanger_reversal
+  camera_and_visual_style: 车窗内外视线切换。特写摘下发夹的动作，象征逃离束缚。
+  audio_atmosphere: 胎噪背景音。鹿鸣于语调透着破釜沉舟的决绝。
+  events:
+  - t: 02:50.7-02:52.7
+    event_type: spoken
+    actor_or_speaker_id: C08
+    target_id: C01
+    tone_or_expression: null
+    content: 鹿鸣于，你只有两个小时。
+    is_recap_overlap: false
+  - t: 03:04.1-03:06.7
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: null
+    content: 真变态，还鹿鸣于你只有两个小时。
+    is_recap_overlap: false
+  - t: 03:11.7-03:14.7
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: null
+    content: 鹿鸣于伸手利落地摘下头上的珍珠流苏发簪，握在手心
+    is_recap_overlap: false
+  plot_state_delta: 鹿鸣于在车内开始卸下淑女伪装，计划出逃。
+  relation_deltas: []
+- beat_id: B09
+  time_range: 03:18.1-03:31.4
+  location_id: LOC_07
+  time_of_day: day
+  narrative_func: cliffhanger_reversal
+  camera_and_visual_style: 特写车窗抛物镜头，随后远景拍摄轿车驶向大道深处。
+  audio_atmosphere: 环境音转为呼啸风声。鹿鸣于声音极冷。
+  events:
+  - t: 03:18.1-03:18.7
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C05
+    tone_or_expression: 冷静平淡
+    content: 机场。
+    is_recap_overlap: false
+  - t: 03:19.7-03:20.7
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: null
+    content: 鹿鸣于将珍珠发簪扔出窗外，宣告决裂
+    is_recap_overlap: false
+  - t: 03:21.7-03:22.1
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C05
+    tone_or_expression: null
+    content: 英格兰。
+    is_recap_overlap: false
+  - t: 03:22.7-03:24.7
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: null
+    content: 啊？你要去欧洲啊！
+    is_recap_overlap: false
+  - t: 03:25.7-03:28.1
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: null
+    content: 你这一上来就离家出走，这么猛。
+    is_recap_overlap: false
+  - t: 03:30.1-03:31.4
+    event_type: onscreen_text
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 未完待续
+    is_recap_overlap: false
+  plot_state_delta: 鹿鸣于正式开启逃往英格兰的留学出走计划，剧情进入重大转折点。
+  relation_deltas: []
+continuity_hooks:
+- 鹿鸣于能否在两小时时限内顺利登机并逃离鹿家？
+- 鹿家家主发现鹿鸣于失踪后的极端反应？
+- 远在香江寻找‘小野’的段休冥何时会再次追踪到此线索？

@@ -1,0 +1,244 @@
+schema_version: short_drama_ir_v2
+episode_meta:
+  episode_id: EP03
+  episode_num: 3
+  title: 权杖钉地血脉反噬
+  duration_sec: 69.43
+  recap_overlap_sec: 0.0
+  pacing_pattern: 先是紧张的力量较量，随后转入两人较为柔和的私下交谈。
+  core_arc: Lucan 展示了压倒性的力量，让领主当众难堪，也拉近了他与 Selene 的距离。
+  primary_twist_time: '00:22.4'
+  cliffhanger_time: '01:06.6'
+appearing_character_ids:
+- C01
+- C02
+- C04
+- C05
+appearing_location_ids:
+- LOC_06
+beats:
+- beat_id: B01
+  time_range: 00:00.0-00:25.0
+  location_id: LOC_06
+  time_of_day: indoor_lit
+  narrative_func: persona_contrast
+  camera_and_visual_style: 中景握手特写与角色面部特写交叉剪辑；强调紫色魔力特效与Lucan淡定的神情对比。
+  audio_atmosphere: 低沉压抑的BGM，伴随魔力涌动的嗡鸣声；Selene的画外音带有明显的紧张感。
+  events:
+  - t: '00:00.1'
+    event_type: action
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 威严阴冷 / 俯视视线
+    content: 领主C04紧紧握住Lucan的手，试图发动力量试探。
+    is_recap_overlap: false
+  - t: '00:01.6'
+    event_type: offscreen_speech
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: 急促担忧 / 画外音
+    content: No. 【译：不。】
+    is_recap_overlap: false
+  - t: '00:02.8'
+    event_type: offscreen_speech
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: 紧张解说 / 画外音
+    content: Father's unleashing his alpha power. 【译：父亲正在释放他的Alpha之力。】
+    is_recap_overlap: false
+  - t: '00:05.1'
+    event_type: offscreen_speech
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: 笃定担忧 / 画外音
+    content: Lucan's going to buckle. 【译：Lucan会撑不住崩溃的。】
+    is_recap_overlap: false
+  - t: '00:07.1'
+    event_type: action
+    actor_or_speaker_id: C04
+    target_id: null
+    tone_or_expression: 咬牙费力 / 特写
+    content: C04额头渗汗，身后浮现紫色狼魂虚影，全力施压。
+    is_recap_overlap: false
+  - t: '00:10.6'
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 傲慢宣告 / 咬牙强撑
+    content: Our house is one of the oldest guardian bloodlines in Frost Valley. 【译：我们家族是冰霜山谷最古老的守护者血脉之一。】
+    is_recap_overlap: false
+  - t: '00:12.1'
+    event_type: action
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: 炫目魔幻
+    content: 握手处紫色螺旋魔力疯狂流转，试图侵蚀Lucan手臂。
+    is_recap_overlap: false
+  - t: '00:17.1'
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 轻蔑训斥
+    content: We welcome wolves of real strength, 【译：我们欢迎真正有实力的狼族，】
+    is_recap_overlap: false
+  - t: '00:19.1'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C04
+    tone_or_expression: 玩味轻笑 / 特写
+    content: Lucan表情丝毫不动，嘴角甚至挂上一丝嘲讽的弧度。
+    is_recap_overlap: false
+  - t: '00:20.2'
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 冷酷排挤
+    content: not wolfless drifters. 【译：而不是你这种没有狼魂的流浪汉。】
+    is_recap_overlap: false
+  - t: '00:22.4'
+    event_type: sfx_or_bgm
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 能量爆裂声与重音震荡，C04被弹开，狼头权杖P02脱手飞起。
+    is_recap_overlap: false
+  plot_state_delta: 领主C04试图通过Alpha之力震慑Lucan失败，反而被Lucan体内更强大的神秘力量震慑并解除武装。
+  relation_deltas: []
+- beat_id: B02
+  time_range: 00:25.0-00:33.5
+  location_id: LOC_06
+  time_of_day: indoor_lit
+  narrative_func: silent_sabotage
+  camera_and_visual_style: C04震惊的半身景与地面权杖特写；俯拍Lucan俯身捡拾动作。
+  audio_atmosphere: 音效静默后的惊愕喘息；随后转入Lucan淡然的男中音。
+  events:
+  - t: '00:25.1'
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: null
+    tone_or_expression: 极度惊恐失措 / 眼神震颤
+    content: How? My alpha power... It's just gone. 【译：怎么会？我的Alpha之力……竟然消失了。】
+    is_recap_overlap: false
+  - t: '00:28.6'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: P02
+    tone_or_expression: 慢条斯理 / 俯拍动作
+    content: Lucan不紧不慢地走过去，单手捡起掉落在地上的狼头权杖P02。
+    is_recap_overlap: false
+  - t: '00:32.1'
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C04
+    tone_or_expression: 平稳带调侃 / 正面中景
+    content: You dropped your cane. 【译：你权杖掉了。】
+    is_recap_overlap: false
+  plot_state_delta: 领主C04力量反噬导致能力暂时丧失，Lucan反客为主掌控了象征权威的权杖。
+  relation_deltas: []
+- beat_id: B03
+  time_range: 00:33.5-00:50.5
+  location_id: LOC_06
+  time_of_day: indoor_lit
+  narrative_func: persona_contrast
+  camera_and_visual_style: 侧拍两人对峙，通过权杖垂直插入地面的动作展现力量；C04憋红脸拔权杖的特写强化羞辱感。
+  audio_atmosphere: 沉重的金属入地声与C04费力的喘息声；背景乐带有压抑的肃穆感。
+  events:
+  - t: '00:33.9'
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C04
+    tone_or_expression: 若无其事
+    content: Here you go. 【译：给你。】
+    is_recap_overlap: false
+  - t: '00:34.6'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: P02
+    tone_or_expression: 轻描淡写却力重千钧
+    content: Lucan顺手将权杖P02往地上一杵，权杖深陷入坚硬的大理石地砖中。
+    is_recap_overlap: false
+  - t: '00:36.6'
+    event_type: action
+    actor_or_speaker_id: C04
+    target_id: P02
+    tone_or_expression: 不信邪地尝试
+    content: C04伸手去接权杖，发现权杖稳丝不动。
+    is_recap_overlap: false
+  - t: '00:41.1'
+    event_type: action
+    actor_or_speaker_id: C04
+    target_id: P02
+    tone_or_expression: 满脸涨红 / 动作特写
+    content: C04双手紧握权杖拼命向上拔，全身颤抖却无法撼动权杖分毫。
+    is_recap_overlap: false
+  - t: '00:46.6'
+    event_type: action
+    actor_or_speaker_id: C04
+    target_id: null
+    tone_or_expression: 颜面扫地 / 悻悻然离场
+    content: C04自觉丢人，愤恨地甩手离去。领主夫人C05在一旁面带疑虑和轻蔑跟随其后。
+    is_recap_overlap: false
+  plot_state_delta: Lucan以绝对力量优势在不接触的情况下彻底羞辱了领主C04，确立了其在此场景的隐形掌控力。
+  relation_deltas:
+  - source_id: C04
+    target_id: C01
+    change: 由于力量被压制，由纯粹的蔑视转变为惊恐与仇恨交织的挫败感。
+- beat_id: B04
+  time_range: 00:50.5-01:09.4
+  location_id: LOC_06
+  time_of_day: indoor_lit
+  narrative_func: persona_contrast
+  camera_and_visual_style: 中景聚焦两人拉手，通过面部红晕特写与冷酷转身的剪辑，展现Selene内心的挣扎。
+  audio_atmosphere: 柔和的抒情旋律转入冰冷的打击乐收尾；Selene语气从焦急转为清冷。
+  events:
+  - t: '00:51.1'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 满脸急切 / 顾不得礼仪
+    content: Let me see. 【译：让我看看。】
+    is_recap_overlap: false
+  - t: '00:53.5'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 关切备至 / 托起Lucan手腕
+    content: Are you hurt? Is your wrist? 【译：你受伤了吗？你的手腕怎么样？】
+    is_recap_overlap: false
+  - t: '00:58.2'
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 温柔从容 / 眼神锁定
+    content: Are you worried about me? 【译：你是在担心我吗？】
+    is_recap_overlap: false
+  - t: '01:00.1'
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: null
+    tone_or_expression: 羞涩脸红 / 回避视线
+    content: 画面特写Selene脸颊泛起明显红晕，她触电般松开手。
+    is_recap_overlap: false
+  - t: '01:03.7'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 故作清冷 / 傲娇转脸
+    content: Frost Valley doesn't feed useless mouths. 【译：冰霜山谷不养闲人。】
+    is_recap_overlap: false
+  - t: '01:06.6'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 看穿一切的坏笑
+    content: Lucan目送Selene离去，脸上露出一抹意味深长的微笑。
+    is_recap_overlap: false
+  plot_state_delta: Selene在私下场合流露出对Lucan的真情实感，但为了家族尊严在言语上依旧保持强硬。
+  relation_deltas:
+  - source_id: C02
+    target_id: C01
+    change: 好感度进一步提升，但处于极力否认和克制状态。
+continuity_hooks:
+- 领主会为这次受辱报复 Lucan 吗？
+- 家族知道 Lucan 隐藏着这样的力量后会如何反应？
+- Selene 会在什么时候承认自己对 Lucan 的感情？

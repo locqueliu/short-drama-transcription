@@ -1,0 +1,252 @@
+schema_version: short_drama_ir_v2
+episode_meta:
+  episode_id: EP02
+  episode_num: 2
+  title: 涂毁婚画床榻缠绵
+  duration_sec: 111.46
+  recap_overlap_sec: 3.5
+  pacing_pattern: 高能反击开场，随后紧接宿命般的情感纠缠，节奏紧凑且富有张力
+  core_arc: 鹿鸣于通过涂毁婚画公开反击鹿家，却意外与段休冥达成“睡一个”的约定并共度一夜
+  primary_twist_time: '00:29.7'
+  cliffhanger_time: '01:51.2'
+appearing_character_ids:
+- C01
+- C02
+- C04
+appearing_location_ids:
+- LOC_01
+- LOC_02
+- LOC_03
+- LOC_04
+beats:
+- beat_id: B01
+  time_range: 00:00.2-00:23.2
+  location_id: LOC_03
+  time_of_day: indoor_lit
+  narrative_func: hook_setup
+  camera_and_visual_style: 中近景正反打切入，随后转为后景纵深远景与男主特写，利用画室暗调暖光营造私密对峙感
+  audio_atmosphere: 开场抒情钢琴转为轻快欧美流行女声插曲，伴随鹿鸣于决然离去的高跟鞋声
+  events:
+  - t: 00:00.7-00:01.2
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 清冷平静 / 近景正脸
+    content: 睡一个
+    is_recap_overlap: true
+  - t: '00:03.2'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 低沉错愕 / 侧脸近景
+    content: 什么
+    is_recap_overlap: true
+  - t: '00:05.2'
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 淡漠试探 / 近景平视
+    content: 不睡啊
+    is_recap_overlap: false
+  - t: 00:07.2-00:07.7
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 干脆洒脱 / 微微歪头
+    content: 那算了
+    is_recap_overlap: false
+  - t: 00:08.7-00:20.2
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 干脆利落 / 远景纵深
+    content: C01反手提起血红骷髅画作转身走出画室，C02端着酒杯静立原地目送她离开
+    is_recap_overlap: false
+  - t: 00:12.5-00:23.2
+    event_type: sfx_or_bgm
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: 节奏骤变 / 电子鼓点切入
+    content: 响起轻快欧美流行女声插曲，歌词包含 Time is running out
+    is_recap_overlap: false
+  - t: 00:20.7-00:23.2
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 玩味审视 / 仰拍特写
+    content: C02仰头望向二楼方向，神情若有所思且略带笑意
+    is_recap_overlap: false
+  plot_state_delta: 鹿鸣于主动发起挑衅式邀约，虽然暂时离去却成功激发了段休冥的征服欲
+  relation_deltas:
+  - source_id: C02
+    target_id: C01
+    change: 对这个大胆且不按常理出牌的女人产生浓厚兴趣
+- beat_id: B02
+  time_range: 00:23.7-00:54.7
+  location_id: LOC_02
+  time_of_day: indoor_lit
+  narrative_func: public_sabotage
+  camera_and_visual_style: 二楼回廊仰拍与一楼宴会厅俯拍交叉剪辑，配合慢动作坠落特写，强调视觉冲击力
+  audio_atmosphere: 沉重打击音效配合画作坠地闷响，现场宾客的低语议论与新娘的尖叫交织
+  events:
+  - t: 00:23.7-00:29.2
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: LOC_01
+    tone_or_expression: 冷漠决绝 / 仰拍慢镜
+    content: C01走到二楼回廊栏杆边，高举血红骷髅画作朝一楼婚礼现场中心抛下
+    is_recap_overlap: false
+  - t: 00:29.7-00:31.2
+    event_type: action
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: 震撼视觉 / 地面特写
+    content: 画作重重砸落一楼蓝花地毯，画面中心是狰狞的血眼骷髅头覆盖了新人背影
+    is_recap_overlap: false
+  - t: 00:31.7-00:41.2
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C04
+    tone_or_expression: 淡定轻蔑 / 俯仰对视
+    content: 一楼众人惊愕仰望，C01居高临下俯视后露出轻蔑微笑并转身
+    is_recap_overlap: false
+  - t: 00:42.2-00:43.7
+    event_type: offscreen_speech
+    actor_or_speaker_id: LOCAL_宾客
+    target_id: null
+    tone_or_expression: 惋惜议论
+    content: 这么好的画 可惜了
+    is_recap_overlap: false
+  - t: 00:44.2-00:45.2
+    event_type: offscreen_speech
+    actor_or_speaker_id: LOCAL_宾客
+    target_id: null
+    tone_or_expression: 惊恐嫌恶
+    content: 这骷髅头好恐怖啊
+    is_recap_overlap: false
+  - t: 00:48.2-00:49.2
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 歇斯底里 / 俯拍中景
+    content: 那个死女人跑哪去了
+    is_recap_overlap: false
+  - t: 00:51.2-00:51.7
+    event_type: offscreen_speech
+    actor_or_speaker_id: C04
+    target_id: C01
+    tone_or_expression: 崩溃哭喊
+    content: 她毁了我的婚礼
+    is_recap_overlap: false
+  - t: 00:52.2-00:54.7
+    event_type: action
+    actor_or_speaker_id: C04
+    target_id: null
+    tone_or_expression: 愤怒崩溃 / 地面特写
+    content: 鹿芊哭喊着将手中白色捧花狠狠砸在骷髅画作上
+    is_recap_overlap: false
+  plot_state_delta: 鹿鸣于公开毁画，婚礼现场陷入混乱，鹿家颜面扫地
+  relation_deltas:
+  - source_id: C01
+    target_id: C04
+    change: 关系彻底决裂，鹿鸣于公开向鹿芊宣战
+- beat_id: B03
+  time_range: 00:55.2-01:22.7
+  location_id: LOC_02
+  time_of_day: indoor_lit
+  narrative_func: dominant_pursuit
+  camera_and_visual_style: 由跟拍C01独行切为二人近距离对峙，结尾采用大远景展现段休冥扛人的霸道力量感
+  audio_atmosphere: 清脆的高跟鞋声接强力重低音转场，背景响起高亢动感的韩系流行曲
+  events:
+  - t: 00:55.2-00:59.2
+    event_type: sfx_or_bgm
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: 清脆节奏
+    content: C01从容沿二楼走廊离去，高跟鞋声在空荡走廊回响
+    is_recap_overlap: false
+  - t: 00:59.7-01:05.7
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 强势霸道 / 近景拉扯
+    content: C02大步追上，一把拽住C01手臂将其拉入怀中，两人贴身对视
+    is_recap_overlap: false
+  - t: '01:07.2'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 低沉哑然带笑意 / 侧脸特写
+    content: 行
+    is_recap_overlap: false
+  - t: '01:08.2'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 慵懒蛊惑 / 耳语
+    content: 睡
+    is_recap_overlap: false
+  - t: 01:08.7-01:22.7
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 强势暧昧 / 全景移动跟拍
+    content: C02弯腰俯身将C01直接扛上肩头，迈大步离开二楼走廊
+    is_recap_overlap: false
+  plot_state_delta: 段休冥正式接受鹿鸣于的“邀约”，两人脱离公共视线进入私密空间
+  relation_deltas:
+  - source_id: C02
+    target_id: C01
+    change: 从旁观者变为参与者，掌控了行动的主导权
+- beat_id: B04
+  time_range: 01:23.2-01:51.2
+  location_id: LOC_04
+  time_of_day: indoor_lit
+  narrative_func: intimate_climax_cliffhanger
+  camera_and_visual_style: 蓝调纱帘虚化前景，配合温暖烛光下的大床贴面特写，通过光影流转表现情欲流动
+  audio_atmosphere: 浪漫抒情插曲推向高潮后渐弱，保留清晰的低语呼吸声
+  events:
+  - t: 01:23.2-01:27.2
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 温柔克制 / 纱帘隔景
+    content: C02将C01轻柔放倒在白色大床上，蓝色纱帘微微晃动
+    is_recap_overlap: false
+  - t: 01:27.7-01:43.2
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 深情缠绵 / 多角度贴面
+    content: 两人在床上相拥热吻，C01闭眼回应，呼吸交缠
+    is_recap_overlap: false
+  - t: 01:45.2-01:45.7
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 低沉沙哑带试探 / 耳语
+    content: 第一次啊
+    is_recap_overlap: false
+  - t: 01:48.7-01:49.2
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 轻柔含糊 / 仰望
+    content: 嗯
+    is_recap_overlap: false
+  - t: 01:49.7-01:51.2
+    event_type: onscreen_text
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: 白闪转场
+    content: 未完待续
+    is_recap_overlap: false
+  plot_state_delta: 两人确定亲密关系，段休冥意外发现鹿鸣于的纯真，关系产生质变
+  relation_deltas:
+  - source_id: C02
+    target_id: C01
+    change: 从好奇转为深度的占有欲与复杂的情愫
+continuity_hooks:
+- 鹿鸣于在这一夜后将如何面对鹿家的疯狂报复？
+- 段休冥在得知鹿鸣于是第一次后，对待这段关系的真实态度是否会改变？
+- 那幅血红骷髅画作在鹿家和西子城社交圈会引发怎样的后续地震？

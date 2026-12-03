@@ -1,0 +1,315 @@
+schema_version: short_drama_ir_v2
+episode_meta:
+  episode_id: EP04
+  episode_num: 4
+  title: 晚宴飞刀御刃对峙
+  duration_sec: 90.7
+  recap_overlap_sec: 0.0
+  pacing_pattern: 前半段文戏铺垫家庭矛盾，中后段通过高频快切展现餐桌暗战，节奏由缓入急，最终以魔幻异能对峙收尾。
+  core_arc: 领主夫人因轻视Lucan而在晚宴发难，Lucan仅用餐叉便化解其飞刀攻击并予以后辈式调侃。
+  primary_twist_time: '01:09.1'
+  cliffhanger_time: '01:27.6'
+appearing_character_ids:
+- C01
+- C02
+- C03
+- C04
+- C05
+appearing_location_ids:
+- LOC_07
+beats:
+- beat_id: B01
+  time_range: 00:00.0-00:16.8
+  location_id: LOC_07
+  time_of_day: indoor_lit
+  narrative_func: persona_contrast
+  camera_and_visual_style: 中景双人镜头切换至近景特写，通过食物（烤鸡）作为视觉媒介连接父女，Selene侧脸入镜营造压迫感。
+  audio_atmosphere: 轻快的提琴背景乐，夹杂着Mia稚嫩的笑声，与Selene压抑的警告声形成温差。
+  events:
+  - t: '00:01.3'
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C01
+    tone_or_expression: 兴奋炫耀 / 举起烤鸡特写
+    content: Daddy, I can eat this whole chicken in one bite. 【译：爸爸，我一口就能把这整只鸡吃掉！】
+    is_recap_overlap: false
+  - t: '00:04.1'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C03
+    tone_or_expression: 宠溺戏谑 / 嘴角微扬特写
+    content: Lucan微笑着看着Mia，享受温馨时刻。
+    is_recap_overlap: false
+  - t: '00:04.3'
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C03
+    tone_or_expression: 从容温和 / 中景
+    content: Mia, what did Daddy tell you? 【译：米娅，爸爸是怎么跟你说的？】
+    is_recap_overlap: false
+  - t: '00:07.1'
+    event_type: action
+    actor_or_speaker_id: C03
+    target_id: C01
+    tone_or_expression: 乖巧但调皮 / 放下烤鸡
+    content: Mia听话地把烤鸡放回盘子，露出讨好的笑容。
+    is_recap_overlap: false
+  - t: '00:09.6'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 焦急低声警告 / 侧面近景
+    content: Lucan, I don't know why my father let you off so easily, but the rest of them won't. So keep your head
+      down. 【译：卢肯，我不知道我父亲为什么这么轻易放过你，但其他人不会，所以给我低调点。】
+    is_recap_overlap: false
+  plot_state_delta: 确立Lucan在家族中的处境：虽有女儿相伴，但在Frost Valley高层眼中仍是不受欢迎的异类。
+  relation_deltas: []
+- beat_id: B02
+  time_range: 00:16.8-00:37.1
+  location_id: LOC_07
+  time_of_day: indoor_lit
+  narrative_func: hook_setup
+  camera_and_visual_style: 交叉剪辑，领主夫妇的私语伴随阴影效果，Lucan淡定用餐的特写作为插叙。
+  audio_atmosphere: 音乐转为低沉且带有阴谋感，伴随高频的刀叉碰撞金属声。
+  events:
+  - t: '00:17.1'
+    event_type: action
+    actor_or_speaker_id: C05
+    target_id: C04
+    tone_or_expression: 不满与质疑 / 凌厉的眼神
+    content: 领主夫人侧头看向领主，满脸的不屑与责备。
+    is_recap_overlap: false
+  - t: '00:19.4'
+    event_type: offscreen_speech
+    actor_or_speaker_id: C05
+    target_id: C04
+    tone_or_expression: 尖刻质疑 / 画外音
+    content: Weren't you too soft on him? 【译：你是不是对他太仁慈了？】
+    is_recap_overlap: false
+  - t: '00:23.1'
+    event_type: offscreen_speech
+    actor_or_speaker_id: C05
+    target_id: C04
+    tone_or_expression: 挑拨与命令 / 画外音
+    content: You should have used your Alpha power to drive him out. 【译：你本该用你的Alpha之力把他轰出去。】
+    is_recap_overlap: false
+  - t: '00:26.1'
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C05
+    tone_or_expression: 自我怀疑与沙哑 / 眉头紧锁
+    content: He completely brushed off my Alpha power. 【译：他完全无视了我的Alpha之力。】
+    is_recap_overlap: false
+  - t: '00:31.9'
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C04
+    tone_or_expression: 轻蔑且不信 / 嘴角冷笑
+    content: I don't buy it. 【译：我不信。】
+    is_recap_overlap: false
+  - t: '00:33.1'
+    event_type: spoken
+    actor_or_speaker_id: C04
+    target_id: C05
+    tone_or_expression: 激将与无奈 / 眼神对峙
+    content: Then try it yourself. 【译：那你就亲自试试。】
+    is_recap_overlap: false
+  - t: '00:34.1'
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C04
+    tone_or_expression: 自信且狠毒 / 正面近景
+    content: Watch me. I'll have him crawling out of Frost Valley on his own. 【译：看着吧，我会让他自己爬出冰霜山谷。】
+    is_recap_overlap: false
+  plot_state_delta: 领主夫人不信丈夫的挫败，决定亲自使用武力/异能驱逐Lucan。
+  relation_deltas:
+  - source_id: C05
+    target_id: C01
+    change: 敌意由嫌弃升级为准备实质性的武力攻击
+- beat_id: B03
+  time_range: 00:37.1-00:48.4
+  location_id: LOC_07
+  time_of_day: indoor_lit
+  narrative_func: persona_contrast
+  camera_and_visual_style: 平视角度拍摄餐桌社交冲突，重点捕捉领主夫人的傲慢脸孔。
+  audio_atmosphere: 低音鼓点提示冲突升级。
+  events:
+  - t: '00:37.1'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: 旁若无人 / 切肉特写
+    content: Lucan全然不顾周围的敌意，低头享用牛肉。
+    is_recap_overlap: false
+  - t: '00:40.1'
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 严厉斥责 / 正面近景
+    content: In this house, elders eat first. Were you raised by rabid wolves? 【译：在这一家，长辈先动筷。你是被疯狼养大的吗？】
+    is_recap_overlap: false
+  - t: '00:45.3'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C05
+    tone_or_expression: 悠闲咀嚼 / 挑衅的目光
+    content: Lucan慢慢吞下嘴里的肉，完全没有道歉的意思。
+    is_recap_overlap: false
+  - t: '00:46.6'
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C05
+    tone_or_expression: 理所当然 / 半身特写
+    content: Meat on the table is meant to be eaten. 【译：桌上的肉就是拿来吃的。】
+    is_recap_overlap: false
+  plot_state_delta: Lucan公然通过违反礼仪来挑战领主夫人的权威。
+  relation_deltas: []
+- beat_id: B04
+  time_range: 00:48.4-00:58.3
+  location_id: LOC_07
+  time_of_day: indoor_lit
+  narrative_func: action_skirmish
+  camera_and_visual_style: 手持摄影晃动感配合飞刀的破空特效，特写钉入木门的餐刀。
+  audio_atmosphere: 尖锐的金属划空声，Selene的声音充满紧迫感。
+  events:
+  - t: '00:50.1'
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 咬牙切齿 / 极度愤怒
+    content: You insolent little... 【译：你这个无礼的畜生……】
+    is_recap_overlap: false
+  - t: '00:51.6'
+    event_type: action
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 雷霆出手 / 挥手动作
+    content: 领主夫人猛拍桌面，御使一柄餐刀射向Lucan。
+    is_recap_overlap: false
+  - t: '00:52.6'
+    event_type: sfx_or_bgm
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 餐刀精准避开Lucan头部，狠狠钉入他身后的木门雕花中。
+    is_recap_overlap: false
+  - t: '00:53.6'
+    event_type: offscreen_speech
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 惊恐哀求 / 极速低语
+    content: My mother's the finest blade in the North! You won't win! Just give in! 【译：我母亲是北方第一刀客！你赢不了的！快认输吧！】
+    is_recap_overlap: false
+  plot_state_delta: 第一轮实质性攻击发生，Selene揭示了夫人的战力地位，强化危机感。
+  relation_deltas: []
+- beat_id: B05
+  time_range: 00:58.3-01:21.8
+  location_id: LOC_07
+  time_of_day: indoor_lit
+  narrative_func: skill_demonstration
+  camera_and_visual_style: 升格特写捕捉 Lucan 手持餐叉格挡飞刀的火星，慢动作切肉并稳健分餐。
+  audio_atmosphere: 密集的8次金属碰撞声，伴随Mia崇拜的童声。
+  events:
+  - t: '00:59.1'
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C02
+    tone_or_expression: 自信且自豪 / 边吃边说
+    content: Don't worry, Mommy! Daddy cuts meat without even looking. 【译：别担心妈妈！爸爸不用看就能切肉。】
+    is_recap_overlap: false
+  - t: '01:02.6'
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 极端挑衅 / 傲慢抬头
+    content: Oh? Then have him pick up a blade and show me. 【译：哦？那就让他拿起刀向我展示一下。】
+    is_recap_overlap: false
+  - t: '01:05.1'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C05
+    tone_or_expression: 玩世不恭 / 只用餐叉
+    content: Lucan抛起整只鸡腿，仅用餐叉应对夫人的后续攻击。
+    is_recap_overlap: false
+  - t: 01:09.1-01:10.7
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: 肉眼难辨的极速 / 4次碰撞
+    content: Lucan用餐叉连续4次精准撞击飞来的餐刀，火花四溅。
+    is_recap_overlap: false
+  - t: 01:12.1-01:13.5
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: 绝对控制力 / 终结对抗
+    content: 再次发生4次激烈碰撞，Lucan最终用餐叉稳稳压制住最后一把飞旋的餐刀。
+    is_recap_overlap: false
+  - t: '01:15.1'
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C03
+    tone_or_expression: 举重若轻 / 盘子接肉
+    content: Lucan将完美切好的肉块推到Mia面前。
+    is_recap_overlap: false
+  - t: '01:17.1'
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C05
+    tone_or_expression: 极度从容的讽刺 / 特写
+    content: I'm sorry to ask for more food from my mother-in-law on my first day. 【译：真抱歉在进门第一天就找丈母娘要吃的。】
+    is_recap_overlap: false
+  - t: '01:20.6'
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C05
+    tone_or_expression: 天真补刀 / 甜美微笑
+    content: Thank you, Grandma. 【译：谢谢奶奶。】
+    is_recap_overlap: false
+  plot_state_delta: Lucan展示了跨越层级的战斗技巧，将敌人的致命攻击转化为日常的“切肉”，造成极大的心理落差。
+  relation_deltas:
+  - source_id: C02
+    target_id: C01
+    change: 被Lucan表现出的惊人实力初步震慑，认知产生动摇
+- beat_id: B06
+  time_range: 01:21.8-01:30.7
+  location_id: LOC_07
+  time_of_day: indoor_lit
+  narrative_func: cliffhanger_reversal
+  camera_and_visual_style: 特效光晕强化，夫人眼部的蓝光近景，全景展示刀阵起飞，压迫感推至顶峰。
+  audio_atmosphere: 音效骤然沉重，高分贝的超自然鸣响。
+  events:
+  - t: '01:22.1'
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C03
+    tone_or_expression: 暴戾狂怒 / 双眼泛蓝光
+    content: Who's your grandma? 【译：谁是你奶奶？】
+    is_recap_overlap: false
+  - t: '01:24.1'
+    event_type: action
+    actor_or_speaker_id: C05
+    target_id: null
+    tone_or_expression: null
+    content: 领主夫人双手按桌，发动超自然的Alpha之力（蓝光异能）。
+    is_recap_overlap: false
+  - t: '01:25.1'
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 极度恐惧 / 瞳孔地震
+    content: Oh no, Mom means business. 【译：糟了，我妈动真格了。】
+    is_recap_overlap: false
+  - t: '01:27.6'
+    event_type: action
+    actor_or_speaker_id: ENV
+    target_id: C01
+    tone_or_expression: null
+    content: 宴会桌上所有的餐刀腾空而起，形成半圆阵列对准Lucan的头部和胸口。
+    is_recap_overlap: false
+  plot_state_delta: 领主夫人不再隐藏实力，开启异能模式进行饱和式攻击，悬念锁定在Lucan如何应对刀阵。
+  relation_deltas: []
+continuity_hooks:
+- 领主夫人全功率开启Alpha异能，Lucan是否能继续仅凭餐具维持神秘平民身份？
+- 面对波及女儿的刀阵威胁，Lucan是否会动用真正的狼王威压进行反制？
+- 领主本人（C04）是否会在此时介入阻止这场致命对局？

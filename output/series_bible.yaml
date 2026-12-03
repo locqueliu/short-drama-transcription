@@ -1,0 +1,239 @@
+drama_title: 暂定剧名：鹿鸣于与段休冥
+genre_tags:
+- 现代都市
+- 豪门恩怨
+- 暗黑言情
+- 强强拉扯
+- 世家秘辛
+proper_noun_glossary:
+- 鹿鸣于
+- 鸣于
+- 小野
+- 鹿家二小姐
+- 段休冥
+- 段氏暗脉少主
+- 段
+- 香江段家
+- 公海大鲨鱼
+- 詹祥
+- 暗脉文将
+- 鹿芊
+- 鹿家大小姐
+- 鹿秋良
+- 杜文馨
+- 鹿霖
+- 鹿祖母
+- 王奇
+- 徐素月
+- 素月
+- 徐家
+- 鹿家
+- 西子城
+- 香江
+- 英格兰
+- 皇家艺术学院
+characters:
+- id: C01
+  canonical_name: 鹿鸣于
+  aliases_and_titles:
+  - 鸣于
+  - 小野
+  - 鹿家二小姐
+  gender: female
+  voice_signature: 清冷克制、略带慵懒感的中青年女声，语调平静却常暗藏锋芒
+  visual_anchor: 20岁出头女性，黑色长发常盘起并佩戴珍珠流苏发簪或发卡，常穿白色无袖改良旗袍或千鸟格背心裙叠穿白衬衫，外出时搭白色毛领大衣
+  persona_brief: 表面是受鹿家打压与苛责的二小姐，实则叛逆清醒、极具主见，因三年前未能见祖母而对家族彻底寒心，决定前往伦敦皇家艺术学院留学并借机逃离鹿家
+  reference_frames:
+  - episode_num: 1
+    t_sec: 164.5
+    note: 白色旗袍造型清晰正脸
+  - episode_num: 4
+    t_sec: 3.9
+    note: 客厅对峙清晰正脸
+- id: C02
+  canonical_name: 段休冥
+  aliases_and_titles:
+  - 段氏暗脉少主
+  - 暗脉少主
+  - 哥
+  gender: male
+  voice_signature: 低沉慵懒且极具磁性的青年男声，情绪起伏不大却自带压迫感
+  visual_anchor: 25岁左右男性，黑色中长短发，左耳戴黑色耳钉，常穿黑底银格纹丝绒浴袍式长衫、黑色中长款外套或改良中式立领外袍
+  persona_brief: 香江段氏暗脉少主，传闻心狠手辣、权势滔天；在婚礼上被鹿鸣于的叛逆与气质吸引，春风一度后对其念念不忘并全城搜寻
+  reference_frames:
+  - episode_num: 1
+    t_sec: 113.5
+    note: 黑格纹丝绒长衫清晰正脸
+  - episode_num: 3
+    t_sec: 120.5
+    note: 酒店房间醒来后清晰正脸
+- id: C03
+  canonical_name: 詹祥
+  aliases_and_titles:
+  - 暗脉文将
+  gender: male
+  voice_signature: 清朗稳重、低沉磁性的青年男声，说话条理分明
+  visual_anchor: 25岁左右男性，黑色短发，常穿黑色西装与黑衬衫或黑色高领毛衣，曾佩戴星形胸针、项链与手表
+  persona_brief: 段氏暗脉文将，段休冥的得力亲信与副手，行事谨慎稳重，时常提醒段休冥保持低调并协助其寻人
+  reference_frames:
+  - episode_num: 1
+    t_sec: 45.5
+    note: 黑西装配星形胸针清晰正脸
+  - episode_num: 1
+    t_sec: 8.5
+    note: 正脸带暗脉文将名牌花字
+- id: C04
+  canonical_name: 鹿芊
+  aliases_and_titles:
+  - 鹿家大小姐
+  gender: female
+  voice_signature: 傲慢刁蛮、情绪激动时尖锐凌厉的青年女声
+  visual_anchor: 23岁左右女性，长卷发、红唇，佩戴双C耳环，婚礼上穿白色深V亮片泡泡袖短裙，次日换穿酒红色修身V领开叉长裙
+  persona_brief: 傲慢跋扈的鹿家大小姐，新婚之夜强迫鹿鸣于在画室画婚礼现场，次日又在客厅带头指责鹿鸣于婚礼闹事
+  reference_frames:
+  - episode_num: 1
+    t_sec: 68.5
+    note: 婚礼白裙清晰正脸
+  - episode_num: 4
+    t_sec: 3.3
+    note: 红裙指责鹿鸣于时清晰正脸
+- id: C05
+  canonical_name: 徐素月
+  aliases_and_titles:
+  - 徐家大小姐
+  - 素月
+  gender: female
+  voice_signature: 爽朗清脆、灵动直率的青年女声，语速较快
+  visual_anchor: 20岁左右女性，利落短发，身穿白色呢子外套内搭细条纹领结或领带
+  persona_brief: 徐家大小姐，鹿鸣于的知心闺蜜，消息灵通，在鹿家替鹿鸣于解围接其外出，并向其科普香江段氏暗脉少主传闻
+  reference_frames:
+  - episode_num: 4
+    t_sec: 160.2
+    note: 正脸带徐家大小姐名牌花字
+- id: C06
+  canonical_name: 鹿秋良
+  aliases_and_titles:
+  - 鹿家家主
+  gender: male
+  voice_signature: 低沉威严的中年男声，话语简短不容置疑
+  visual_anchor: 50岁左右男性，短发背头，戴无框眼镜，身穿黑色中式立领上装
+  persona_brief: 鹿家家主，唯家族利益与颜面至上，冷漠审视鹿鸣于并罚其关禁闭两小时
+  reference_frames:
+  - episode_num: 4
+    t_sec: 6.0
+    note: 正脸带鹿家家主名牌花字
+- id: C07
+  canonical_name: 杜文馨
+  aliases_and_titles:
+  - 鹿家夫人
+  gender: female
+  voice_signature: 傲慢刻薄、言辞犀利的中年女声
+  visual_anchor: 50岁左右女性，精致盘发，佩戴珍珠项链与耳环，身穿深蓝色长裙外搭灰色皮草披肩
+  persona_brief: 鹿家夫人，对鹿鸣于极尽挑剔苛责，动辄以世家女子规矩打压对方
+  reference_frames:
+  - episode_num: 4
+    t_sec: 12.5
+    note: 正脸带鹿家夫人名牌花字
+- id: C08
+  canonical_name: 鹿霖
+  aliases_and_titles:
+  - 鹿家大少爷
+  gender: male
+  voice_signature: 温和克制的青年男声
+  visual_anchor: 25岁左右男性，黑发背头，戴无框眼镜，身穿米色西装三件套配深绿衬衫
+  persona_brief: 鹿家大少爷，表面温文尔雅，在客厅通报徐素月来访为鹿鸣于争取外出机会，并在院外提醒其注意时间
+  reference_frames:
+  - episode_num: 4
+    t_sec: 118.5
+    note: 正脸带鹿家大少爷名牌花字
+- id: C09
+  canonical_name: 王奇
+  aliases_and_titles:
+  - 管家
+  gender: male
+  voice_signature: 低沉严肃的成年男声
+  visual_anchor: 30岁左右男性，短发大背头，身穿黑西装、白衬衫系领带
+  persona_brief: 鹿家管家，三年前奉鹿家高层之命将房门反锁，冷酷阻拦鹿鸣于探望病危或被软禁的鹿祖母
+  reference_frames:
+  - episode_num: 5
+    t_sec: 23.3
+    note: 正脸带管家名牌花字
+- id: C10
+  canonical_name: 鹿祖母
+  aliases_and_titles:
+  - 祖母
+  - 奶奶
+  gender: female
+  voice_signature: 苍老沙哑、痛苦无助的老年女声
+  visual_anchor: 70岁左右老年女性，满头银发，身穿蓝色上衣
+  persona_brief: 鹿鸣于最牵挂的亲人，三年前被反锁在房间内，隔门痛苦呼唤孙女鹿鸣于
+  reference_frames:
+  - episode_num: 5
+    t_sec: 43.5
+    note: 门内回望清晰正脸
+locations:
+- id: LOC_01
+  name: 婚礼酒店·一楼宴会厅
+  visual_desc: 空间开阔的婚礼仪式大厅，设有婚礼红毯与亲吻台，正上方可被二楼回廊直接俯瞰
+- id: LOC_02
+  name: 婚礼酒店·二楼回廊
+  visual_desc: 位于宴会厅上方的高层走廊与栏杆观礼区，视野开阔可俯瞰楼下婚礼现场，毗邻酒店画室
+- id: LOC_03
+  name: 婚礼酒店·画室
+  visual_desc: 酒店内相对私密的作画空间，摆放画架与婚礼画作，为鹿鸣于改画及初遇段休冥之处
+- id: LOC_04
+  name: 酒店套房卧室
+  visual_desc: 布置精致的高档酒店卧室，内有白色大床、床头柜与单人沙发，为鹿鸣于与段休冥共度一夜之地
+- id: LOC_05
+  name: 鹿家别墅·客厅
+  visual_desc: 欧式装修的豪门别墅客厅，摆有白色陶瓷马头雕塑及多组沙发，鹿家众人在此审问鹿鸣于
+- id: LOC_06
+  name: 鹿家别墅·户外林荫道
+  visual_desc: 别墅院外的林荫道路，鹿霖送别并提醒鹿鸣于之处，亦是徐素月停车接应之地
+- id: LOC_07
+  name: 徐素月轿车车内
+  visual_desc: 行驶中的现代轿车后座，窗外街景掠过，鹿鸣于在此与徐素月谈心、扔掉发饰并与段氏豪车擦肩对视
+- id: LOC_08
+  name: 鹿家老宅·天井与祖母房门外
+  visual_desc: 三年前回忆中的中式宅院天井与紧锁木门外，光影压抑，是鹿鸣于被管家王奇阻拦之地
+- id: LOC_09
+  name: 段氏加长豪车车内
+  visual_desc: 奢华宽敞的加长豪车后座，段休冥与詹祥在此商议寻人并与鹿鸣于所乘车辆擦肩交汇
+key_props:
+- id: P01
+  name: 婚礼血红骷髅画作
+  owner_or_rel: C01
+  symbolic_func: 鹿鸣于将鹿芊逼迫绘制的婚礼画涂改为狰狞血红骷髅，象征她对虚伪家族的反抗，也直接吸引段休冥走入画室
+- id: P02
+  name: 珍珠流苏发簪/发夹
+  owner_or_rel: C01
+  symbolic_func: 代表鹿家世家规范的束缚，第4集鹿鸣于在车内将其摘下扔出窗外，宣告与鹿家决裂
+- id: P03
+  name: 白色无袖改良旗袍
+  owner_or_rel: C01
+  symbolic_func: 鹿鸣于的核心视觉锚点，也是段休冥与詹祥全城搜寻她的关键外貌线索
+- id: P04
+  name: 黑色耳钉
+  owner_or_rel: C02
+  symbolic_func: 段休冥冷冽不羁、游走暗脉之主身份的标志性细节配饰
+episode_map:
+- episode_num: 1
+  working_title: 画室夜遇惊鸿邀约
+  summary: 段休冥（C02）与詹祥（C03）在婚礼酒店二楼回廊（LOC_02）俯瞰一楼宴会厅（LOC_01）时注意到离席的鹿鸣于（C01）。鹿鸣于被新娘鹿芊（C04）关在画室（LOC_03）逼画婚礼，却反手将画作涂改成血红骷髅。被她吸引的段休冥走入画室，鹿鸣于打量对方后直白提出想睡他。
+  ending_hook: 鹿鸣于（C01）与段休冥（C02）近距离对视，画面定格于鹿鸣于说出“睡一个”及段休冥错愕反问“什么”的瞬间。
+- episode_num: 2
+  working_title: 涂毁婚画床榻缠绵
+  summary: 鹿鸣于（C01）在婚礼画廊区作弄破坏了婚礼艺术画后离开，段休冥（C02）将其寻回并带入酒店套房卧室（LOC_04），两人在床榻上亲密拥吻，气氛暧昧升温。
+  ending_hook: 段休冥（C02）询问鹿鸣于（C01）是否是第一次，画面定格在两人深情对视的特写上。
+- episode_num: 3
+  working_title: 晨起人空全城寻踪
+  summary: 鹿鸣于（C01）与段休冥（C02）在酒店套房卧室（LOC_04）大床上醒来并亲密对话，随后鹿鸣于悄然穿好白色旗袍离开。段休冥醒来发现人去楼空，独自坐在单人沙发上抽烟并致电手下全力寻找这名女子。
+  ending_hook: 镜头扫过凌乱的酒店大床与床头柜，留下段休冥（C02）全城寻人的悬念。
+- episode_num: 4
+  working_title: 客厅问责断发逃离
+  summary: 次日清晨，鹿芊（C04）在鹿家别墅客厅（LOC_05）带头指责鹿鸣于（C01）在婚礼上闹事，鹿夫人杜文馨（C07）苛责其有失体统，家主鹿秋良（C06）罚她关禁闭两小时。大少爷鹿霖（C08）通报徐素月（C05）来访，鹿鸣于趁机获准外出两小时，在林荫道（LOC_06）坐上徐素月的车（LOC_07）离开并摘下发饰扔出窗外。
+  ending_hook: 鹿鸣于（C01）在轿车后座将代表家族束缚的发饰抛向窗外，画面定格在其冷冽侧脸特写上。
+- episode_num: 5
+  working_title: 旧忆刺痛车窗重逢
+  summary: 鹿鸣于（C01）在车内（LOC_07）告知闺蜜徐素月（C05）自己决定离家出走并前往伦敦皇家艺术学院读研，回忆起三年前在老宅天井（LOC_08）被管家王奇（C09）锁门阻拦、无法探望房内鹿祖母（C10）的痛楚。徐素月随后向其科普香江段氏暗脉少主的恐怖传闻；与此同时，段休冥（C02）与詹祥（C03）正乘加长豪车（LOC_09）寻找旗袍女子，两车擦肩而过。
+  ending_hook: 段休冥（C02）在豪车后座转头望向窗外，与隔壁车内的鹿鸣于（C01）隔着车窗意外目光交汇，画面定格。

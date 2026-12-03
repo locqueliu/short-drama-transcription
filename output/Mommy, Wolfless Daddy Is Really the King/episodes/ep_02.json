@@ -1,0 +1,662 @@
+{
+  "schema_version": "short_drama_ir_v2",
+  "episode_meta": {
+    "episode_id": "EP02",
+    "episode_num": 2,
+    "title": "月神立誓城堡试探",
+    "duration_sec": 128.13,
+    "recap_overlap_sec": 0.0,
+    "pacing_pattern": "仪式显圣确立羁绊 -> 萌娃调侃缓和转场 -> 城堡门前立威交锋 -> 主殿受辱与童言立旗 -> Alpha握手试探悬念收尾",
+    "core_arc": "Lucan与Selene在月神殿缔结惊世血脉誓言后携Mia返回冰霜山谷城堡，顶住领主夫人的公开羞辱并正面迎击领主的Alpha威压试探。",
+    "primary_twist_time": "00:10.6",
+    "cliffhanger_time": "02:04.0"
+  },
+  "appearing_character_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "LOCAL_月神殿祭司"
+  ],
+  "appearing_location_ids": [
+    "LOC_04",
+    "LOC_05",
+    "LOC_06"
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "time_range": "00:00.0-00:21.1",
+      "location_id": "LOC_04",
+      "time_of_day": "indoor_lit",
+      "narrative_func": "bond_initiation",
+      "camera_and_visual_style": "全景开场，月神殿穹顶新月天窗投射神圣强光；随后切特写展现祭司系结符文布带及胸口涌出的红色丝线特效，视觉风格庄严神秘。",
+      "audio_atmosphere": "肃穆空灵的仪式感背景音，伴随祭司低沉而神圣的吟诵，红线涌出时带有轻微的能量流动声效。",
+      "events": [
+        {
+          "t": "00:00.1-00:01.0",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "肃穆沉静",
+          "content": "Lucan与Selene背对镜头，并排站在祭坛前，新月形光束正中二人。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:01.1-00:02.8",
+          "event_type": "action",
+          "actor_or_speaker_id": "LOCAL_月神殿祭司",
+          "target_id": "C01",
+          "tone_or_expression": "虔诚熟练",
+          "content": "祭司将印有符文的白色布带（P05）紧紧缠绕在Lucan与Selene交握的手上。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:02.9-00:04.1",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "LOCAL_月神殿祭司",
+          "target_id": "C01",
+          "tone_or_expression": "低沉庄重",
+          "content": "Before the Moon Goddess, 【译：在月神面前，】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:04.2-00:05.3",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "LOCAL_月神殿祭司",
+          "target_id": "C01",
+          "tone_or_expression": "低沉庄重",
+          "content": "from this night hence. 【译：从今夜起。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:05.4-00:06.5",
+          "event_type": "sfx_or_bgm",
+          "actor_or_speaker_id": "ENV",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "Lucan胸口伤痕处燃起红色光点，随后Selene胸口也涌现出一道游走的红光。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:06.6-00:07.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "LOCAL_月神殿祭司",
+          "target_id": "C01",
+          "tone_or_expression": "庄严宣告",
+          "content": "Walk as one, 【译：同心并进，】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:07.6-00:08.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "LOCAL_月神殿祭司",
+          "target_id": "C01",
+          "tone_or_expression": "庄严宣告",
+          "content": "hunt as one, 【译：共同狩猎，】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:08.6-00:10.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "LOCAL_月神殿祭司",
+          "target_id": "C01",
+          "tone_or_expression": "庄严宣告",
+          "content": "guard one hearth. 【译：守护同一炉火。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:10.6-00:12.0",
+          "event_type": "action",
+          "actor_or_speaker_id": "ENV",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "无数红色血脉红线从二人胸口爆发出，像激光一样充满整个神殿空间。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:12.1-00:13.5",
+          "event_type": "offscreen_speech",
+          "actor_or_speaker_id": "LOCAL_月神殿祭司",
+          "target_id": null,
+          "tone_or_expression": "难以置信的颤抖",
+          "content": "For an ordinary couple, 【译：对于普通伴侣而言，】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:13.6-00:15.5",
+          "event_type": "offscreen_speech",
+          "actor_or_speaker_id": "LOCAL_月神殿祭司",
+          "target_id": null,
+          "tone_or_expression": "极度震惊",
+          "content": "one thread marks a good match. 【译：一根誓言之线即是天作之合。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:15.6-00:17.2",
+          "event_type": "offscreen_speech",
+          "actor_or_speaker_id": "LOCAL_月神殿祭司",
+          "target_id": null,
+          "tone_or_expression": "敬畏与颤栗",
+          "content": "But these two, 【译：但这两人，】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:17.3-00:19.5",
+          "event_type": "offscreen_speech",
+          "actor_or_speaker_id": "LOCAL_月神殿祭司",
+          "target_id": null,
+          "tone_or_expression": "近乎耳语的咏叹",
+          "content": "their threads pour out like a river of stars. 【译：他们的誓言之线如星河般倾泻而出。】",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "Lucan与Selene通过了月神殿的血脉誓言仪式，且二人誓言之线的异常规模揭示了极强的命定羁绊，令祭司极度震惊。",
+      "relation_deltas": [
+        {
+          "source_id": "C01",
+          "target_id": "C02",
+          "change": "契约关系正式确立，虽然Selene内心仍有隔阂，但仪式揭示了两人的灵魂深度契合。"
+        }
+      ]
+    },
+    {
+      "beat_id": "B02",
+      "time_range": "00:21.1-00:34.1",
+      "location_id": "LOC_04",
+      "time_of_day": "day",
+      "narrative_func": "persona_contrast",
+      "camera_and_visual_style": "从中景跟随三人走出神殿，光线转为明亮的白雪日光，切Mia的仰拍特写展现其天真无邪。",
+      "audio_atmosphere": "背景音乐转为轻快温馨的提琴曲，Mia稚嫩欢快的叫声打破了之前的严肃感。",
+      "events": [
+        {
+          "t": "00:21.6-00:23.5",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C03",
+          "tone_or_expression": "自然从容",
+          "content": "Lucan与Selene分别牵着Mia的手走出神殿大门，走下雪地阶梯。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:23.6-00:24.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C03",
+          "target_id": null,
+          "tone_or_expression": "兴奋雀跃",
+          "content": "Yay! 【译：耶！】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:24.1-00:26.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C02",
+          "tone_or_expression": "天真直率",
+          "content": "Tonight Daddy gets to sleep with Mommy! 【译：今晚爸爸可以跟妈妈一起睡了！】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:26.6-00:28.5",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "戏谑调侃的坏笑",
+          "content": "Lucan转头看向Selene，嘴角勾起一抹玩味的弧度。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:28.6-00:29.5",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C03",
+          "tone_or_expression": "尴尬且克制",
+          "content": "Selene深吸一口气，停下脚步低头看向Mia。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:29.6-00:32.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C03",
+          "tone_or_expression": "清冷纠正",
+          "content": "Mia, Mommy can sleep with you, but not your daddy! 【译：米娅，妈妈可以陪你睡，但不能陪你爸爸！】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:32.6-00:34.1",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C02",
+          "tone_or_expression": "困惑不解",
+          "content": "Why not? 【译：为什么不呢？】",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "Mia的天真助攻让原本尴尬的关系略显活泼，但也揭示了Lucan与Selene依然是有名无实的盟友。",
+      "relation_deltas": []
+    },
+    {
+      "beat_id": "B03",
+      "time_range": "00:34.1-00:47.1",
+      "location_id": "LOC_05",
+      "time_of_day": "day",
+      "narrative_func": "silent_sabotage",
+      "camera_and_visual_style": "双人对视近景，背景是虚化的积雪与城堡，强化两人之间的火药味与试探。",
+      "audio_atmosphere": "音乐节奏放缓，Selene语气转为强硬，伴随寒风的呼啸声。",
+      "events": [
+        {
+          "t": "00:34.6-00:38.5",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "严肃且嫌弃",
+          "content": "Selene避开Lucan的视线，随后深吸一口气，直视他强调立场。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:38.6-00:41.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "冷酷严厉",
+          "content": "Lucan, today's only the vow, not the marking. 【译：卢坎，今天只是立誓，不是标记。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:41.6-00:44.0",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "自信从容的微笑",
+          "content": "Lucan依然维持着那副半开玩笑的轻松神情，仿佛一切都在掌握中。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:44.1-00:47.1",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "挑衅且孤傲",
+          "content": "Beat me first. 【译：先打败我再说。】",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "Selene明确了契约的界限（仅是仪式而非真正的标记），并向Lucan发出了武力挑战。",
+      "relation_deltas": [
+        {
+          "source_id": "C02",
+          "target_id": "C01",
+          "change": "Selene通过言语维持自己的强势地位，对Lucan的能力表示怀疑与试探。"
+        }
+      ]
+    },
+    {
+      "beat_id": "B04",
+      "time_range": "00:47.1-01:02.0",
+      "location_id": "LOC_05",
+      "time_of_day": "day",
+      "narrative_func": "hook_setup",
+      "camera_and_visual_style": "大远景建立镜头展现宏伟的冰霜山谷城堡，随后切Lucan下马车的动态特写，展现其在家族威压下的松弛感。",
+      "audio_atmosphere": "宏大的史诗曲风，马车停驻的机械声与雪地行走声，Selene的告诫透着紧张与家族荣誉感。",
+      "events": [
+        {
+          "t": "00:47.6-00:50.0",
+          "event_type": "onscreen_text",
+          "actor_or_speaker_id": "ENV",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "屏幕出现花字：FROST VALLEY CASTLE",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:50.1-00:52.5",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": null,
+          "tone_or_expression": "步态洒脱",
+          "content": "Lucan率先跳下豪华黑金色马车，随后绅士地站在车门旁等待。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:52.6-00:54.5",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": "仪态端庄但神色紧张",
+          "content": "Selene提起银灰色礼服裙摆走下马车，Mia紧随其后。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:55.1-00:57.9",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "严肃警告",
+          "content": "Frost Valley's honored the strong for a hundred years. 【译：冰霜山谷百年来一直崇尚强者。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:58.1-01:00.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "忧心忡忡",
+          "content": "My parents will judge you. 【译：我父母会严厉评判你的。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:00.1-01:02.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "极度在乎面子",
+          "content": "Don't embarrass me. 【译：别给我丢脸。】",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "主角团到达敌意环伺的冰霜山谷城堡，Selene提前警告Lucan即将面对岳父岳母的残酷强者评判。",
+      "relation_deltas": []
+    },
+    {
+      "beat_id": "B05",
+      "time_range": "01:02.0-01:10.0",
+      "location_id": "LOC_05",
+      "time_of_day": "day",
+      "narrative_func": "persona_contrast",
+      "camera_and_visual_style": "近景交替剪辑，Lucan神情戏谑从容，与Selene的冷艳形成对比，背景为模糊的城堡广场。",
+      "audio_atmosphere": "悠扬中带有压抑感的弦乐，Lucan的语调透着成竹在胸的慵懒随性。",
+      "events": [
+        {
+          "t": "01:02.1-01:03.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "玩世不恭的戏谑 / 挑眉微眯眼",
+          "content": "Honoring the strong? 【译：崇尚强者？】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:03.6-01:06.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "胸有成竹、自信淡定 / 嘴角上扬",
+          "content": "Perfect. Right up my alley. 【译：完美。正合我意。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:07.5-01:08.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "清冷不屑 / 挑衅的眼神",
+          "content": "You? 【译：你？】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:08.5-01:10.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "高傲嘲弄",
+          "content": "Don't flatter yourself. 【译：别自作多情。】",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "Lucan毫不畏惧冰霜家族的强者铁律并坦然迎战，Selene表面维持高冷不屑，实则对其淡定态度暗生探究。",
+      "relation_deltas": [
+        {
+          "source_id": "C02",
+          "target_id": "C01",
+          "change": "由于Lucan的淡定态度，Selene虽嘴硬却对他产生了一丝探究欲。"
+        }
+      ]
+    },
+    {
+      "beat_id": "B06",
+      "time_range": "01:10.0-01:15.0",
+      "location_id": "LOC_05",
+      "time_of_day": "day",
+      "narrative_func": "hook_setup",
+      "camera_and_visual_style": "低机位拍摄Mia，突出其童稚与可爱，随后切回Lucan与女儿互动的温馨画面。",
+      "audio_atmosphere": "Mia稚嫩的嗓音伴随轻快的背景音效。",
+      "events": [
+        {
+          "t": "01:10.5-01:13.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C01",
+          "tone_or_expression": "稚嫩清脆 / 仰头大笑",
+          "content": "Daddy, Mommy thinks you're lame. 【译：爸爸，妈妈觉得你很差劲。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:13.5-01:14.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C03",
+          "tone_or_expression": "宠溺戏谑 / 指头轻点女儿额头",
+          "content": "Getting smart with me, huh? 【译：跟我耍嘴皮子，嗯？】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:14.5-01:15.0",
+          "event_type": "action",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C01",
+          "tone_or_expression": "古灵精怪 / 捂头嬉笑",
+          "content": "Mia叫了一声Ow并露出灿烂笑容，父女关系极度亲密。",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "Mia的调侃确认了她对Selene作为母亲角色的迅速接纳，并加深了Lucan的好父亲人设。",
+      "relation_deltas": [
+        {
+          "source_id": "C03",
+          "target_id": "C02",
+          "change": "Mia在内心已单方面确认Selene为母，并借父女玩笑将其拉入家庭圈。"
+        }
+      ]
+    },
+    {
+      "beat_id": "B07",
+      "time_range": "01:15.0-01:25.5",
+      "location_id": "LOC_06",
+      "time_of_day": "indoor_lit",
+      "narrative_func": "hook_setup",
+      "camera_and_visual_style": "仰拍高耸的城堡大门打开，随后全景展现主殿的压迫感，领主夫妇居高临下，Selene三人渺小站立。",
+      "audio_atmosphere": "沉重的开门声与肃杀的王室环境音。",
+      "events": [
+        {
+          "t": "01:15.5-01:17.0",
+          "event_type": "sfx_or_bgm",
+          "actor_or_speaker_id": "ENV",
+          "target_id": null,
+          "tone_or_expression": "沉重肃穆",
+          "content": "城堡主殿大门缓缓开启，狼头门环在光影下显得威严异常。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:17.5-01:19.5",
+          "event_type": "action",
+          "actor_or_speaker_id": "C04",
+          "target_id": "C01",
+          "tone_or_expression": "威严阴冷 / 稳坐王座俯视",
+          "content": "领主(C04)与领主夫人(C05)神色冷峻，对进殿的三人流露出审视与排斥。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:20.0-01:21.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C04",
+          "tone_or_expression": "恭敬疏离 / 双手垂立",
+          "content": "Father. Mother. 【译：父亲，母亲。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:21.5-01:25.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C04",
+          "tone_or_expression": "正式宣告 / 递上手中誓言卷轴",
+          "content": "This is my husband Lucan. This is my daughter Mia. 【译：这是我的丈夫卢坎。这是我的女儿米娅。】",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "正式引见，家族冲突一触即发，卷轴象征着法律上的联姻既成事实。",
+      "relation_deltas": [
+        {
+          "source_id": "C02",
+          "target_id": "C04",
+          "change": "Selene顶住压力，正式向父权权威提出挑战，将平民带入家族核心。"
+        }
+      ]
+    },
+    {
+      "beat_id": "B08",
+      "time_range": "01:25.5-01:47.0",
+      "location_id": "LOC_06",
+      "time_of_day": "indoor_lit",
+      "narrative_func": "persona_contrast",
+      "camera_and_visual_style": "频繁切至领主夫人(C05)的特写镜头，强调其尖酸刻薄，随后切至Mia叉腰的仰拍，强化战力反差悬念。",
+      "audio_atmosphere": "背景音乐变得急促且不协调，夫人的声音充满攻击性。",
+      "events": [
+        {
+          "t": "01:26.5-01:28.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C05",
+          "target_id": "C02",
+          "tone_or_expression": "尖锐刻薄 / 皱眉眯眼观察",
+          "content": "There's not a trace of wolf on him. 【译：他身上一点狼的气息都没有。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:30.5-01:36.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C05",
+          "target_id": "C02",
+          "tone_or_expression": "暴怒斥责 / 从台阶走下压迫三人",
+          "content": "Three months of trials to find Frost Valley a real fighter, and you bring home a wolfless nobody. 【译：三个月的试炼是为了给冰霜山谷找一个真正的战士，而你带回来一个没有狼魂的无名小卒。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:36.5-01:39.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C03",
+          "target_id": "C05",
+          "tone_or_expression": "坚定捍卫 / 叉腰抬头对峙",
+          "content": "My daddy's the strongest wolf there is! 【译：我爸爸是世上最强的狼！】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:40.0-01:43.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "焦急难堪 / 扶额低头",
+          "content": "Lucan, what have you been telling Mia? Now she's making stuff up too. 【译：卢坎，你都跟米娅说了些什么？现在她也开始胡编乱造了。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:44.0-01:46.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "玩味深远 / 眼神锁定对方",
+          "content": "What if it's the truth? 【译：万一这是事实呢？】",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "领主夫人代表家族公开拒认Lucan，Mia的童言在大人眼中是谎言，实则是为后续反转埋下的真相伏笔。",
+      "relation_deltas": [
+        {
+          "source_id": "C05",
+          "target_id": "C01",
+          "change": "夫人的极度蔑视将双方关系降至冰点。"
+        },
+        {
+          "source_id": "C03",
+          "target_id": "C01",
+          "change": "Mia对Lucan展现出绝对的崇拜与血脉自豪感。"
+        }
+      ]
+    },
+    {
+      "beat_id": "B09",
+      "time_range": "01:47.0-02:08.1",
+      "location_id": "LOC_06",
+      "time_of_day": "indoor_lit",
+      "narrative_func": "cliffhanger_setup",
+      "camera_and_visual_style": "慢镜头追踪领主(C04)的步伐，手掌中汇聚的紫色Alpha能量带起空间扭曲感，最后定格在两手交接的特写。",
+      "audio_atmosphere": "BGM骤然消失，只剩下低频的异能嗡鸣声，气氛极度压抑。",
+      "events": [
+        {
+          "t": "01:52.0-01:54.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C04",
+          "target_id": "C01",
+          "tone_or_expression": "暗藏杀机 / 假笑维持礼仪",
+          "content": "Guests are guests. House Frost welcomes you. 【译：客人就是客人。冰霜家族欢迎你。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:54.5-01:55.5",
+          "event_type": "action",
+          "actor_or_speaker_id": "C04",
+          "target_id": "C01",
+          "tone_or_expression": "试探攻击 / 掌心散发紫色Alpha火花",
+          "content": "领主(C04)伸出手示意握手，手心实则凝聚了足以重伤平民的Alpha威压异能。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:56.5-01:57.5",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "惊恐担忧 / 伸手拉拽Lucan手臂",
+          "content": "Don't! You'll get hurt. 【译：别！你会受伤的。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:59.0-02:01.0",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "王者俯视 / 眼神狂傲不羁",
+          "content": "Nothing in this world can hurt me. 【译：这世上没有什么能伤害我。】",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:04.0-02:08.0",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C04",
+          "tone_or_expression": "平稳强悍 / 紫光包围虎口",
+          "content": "Lucan直接握住领主布满异能的手。在紫色电光石火中，Lucan神情自若，两手紧锁，画面黑屏收尾。",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "领主发起的必杀试探被Lucan正面接下，剧情进入高潮博弈点。",
+      "relation_deltas": [
+        {
+          "source_id": "C04",
+          "target_id": "C01",
+          "change": "领主试图通过暴力确立阶级，却即将遭遇力量反噬。"
+        },
+        {
+          "source_id": "C02",
+          "target_id": "C01",
+          "change": "Selene下意识的阻拦暴露了她对Lucan安危的非理性关切。"
+        }
+      ]
+    }
+  ],
+  "continuity_hooks": [
+    "领主C04注入紫色Alpha威压的握手试探被Lucan正面接下，双方交握后的力量反噬结果待下集揭晓。",
+    "月神殿誓言仪式中涌现出如星河般的漫天红线，两人异常深厚的命定羁绊背后隐藏的真实血脉身份尚未揭开。",
+    "领主夫人C05极度鄙视毫无狼族气息的Lucan，后续家族内部必然还有更严苛的规矩发难与羞辱。"
+  ]
+}

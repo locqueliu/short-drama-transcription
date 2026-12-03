@@ -1,0 +1,451 @@
+schema_version: short_drama_overview_v2
+drama_title: 暂定剧名：鹿鸣于与段休冥
+genre_tags:
+- 现代都市
+- 豪门恩怨
+- 暗黑言情
+- 强强拉扯
+- 世家秘辛
+episodes_processed: 5
+proper_noun_glossary:
+- 鹿鸣于
+- 鸣于
+- 小野
+- 鹿家二小姐
+- 段休冥
+- 段氏暗脉少主
+- 段
+- 香江段家
+- 公海大鲨鱼
+- 詹祥
+- 暗脉文将
+- 鹿芊
+- 鹿家大小姐
+- 鹿秋良
+- 杜文馨
+- 鹿霖
+- 鹿祖母
+- 王奇
+- 徐素月
+- 素月
+- 徐家
+- 鹿家
+- 西子城
+- 香江
+- 英格兰
+- 皇家艺术学院
+characters:
+- id: C01
+  name: 鹿鸣于
+  aliases_and_titles:
+  - 鸣于
+  - 小野
+  - 鹿家二小姐
+  gender: female
+  voice_signature: 清冷克制、略带慵懒感的中青年女声，语调平静却常暗藏锋芒
+  visual_anchor: 20岁出头女性，黑色长发常盘起并佩戴珍珠流苏发簪或发卡，常穿白色无袖改良旗袍或千鸟格背心裙叠穿白衬衫，外出时搭白色毛领大衣
+  persona_brief: 表面是受鹿家打压与苛责的二小姐，实则叛逆清醒、极具主见，因三年前未能见祖母而对家族彻底寒心，决定前往伦敦皇家艺术学院留学并借机逃离鹿家
+- id: C02
+  name: 段休冥
+  aliases_and_titles:
+  - 段氏暗脉少主
+  - 暗脉少主
+  - 哥
+  gender: male
+  voice_signature: 低沉慵懒且极具磁性的青年男声，情绪起伏不大却自带压迫感
+  visual_anchor: 25岁左右男性，黑色中长短发，左耳戴黑色耳钉，常穿黑底银格纹丝绒浴袍式长衫、黑色中长款外套或改良中式立领外袍
+  persona_brief: 香江段氏暗脉少主，传闻心狠手辣、权势滔天；在婚礼上被鹿鸣于的叛逆与气质吸引，春风一度后对其念念不忘并全城搜寻
+- id: C03
+  name: 詹祥
+  aliases_and_titles:
+  - 暗脉文将
+  gender: male
+  voice_signature: 清朗稳重、低沉磁性的青年男声，说话条理分明
+  visual_anchor: 25岁左右男性，黑色短发，常穿黑色西装与黑衬衫或黑色高领毛衣，曾佩戴星形胸针、项链与手表
+  persona_brief: 段氏暗脉文将，段休冥的得力亲信与副手，行事谨慎稳重，时常提醒段休冥保持低调并协助其寻人
+- id: C04
+  name: 鹿芊
+  aliases_and_titles:
+  - 鹿家大小姐
+  gender: female
+  voice_signature: 傲慢刁蛮、情绪激动时尖锐凌厉的青年女声
+  visual_anchor: 23岁左右女性，长卷发、红唇，佩戴双C耳环，婚礼上穿白色深V亮片泡泡袖短裙，次日换穿酒红色修身V领开叉长裙
+  persona_brief: 傲慢跋扈的鹿家大小姐，新婚之夜强迫鹿鸣于在画室画婚礼现场，次日又在客厅带头指责鹿鸣于婚礼闹事
+- id: C05
+  name: 徐素月
+  aliases_and_titles:
+  - 徐家大小姐
+  - 素月
+  gender: female
+  voice_signature: 爽朗清脆、灵动直率的青年女声，语速较快
+  visual_anchor: 20岁左右女性，利落短发，身穿白色呢子外套内搭细条纹领结或领带
+  persona_brief: 徐家大小姐，鹿鸣于的知心闺蜜，消息灵通，在鹿家替鹿鸣于解围接其外出，并向其科普香江段氏暗脉少主传闻
+- id: C06
+  name: 鹿秋良
+  aliases_and_titles:
+  - 鹿家家主
+  gender: male
+  voice_signature: 低沉威严的中年男声，话语简短不容置疑
+  visual_anchor: 50岁左右男性，短发背头，戴无框眼镜，身穿黑色中式立领上装
+  persona_brief: 鹿家家主，唯家族利益与颜面至上，冷漠审视鹿鸣于并罚其关禁闭两小时
+- id: C07
+  name: 杜文馨
+  aliases_and_titles:
+  - 鹿家夫人
+  gender: female
+  voice_signature: 傲慢刻薄、言辞犀利的中年女声
+  visual_anchor: 50岁左右女性，精致盘发，佩戴珍珠项链与耳环，身穿深蓝色长裙外搭灰色皮草披肩
+  persona_brief: 鹿家夫人，对鹿鸣于极尽挑剔苛责，动辄以世家女子规矩打压对方
+- id: C08
+  name: 鹿霖
+  aliases_and_titles:
+  - 鹿家大少爷
+  gender: male
+  voice_signature: 温和克制的青年男声
+  visual_anchor: 25岁左右男性，黑发背头，戴无框眼镜，身穿米色西装三件套配深绿衬衫
+  persona_brief: 鹿家大少爷，表面温文尔雅，在客厅通报徐素月来访为鹿鸣于争取外出机会，并在院外提醒其注意时间
+- id: C09
+  name: 王奇
+  aliases_and_titles:
+  - 管家
+  gender: male
+  voice_signature: 低沉严肃的成年男声
+  visual_anchor: 30岁左右男性，短发大背头，身穿黑西装、白衬衫系领带
+  persona_brief: 鹿家管家，三年前奉鹿家高层之命将房门反锁，冷酷阻拦鹿鸣于探望病危或被软禁的鹿祖母
+- id: C10
+  name: 鹿祖母
+  aliases_and_titles:
+  - 祖母
+  - 奶奶
+  gender: female
+  voice_signature: 苍老沙哑、痛苦无助的老年女声
+  visual_anchor: 70岁左右老年女性，满头银发，身穿蓝色上衣
+  persona_brief: 鹿鸣于最牵挂的亲人，三年前被反锁在房间内，隔门痛苦呼唤孙女鹿鸣于
+locations:
+- id: LOC_01
+  name: 婚礼酒店·一楼宴会厅
+  visual_desc: 空间开阔的婚礼仪式大厅，设有婚礼红毯与亲吻台，正上方可被二楼回廊直接俯瞰
+- id: LOC_02
+  name: 婚礼酒店·二楼回廊
+  visual_desc: 位于宴会厅上方的高层走廊与栏杆观礼区，视野开阔可俯瞰楼下婚礼现场，毗邻酒店画室
+- id: LOC_03
+  name: 婚礼酒店·画室
+  visual_desc: 酒店内相对私密的作画空间，摆放画架与婚礼画作，为鹿鸣于改画及初遇段休冥之处
+- id: LOC_04
+  name: 酒店套房卧室
+  visual_desc: 布置精致的高档酒店卧室，内有白色大床、床头柜与单人沙发，为鹿鸣于与段休冥共度一夜之地
+- id: LOC_05
+  name: 鹿家别墅·客厅
+  visual_desc: 欧式装修的豪门别墅客厅，摆有白色陶瓷马头雕塑及多组沙发，鹿家众人在此审问鹿鸣于
+- id: LOC_06
+  name: 鹿家别墅·户外林荫道
+  visual_desc: 别墅院外的林荫道路，鹿霖送别并提醒鹿鸣于之处，亦是徐素月停车接应之地
+- id: LOC_07
+  name: 徐素月轿车车内
+  visual_desc: 行驶中的现代轿车后座，窗外街景掠过，鹿鸣于在此与徐素月谈心、扔掉发饰并与段氏豪车擦肩对视
+- id: LOC_08
+  name: 鹿家老宅·天井与祖母房门外
+  visual_desc: 三年前回忆中的中式宅院天井与紧锁木门外，光影压抑，是鹿鸣于被管家王奇阻拦之地
+- id: LOC_09
+  name: 段氏加长豪车车内
+  visual_desc: 奢华宽敞的加长豪车后座，段休冥与詹祥在此商议寻人并与鹿鸣于所乘车辆擦肩交汇
+key_props:
+- id: P01
+  name: 婚礼血红骷髅画作
+  owner_or_rel: C01
+  symbolic_func: 鹿鸣于将鹿芊逼迫绘制的婚礼画涂改为狰狞血红骷髅，象征她对虚伪家族的反抗，也直接吸引段休冥走入画室
+- id: P02
+  name: 珍珠流苏发簪/发夹
+  owner_or_rel: C01
+  symbolic_func: 代表鹿家世家规范的束缚，第4集鹿鸣于在车内将其摘下扔出窗外，宣告与鹿家决裂
+- id: P03
+  name: 白色无袖改良旗袍
+  owner_or_rel: C01
+  symbolic_func: 鹿鸣于的核心视觉锚点，也是段休冥与詹祥全城搜寻她的关键外貌线索
+- id: P04
+  name: 黑色耳钉
+  owner_or_rel: C02
+  symbolic_func: 段休冥冷冽不羁、游走暗脉之主身份的标志性细节配饰
+episode_arcs:
+- episode_id: EP01
+  title: 画室夜遇惊鸿邀约
+  duration_sec: 182.62
+  recap_overlap_sec: 0.0
+  pacing_pattern: 强烈对比型：从喧闹喜庆的西式婚礼转入死寂压抑的画室，以极致的视觉冲突与结局的破格邀约形成节奏高潮
+  core_arc: 鹿家二小姐鹿鸣于在被迫为姐姐绘制婚礼画时，以一幅血红色骷髅画宣泄反叛，并偶遇段氏少主段休冥，主动发起惊人邀约
+  primary_twist_time: '02:55.7'
+  cliffhanger_time: '03:02.3'
+  beat_deltas:
+  - beat_id: B01
+    time: 00:00.0-00:33.7
+    func: hook_setup
+    plot_delta: 交代段休冥主仆身份及不羁性格，确立其作为外来强力人物的入场。
+    relation_deltas: []
+  - beat_id: B02
+    time: 00:34.2-01:01.2
+    func: persona_contrast
+    plot_delta: 女主角鹿鸣于正式登场，并因其独特气质引起詹祥与段休冥的初步注意。
+    relation_deltas: []
+  - beat_id: B03
+    time: 01:01.7-01:29.9
+    func: silent_sabotage
+    plot_delta: 揭示鹿鸣于在家族中的卑微处境，段休冥此时对其产生“无趣”的错误初象。
+    relation_deltas:
+    - source_id: C04
+      target_id: C01
+      change: 强势压迫，将其视为家族卑微的工具
+    - source_id: C02
+      target_id: C01
+      change: 初次评价为“无趣”，产生认知偏差
+  - beat_id: B04
+    time: 01:30.3-01:43.1
+    func: hook_setup
+    plot_delta: 强化鹿鸣于在家族中的“边缘人”处境。
+    relation_deltas: []
+  - beat_id: B05
+    time: 01:43.3-02:13.7
+    func: persona_contrast
+    plot_delta: 段休冥正式与鹿鸣于视线接触，两人的交集从偶然转为必然。
+    relation_deltas: []
+  - beat_id: B06
+    time: 02:14.3-03:02.3
+    func: cliffhanger_reversal
+    plot_delta: 鹿鸣于通过极端反叛的画作吸引段休冥，并主动发起充满危险气息的成人邀约，命运正式锁定。
+    relation_deltas:
+    - source_id: C01
+      target_id: C02
+      change: 从完全陌生转为将其锁定为放纵与利用的对象
+    - source_id: C02
+      target_id: C01
+      change: 认知从“无趣”彻底反转为“极致的兴趣”
+  continuity_hooks:
+  - 段休冥是否会接受鹿鸣于这充满挑衅的床第邀约？
+  - 鹿芊发现被毁掉的婚礼画后会如何爆发？
+  - 鹿鸣于的这一举动是为了逃离鹿家还是单纯的自毁倾向？
+- episode_id: EP02
+  title: 涂毁婚画床榻缠绵
+  duration_sec: 111.46
+  recap_overlap_sec: 3.5
+  pacing_pattern: 高能反击开场，随后紧接宿命般的情感纠缠，节奏紧凑且富有张力
+  core_arc: 鹿鸣于通过涂毁婚画公开反击鹿家，却意外与段休冥达成“睡一个”的约定并共度一夜
+  primary_twist_time: '00:29.7'
+  cliffhanger_time: '01:51.2'
+  beat_deltas:
+  - beat_id: B01
+    time: 00:00.2-00:23.2
+    func: hook_setup
+    plot_delta: 鹿鸣于主动发起挑衅式邀约，虽然暂时离去却成功激发了段休冥的征服欲
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 对这个大胆且不按常理出牌的女人产生浓厚兴趣
+  - beat_id: B02
+    time: 00:23.7-00:54.7
+    func: public_sabotage
+    plot_delta: 鹿鸣于公开毁画，婚礼现场陷入混乱，鹿家颜面扫地
+    relation_deltas:
+    - source_id: C01
+      target_id: C04
+      change: 关系彻底决裂，鹿鸣于公开向鹿芊宣战
+  - beat_id: B03
+    time: 00:55.2-01:22.7
+    func: dominant_pursuit
+    plot_delta: 段休冥正式接受鹿鸣于的“邀约”，两人脱离公共视线进入私密空间
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 从旁观者变为参与者，掌控了行动的主导权
+  - beat_id: B04
+    time: 01:23.2-01:51.2
+    func: intimate_climax_cliffhanger
+    plot_delta: 两人确定亲密关系，段休冥意外发现鹿鸣于的纯真，关系产生质变
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 从好奇转为深度的占有欲与复杂的情愫
+  continuity_hooks:
+  - 鹿鸣于在这一夜后将如何面对鹿家的疯狂报复？
+  - 段休冥在得知鹿鸣于是第一次后，对待这段关系的真实态度是否会改变？
+  - 那幅血红骷髅画作在鹿家和西子城社交圈会引发怎样的后续地震？
+- episode_id: EP03
+  title: 晨起人空全城寻踪
+  duration_sec: 184.39
+  recap_overlap_sec: 3.5
+  pacing_pattern: 前段维持暧昧缓慢的情感流转，中段通过蒙太奇衔接时空，后段节奏陡然转为冷峻与悬疑
+  core_arc: 鹿鸣于与段休冥在酒店共度一夜后，鹿鸣于不辞而别，段休冥由动心转为由于被背叛感产生的强烈的征服欲，开启全城搜索
+  primary_twist_time: '02:15.6'
+  cliffhanger_time: '03:03.1'
+  beat_deltas:
+  - beat_id: B01
+    time: 00:00.0-00:32.4
+    func: persona_contrast
+    plot_delta: 鹿鸣于通过言语挑衅打破了事后的沉闷，展现出不服输的野性，段休冥对其兴趣愈发浓厚
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 因发现对方是第一次而产生保护欲，并被对方的伶牙俐齿激起征服欲
+    - source_id: C01
+      target_id: C02
+      change: 在极致亲密中仍保持言语上的攻击性，试图消解被支配的弱势感
+  - beat_id: B02
+    time: 00:32.5-01:07.7
+    func: hook_setup
+    plot_delta: 通过视听蒙太奇极度升华了两人的情欲互动，为后续两人的深度纠缠奠定情感基础
+    relation_deltas: []
+  - beat_id: B03
+    time: 01:07.8-01:30.2
+    func: silent_sabotage
+    plot_delta: 段休冥坦白自己也是第一次，消弭了两人的身份差距和对立感，建立了初步的共情联系
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 卸下暗脉少主的防备与冷酷，展示内心最私密真实的一面
+    - source_id: C01
+      target_id: C02
+      change: 对这个男人的认知产生偏移，从单纯的过客工具人转变为产生好奇的对象
+  - beat_id: B04
+    time: 01:30.3-02:13.6
+    func: persona_contrast
+    plot_delta: 鹿鸣于与段休冥在酒精与叛逆情绪驱使下共度一夜，鹿鸣于对段休冥的身份毫不在意，只表现出对其“吻技”的兴趣
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 被女方的大胆与变幻莫测的性格吸引，产生强烈的征服欲与好奇心
+    - source_id: C01
+      target_id: C02
+      change: 仅将其视为一时的欢愉对象，并未打算建立真实情感连接
+  - beat_id: B05
+    time: 02:13.7-03:04.3
+    func: hook_setup
+    plot_delta: 鹿鸣于趁段休冥洗澡时悄然离开，段休冥醒后发现被“始乱终弃”，随即动用家族势力搜寻这名神秘女子
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 由于鹿鸣于的这种“利用完即弃”的行为，段休冥对其产生了强烈的占有欲，将其定为必须找回的猎物
+  continuity_hooks:
+  - 段休冥动用暗脉势力全城搜寻，鹿鸣于是否能成功掩藏身份？
+  - 鹿鸣于离开后会回到鹿家面对何种责难？
+  - 段休冥口中的“我也是第一次”是否会成为两人未来关系的伏笔？
+- episode_id: EP04
+  title: 客厅问责断发逃离
+  duration_sec: 211.39
+  recap_overlap_sec: 0.0
+  pacing_pattern: 压抑审判转决绝逃离，由高压豪门规训转场至破釜沉舟的公路出逃。
+  core_arc: 鹿鸣于在鹿家客厅经受长辈的羞辱与禁足后，利用闺蜜造访的机会重获自由，并果断断发抛饰前往机场。
+  primary_twist_time: '03:18.1'
+  cliffhanger_time: '03:30.1'
+  beat_deltas:
+  - beat_id: B01
+    time: 00:00.0-00:32.4
+    func: hook_setup
+    plot_delta: 鹿芊借画作被涂改向父母告状，成功将家族矛盾引向鹿鸣于。
+    relation_deltas: []
+  - beat_id: B02
+    time: 00:32.5-00:54.0
+    func: persona_contrast
+    plot_delta: 鹿芊揭发鹿鸣于私自探望祖母的禁忌，加剧了家主对鹿鸣于的嫌恶。
+    relation_deltas: []
+  - beat_id: B03
+    time: 00:54.1-01:43.7
+    func: silent_sabotage
+    plot_delta: 家主鹿秋良展现绝对掌控力，明确拒绝鹿鸣于探视祖母及脱离家族的潜在诉求。
+    relation_deltas: []
+  - beat_id: B04
+    time: 01:44.7-01:54.7
+    func: persona_contrast
+    plot_delta: 鹿鸣于被家主正式下令关禁闭，家族压迫达到顶峰。
+    relation_deltas: []
+  - beat_id: B05
+    time: 01:55.1-02:10.7
+    func: hook_setup
+    plot_delta: 徐素月的到来为鹿鸣于提供了临时的行动自由，家主松口准许其外出。
+    relation_deltas: []
+  - beat_id: B06
+    time: 02:11.1-02:26.7
+    func: persona_contrast
+    plot_delta: 鹿秋良设置了两个小时的时间限制，鹿鸣于虚与委蛇获准暂离。
+    relation_deltas: []
+  - beat_id: B07
+    time: 02:27.1-02:50.1
+    func: persona_contrast
+    plot_delta: 鹿鸣于成功与好友会合，并摆脱了鹿霖的跟随。
+    relation_deltas: []
+  - beat_id: B08
+    time: 02:50.7-03:17.1
+    func: cliffhanger_reversal
+    plot_delta: 鹿鸣于在车内开始卸下淑女伪装，计划出逃。
+    relation_deltas: []
+  - beat_id: B09
+    time: 03:18.1-03:31.4
+    func: cliffhanger_reversal
+    plot_delta: 鹿鸣于正式开启逃往英格兰的留学出走计划，剧情进入重大转折点。
+    relation_deltas: []
+  continuity_hooks:
+  - 鹿鸣于能否在两小时时限内顺利登机并逃离鹿家？
+  - 鹿家家主发现鹿鸣于失踪后的极端反应？
+  - 远在香江寻找‘小野’的段休冥何时会再次追踪到此线索？
+- episode_id: EP05
+  title: 旧忆刺痛车窗重逢
+  duration_sec: 154.46
+  recap_overlap_sec: 4.0
+  pacing_pattern: 开篇情感宣泄，中段插入沉重回忆奠定底色，后半段通过平行车内镜头拉满悬疑感与宿命感
+  core_arc: 鹿鸣于确立逃离计划后陷入三年前祖母被囚的回忆，随后在车中与段休冥车队擦肩并产生宿命对视
+  primary_twist_time: '02:28.2'
+  cliffhanger_time: '02:34.2'
+  beat_deltas:
+  - beat_id: B01
+    time: 00:00.0-00:22.4
+    func: character_arc_decision
+    plot_delta: 鹿鸣于明确出走伦敦的计划；徐素月表达全力支持并提及祖母牵绊
+    relation_deltas:
+    - source_id: C05
+      target_id: C01
+      change: 高度认同鹿鸣于重寻自我，两人闺蜜情谊加深
+  - beat_id: B02
+    time: 00:22.5-00:46.8
+    func: backstory_reveal
+    plot_delta: 揭示鹿鸣于对家族寒心的根源：三年前被非法软禁奶奶且被族人阻止相见
+    relation_deltas:
+    - source_id: C09
+      target_id: C01
+      change: 作为鹿家冷血体制的化身，确立为鹿鸣于的仇视对象
+  - beat_id: B03
+    time: 00:46.9-01:07.7
+    func: hook_setup
+    plot_delta: 鹿鸣于展露其世界顶尖艺术名校背景，立住“天才少女”人设
+    relation_deltas: []
+  - beat_id: B04
+    time: 01:07.8-01:28.7
+    func: persona_contrast
+    plot_delta: 段休冥明确搜寻目标为旗袍女子，寻人范围缩小至婚礼宾客
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 段休冥对鹿鸣于产生极强的占有欲与寻找执念
+  - beat_id: B05
+    time: 01:31.2-01:38.7
+    func: persona_contrast
+    plot_delta: 寻人地点指向金婚宴，双方目的地即将产生重合
+    relation_deltas: []
+  - beat_id: B06
+    time: 01:39.2-01:48.7
+    func: silent_sabotage
+    plot_delta: 鹿鸣于与段休冥车队在公路上初次交汇，宿命感增强
+    relation_deltas: []
+  - beat_id: B07
+    time: 01:49.2-02:24.2
+    func: persona_contrast
+    plot_delta: 鹿鸣于建立了对“段休冥”极其危险且权势滔天的初步认知
+    relation_deltas:
+    - source_id: C01
+      target_id: C02
+      change: 因徐素月的传闻，对段休冥产生负面及警惕印象
+  - beat_id: B08
+    time: 02:24.7-02:34.2
+    func: cliffhanger_reversal
+    plot_delta: 男女主在完全不知对方身份的情况下完成现实首次错车对视
+    relation_deltas: []
+  continuity_hooks:
+  - 段休冥是否在错车时已经认出了鹿鸣于？
+  - 金婚宴上鹿鸣于将以何种身份再次面对“公海大鲨鱼”？
+  - 鹿鸣于如何摆脱家族监控顺利前往伦敦？

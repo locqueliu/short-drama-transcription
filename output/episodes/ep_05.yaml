@@ -1,0 +1,413 @@
+schema_version: short_drama_ir_v2
+episode_meta:
+  episode_id: EP05
+  episode_num: 5
+  title: 旧忆刺痛车窗重逢
+  duration_sec: 154.46
+  recap_overlap_sec: 4.0
+  pacing_pattern: 开篇情感宣泄，中段插入沉重回忆奠定底色，后半段通过平行车内镜头拉满悬疑感与宿命感
+  core_arc: 鹿鸣于确立逃离计划后陷入三年前祖母被囚的回忆，随后在车中与段休冥车队擦肩并产生宿命对视
+  primary_twist_time: '02:28.2'
+  cliffhanger_time: '02:34.2'
+appearing_character_ids:
+- C01
+- C02
+- C03
+- C05
+- C09
+- C10
+appearing_location_ids:
+- LOC_07
+- LOC_08
+- LOC_09
+beats:
+- beat_id: B01
+  time_range: 00:00.0-00:22.4
+  location_id: LOC_07
+  time_of_day: day
+  narrative_func: character_arc_decision
+  camera_and_visual_style: 中景双人镜头切换至侧脸特写；窗外街景飞速流逝，象征逃离感
+  audio_atmosphere: 抒情钢琴曲BGM；徐素月语速轻快，鹿鸣于语气清冷坚定
+  events:
+  - t: 00:00.0-00:01.2
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 惊讶中带点兴奋
+    content: 你要去欧洲啊
+    is_recap_overlap: true
+  - t: 00:02.1-00:04.2
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 灵动调侃
+    content: 你这一上来就离家出走
+    is_recap_overlap: true
+  - t: 00:04.5-00:05.4
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 感叹佩服
+    content: 这么猛
+    is_recap_overlap: true
+  - t: 00:06.2-00:09.7
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C05
+    tone_or_expression: 眼神平静且坚定
+    content: 伦敦。读研。我要继续我的学业了。
+    is_recap_overlap: false
+  - t: 00:10.2-00:14.9
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 由衷的开心，目光炯炯
+    content: 哇！你终于要重新闪闪发光了。
+    is_recap_overlap: false
+  - t: 00:17.4-00:18.3
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 突然想起某事
+    content: 啊，对了
+    is_recap_overlap: false
+  - t: 00:19.1-00:20.1
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 转为担忧的关切
+    content: 那你祖母怎么办呀？
+    is_recap_overlap: false
+  - t: 00:20.9-00:21.6
+    event_type: inner_os
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: 嗓音略带沙哑和哀伤
+    content: 你还没看到她
+    is_recap_overlap: false
+  plot_state_delta: 鹿鸣于明确出走伦敦的计划；徐素月表达全力支持并提及祖母牵绊
+  relation_deltas:
+  - source_id: C05
+    target_id: C01
+    change: 高度认同鹿鸣于重寻自我，两人闺蜜情谊加深
+- beat_id: B02
+  time_range: 00:22.5-00:46.8
+  location_id: LOC_08
+  time_of_day: day
+  narrative_func: backstory_reveal
+  camera_and_visual_style: 黑白感滤镜与高亮光影结合；多用俯拍镜头展现宅院的压抑感；门缝特写与锁链声强化禁锢感
+  audio_atmosphere: 刺耳的锁链摩擦音与鹿鸣于急促的奔跑脚步声；奶奶微弱沙哑的求救声
+  events:
+  - t: '00:23.2'
+    event_type: onscreen_text
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 三年前；王奇（管家）
+    is_recap_overlap: false
+  - t: 00:25.2-00:26.7
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: null
+    tone_or_expression: null
+    content: 年少的鹿鸣于在宅院天井中奋力奔向一扇紧闭的朱红大门
+    is_recap_overlap: false
+  - t: 00:27.1-00:28.1
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C09
+    tone_or_expression: 急切哭腔
+    content: 我要见奶奶！
+    is_recap_overlap: false
+  - t: 00:28.6-00:31.7
+    event_type: spoken
+    actor_or_speaker_id: C09
+    target_id: C01
+    tone_or_expression: 冷酷无情，面无表情伸手阻拦
+    content: 没有老爷的允许，二小姐不许见老夫人。
+    is_recap_overlap: false
+  - t: 00:34.5-00:38.2
+    event_type: pa_or_phone
+    actor_or_speaker_id: C10
+    target_id: C01
+    tone_or_expression: 隔门传出的苍老求助声
+    content: 小野，奶奶在这儿呢……小野……
+    is_recap_overlap: false
+  - t: 00:38.7-00:41.2
+    event_type: spoken
+    actor_or_speaker_id: C10
+    target_id: C01
+    tone_or_expression: 凄厉沙哑
+    content: 快来救奶奶呀！
+    is_recap_overlap: false
+  - t: '00:41.7'
+    event_type: sfx_or_bgm
+    actor_or_speaker_id: ENV
+    target_id: null
+    tone_or_expression: null
+    content: 沉重的铁链与挂锁晃动撞击门板的声音
+    is_recap_overlap: false
+  - t: 00:42.2-00:45.0
+    event_type: onscreen_text
+    actor_or_speaker_id: C10
+    target_id: null
+    tone_or_expression: null
+    content: 鹿祖母；奶奶在这儿呢；小野
+    is_recap_overlap: false
+  - t: 00:45.2-00:46.8
+    event_type: action
+    actor_or_speaker_id: C09
+    target_id: C01
+    tone_or_expression: null
+    content: 管家王奇强行拉拽试图拍门的鹿鸣于，将她往天井外拖走
+    is_recap_overlap: false
+  plot_state_delta: 揭示鹿鸣于对家族寒心的根源：三年前被非法软禁奶奶且被族人阻止相见
+  relation_deltas:
+  - source_id: C09
+    target_id: C01
+    change: 作为鹿家冷血体制的化身，确立为鹿鸣于的仇视对象
+- beat_id: B03
+  time_range: 00:46.9-01:07.7
+  location_id: LOC_07
+  time_of_day: day
+  narrative_func: hook_setup
+  camera_and_visual_style: 回到现实车内；鹿鸣于眼神从回忆的哀伤转为决绝的冷峻
+  audio_atmosphere: 重拍鼓点节奏卡点；徐素月语调夸张带崇拜感
+  events:
+  - t: 00:47.2-00:51.6
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C05
+    tone_or_expression: 语气极度冰冷
+    content: 奶奶……他们整整三年不让我见，我没必要再耗下去了。
+    is_recap_overlap: false
+  - t: 00:52.5-00:55.7
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 打抱不平且爽快
+    content: 唉你早该这样了，鹿家人都有病，除了你啊。
+    is_recap_overlap: false
+  - t: 00:58.3-01:01.1
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: null
+    content: 你要去什么学校？
+    is_recap_overlap: false
+  - t: 01:00.7-01:01.1
+    event_type: offscreen_speech
+    actor_or_speaker_id: C01
+    target_id: C05
+    tone_or_expression: 轻描淡写
+    content: 皇艺。
+    is_recap_overlap: false
+  - t: 01:01.7-01:06.9
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 下巴都要掉下来的极度震惊
+    content: 我靠！皇家艺术学院？这是全球艺术学院第一诶！
+    is_recap_overlap: false
+  plot_state_delta: 鹿鸣于展露其世界顶尖艺术名校背景，立住“天才少女”人设
+  relation_deltas: []
+- beat_id: B04
+  time_range: 01:07.8-01:28.7
+  location_id: LOC_09
+  time_of_day: day
+  narrative_func: persona_contrast
+  camera_and_visual_style: 低调奢华的车内空间；段休冥侧脸特写，光影明暗分明；穿插酒店床榻回忆画面的柔光混剪
+  audio_atmosphere: 低频背景音；詹祥描述时带神秘感，段休冥嗓音低沉慵懒
+  events:
+  - t: 01:11.2-01:12.3
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C02
+    tone_or_expression: 无奈且试探性的提醒
+    content: 你怎么还没找到啊？
+    is_recap_overlap: false
+  - t: 01:12.6-01:15.2
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C03
+    tone_or_expression: 慵懒中透着势在必得的偏执
+    content: 我就说了是去参加那场婚礼的人。
+    is_recap_overlap: false
+  - t: 01:16.2-01:18.2
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C02
+    tone_or_expression: 核对线索的公事公办语气
+    content: 穿了一件旗袍，化了个淡妆。
+    is_recap_overlap: false
+  - t: 01:19.7-01:21.7
+    event_type: offscreen_speech
+    actor_or_speaker_id: C03
+    target_id: C02
+    tone_or_expression: 充满赞赏的旁白
+    content: 长得很漂亮。
+    is_recap_overlap: false
+  - t: 01:22.2-01:25.2
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 暧昧且略带破碎感的回忆特写
+    content: 回忆中，身着旗袍的鹿鸣于与段休冥在酒店床榻上近距离对视，呼吸交织
+    is_recap_overlap: false
+  - t: 01:26.2-01:27.7
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C03
+    tone_or_expression: 慵懒低沉，目光深邃
+    content: 比明星还漂亮。
+    is_recap_overlap: false
+  plot_state_delta: 段休冥明确搜寻目标为旗袍女子，寻人范围缩小至婚礼宾客
+  relation_deltas:
+  - source_id: C02
+    target_id: C01
+    change: 段休冥对鹿鸣于产生极强的占有欲与寻找执念
+- beat_id: B05
+  time_range: 01:31.2-01:38.7
+  location_id: LOC_09
+  time_of_day: day
+  narrative_func: persona_contrast
+  camera_and_visual_style: 侧脸特写，窗外流光掠过，强化段休冥的权势气场
+  audio_atmosphere: 背景音乐渐弱，强调对话关键信息
+  events:
+  - t: 01:33.2-01:36.7
+    event_type: spoken
+    actor_or_speaker_id: C03
+    target_id: C02
+    tone_or_expression: 试探性地确认
+    content: 您老人家确定，看见的人参加的是我舅公的……
+    is_recap_overlap: false
+  - t: 01:37.2-01:38.2
+    event_type: spoken
+    actor_or_speaker_id: C02
+    target_id: C03
+    tone_or_expression: 言简意赅，不容置疑
+    content: 金婚宴。
+    is_recap_overlap: false
+  plot_state_delta: 寻人地点指向金婚宴，双方目的地即将产生重合
+  relation_deltas: []
+- beat_id: B06
+  time_range: 01:39.2-01:48.7
+  location_id: LOC_07
+  time_of_day: day
+  narrative_func: silent_sabotage
+  camera_and_visual_style: 轿车内中景与窗外豪车车队的交叉剪辑，营造阶级压迫感
+  audio_atmosphere: 徐素月兴奋惊讶的语气，打破鹿鸣于沉思
+  events:
+  - t: 01:41.2-01:42.2
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 急促而兴奋
+    content: 鸣于，你快看那车队！
+    is_recap_overlap: false
+  - t: 01:43.7-01:45.2
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 惊叹不已
+    content: 哇，帅呆了。
+    is_recap_overlap: false
+  - t: 01:46.2-01:47.2
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 半开玩笑的揣测
+    content: 这车队防弹的吧？
+    is_recap_overlap: false
+  plot_state_delta: 鹿鸣于与段休冥车队在公路上初次交汇，宿命感增强
+  relation_deltas: []
+- beat_id: B07
+  time_range: 01:49.2-02:24.2
+  location_id: LOC_07
+  time_of_day: day
+  narrative_func: persona_contrast
+  camera_and_visual_style: 中景与特写切换，穿插如大鲨鱼般的意象特写
+  audio_atmosphere: 徐素月科平时语速加快，音乐节奏变得紧张且宏大
+  events:
+  - t: 01:49.2-01:50.2
+    event_type: spoken
+    actor_or_speaker_id: C01
+    target_id: C05
+    tone_or_expression: 疑惑且淡定
+    content: 是西子城的吗？
+    is_recap_overlap: false
+  - t: 01:51.2-01:55.2
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 煞有介事地介绍
+    content: 香山澳那位，香江顶级豪门公子哥。你不常出来玩你不知道，香江豪门分为明暗两派，向来水火不容。
+    is_recap_overlap: false
+  - t: 02:03.2-02:07.7
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 压低声音，充满敬畏感
+    content: 这个有车队的，就是暗脉少主。听说他手段极其残忍，叫做公海大鲨鱼。
+    is_recap_overlap: false
+  - t: 02:11.7-02:14.2
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 强调权势
+    content: 公海上的邮轮都是他的，公海大鲨鱼。
+    is_recap_overlap: false
+  - t: 02:15.2-02:18.7
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 回想名字
+    content: 好像姓段吧？香江段家。
+    is_recap_overlap: false
+  - t: 02:19.7-02:23.7
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 指着窗外尖叫
+    content: 哎，鸣于！快看，中间那辆车，全球就一辆！
+    is_recap_overlap: false
+  plot_state_delta: 鹿鸣于建立了对“段休冥”极其危险且权势滔天的初步认知
+  relation_deltas:
+  - source_id: C01
+    target_id: C02
+    change: 因徐素月的传闻，对段休冥产生负面及警惕印象
+- beat_id: B08
+  time_range: 02:24.7-02:34.2
+  location_id: LOC_07
+  time_of_day: day
+  narrative_func: cliffhanger_reversal
+  camera_and_visual_style: 慢镜头对视；隔着深浅车窗，光影闪烁，宿命感爆发
+  audio_atmosphere: BGM升至高潮后骤停，留下悬念性重音
+  events:
+  - t: 02:24.7-02:25.7
+    event_type: spoken
+    actor_or_speaker_id: C05
+    target_id: C01
+    tone_or_expression: 兴奋期待
+    content: 来了来了来了。
+    is_recap_overlap: false
+  - t: 02:28.2-02:33.2
+    event_type: action
+    actor_or_speaker_id: C02
+    target_id: C01
+    tone_or_expression: 冰冷且锐利的直视
+    content: 段休冥坐在车后座，隔着黑色车窗，目光锁定隔壁白车内的鹿鸣于
+    is_recap_overlap: false
+  - t: 02:30.2-02:34.2
+    event_type: action
+    actor_or_speaker_id: C01
+    target_id: C02
+    tone_or_expression: 略显茫然与警觉的侧目
+    content: 鹿鸣于转过头，看向那辆擦身而过的豪车，视线交错瞬间定格
+    is_recap_overlap: false
+  plot_state_delta: 男女主在完全不知对方身份的情况下完成现实首次错车对视
+  relation_deltas: []
+continuity_hooks:
+- 段休冥是否在错车时已经认出了鹿鸣于？
+- 金婚宴上鹿鸣于将以何种身份再次面对“公海大鲨鱼”？
+- 鹿鸣于如何摆脱家族监控顺利前往伦敦？

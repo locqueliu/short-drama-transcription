@@ -1,0 +1,464 @@
+schema_version: short_drama_overview_v2
+drama_title: Mommy, Wolfless Daddy Is Really the King
+genre_tags:
+- 狼人奇幻
+- 隐世强者
+- 萌宝助攻
+- 打脸逆袭
+- 契约婚姻
+episodes_processed: 5
+proper_noun_glossary:
+- Lucan
+- Selene
+- Mia
+- Cara
+- Gorren
+- Ryker Bane
+- Frost Valley
+- Frost Valley Pack
+- Frost Valley Castle
+- House Frost
+- House Bane
+- The Wolf King
+- The Mating Trials
+- Trial of Suitors
+- Moon Goddess
+- Alpha
+- Alpha power
+- Alpha Trials
+- Alpha Trial Champion
+- Supreme Alpha
+- Luna
+- Guardian bloodlines
+- North
+characters:
+- id: C01
+  name: Lucan（隐世狼王）
+  aliases_and_titles:
+  - Lucan
+  - The King
+  - Wolf King
+  - Daddy
+  - Son-in-law
+  gender: male
+  voice_signature: 低沉磁性、微带沙哑且从容戏谑的青年男声，危机时刻依旧语调平稳。
+  visual_anchor: 深褐/黑色微卷短发，留有络腮胡茬，常穿黑色或墨绿色连帽斗篷配深棕色粗布/皮革内衬，情绪波动或动用力量时双眼曾闪过金色光芒。
+  persona_brief: 传说中隐姓埋名的狼王，看似毫无狼族气息的落魄平民，实则战力深不可测；表面散漫淡定，实则极度护短且宠爱女儿Mia，接受Selene求婚并随其回冰霜山谷应付家族试探与强敌入侵。
+- id: C02
+  name: Selene（冰霜山谷继承人）
+  aliases_and_titles:
+  - Selene
+  - My Lady
+  - Mommy
+  - Frost Valley daughter
+  - Princess of Frost Valley
+  gender: female
+  voice_signature: 清冷孤傲且带有优雅英音质感，面对家族危机与Lucan陷入险境时会转为焦急清脆。
+  visual_anchor: 浅金色或银白色长发常编成侧编发配银叶/星芒发饰，佩戴家族标志性的红宝石狼头项链；战斗时穿银色铠甲配白色皮草披肩，日常与宴会穿银灰/灰紫色露肩镶钻礼服。
+  persona_brief: Frost Valley Pack的继承人（冰霜山谷公主），性格坚毅果敢，为保住族群地位在比武招亲连胜百场后向Lucan求婚；虽嘴硬顾及家族颜面，内心已逐渐被Lucan吸引并极力在父母面前维护他。
+- id: C03
+  name: Mia（Lucan之女）
+  aliases_and_titles:
+  - Mia
+  - Little bastard
+  gender: female
+  voice_signature: 稚嫩清脆、天真直率的女童声，对父亲充满盲目崇拜。
+  visual_anchor: 5岁左右幼童，棕色双马尾辫，身穿米白色羊毛/毛领连帽短斗篷内搭深绿或深色连衣裙，常手持蜂蜜棒或棒棒糖。
+  persona_brief: Lucan的亲生女儿，古灵精怪且毫无畏惧，积极撮合Selene当自己妈妈，在外祖母质疑和反派Ryker Bane挑衅时毫不犹豫站出来维护父亲并嘲讽敌人。
+- id: C04
+  name: 冰霜山谷领主（Selene父亲）
+  aliases_and_titles:
+  - Alpha of Frost Valley
+  - Father
+  - father
+  gender: male
+  voice_signature: 浑厚低沉、具有压迫感的中年男声，实力受挫或被反噬时会流露沙哑惊恐。
+  visual_anchor: 50岁左右，灰白或棕色后梳短发与浓密花白络腮胡，身着厚重皮草领华丽王室黑皮甲长袍与金属腰封，常手持狼头权杖。
+  persona_brief: House Frost现任Alpha领主，起初表面客套实则用紫色Alpha魔力握手试探Lucan，反遭力量反噬后开始意识到Lucan的不凡，在抵御Ryker Bane入侵时被击伤。
+- id: C05
+  name: 冰霜山谷领主夫人（Selene母亲）
+  aliases_and_titles:
+  - Mother
+  - Mom
+  - Grandma
+  - mother-in-law
+  gender: female
+  voice_signature: 威严冷傲、锐利极具压迫感的中年女声。
+  visual_anchor: 45岁左右，棕色盘发头戴珍珠王冠，身穿银色雕花胸甲礼服配白色皮草披肩，佩戴同款红宝石狼头项链，发动异能时双目泛起蓝光。
+  persona_brief: House Frost女主人（Luna/王后），高傲严厉且看重血脉实力，极度嫌弃毫无狼族气息的Lucan配不上女儿，在餐桌借规矩发难并御使飞刀攻击Lucan，后在抵抗Ryker Bane时受伤。
+- id: C06
+  name: Ryker Bane（贝恩家族少主）
+  aliases_and_titles:
+  - Ryker Bane
+  - Alpha Trial Champion
+  gender: male
+  voice_signature: 嚣张跋扈、阴郁狂傲的青年男声。
+  visual_anchor: 22岁左右，黑发，面色阴冷孤傲，身穿黑色束腰皮革战斗服。
+  persona_brief: House Bane核心人物、三届Alpha试炼冠军，此前派手下Gorren逼婚失败后亲自率众入侵冰霜山谷，凭借诡异力量重伤Selene父母，企图强占Selene并伤害Mia时被Lucan瞬间制服。
+- id: C07
+  name: Gorren（贝恩家族第一勇士）
+  aliases_and_titles:
+  - Gorren
+  - First Warrior of House Bane
+  gender: male
+  voice_signature: 粗犷暴躁、充满嘶吼感的壮汉男声。
+  visual_anchor: 35岁左右，浓密红胡须，全身穿着黑色重型板甲，手持巨大石锤。
+  persona_brief: House Bane第一勇士，奉主人Ryker Bane之命在比武招亲擂台上强逼筋疲力尽的Selene出嫁，被Lucan一根手指击碎巨锤震慑全场。
+- id: C08
+  name: Cara（Selene侍从）
+  aliases_and_titles:
+  - Cara
+  - Selene's Attendant
+  gender: female
+  voice_signature: 急促忧虑、关切主人的年轻女声。
+  visual_anchor: 20岁左右，传统欧洲女仆平民装束，棕色背心内搭白色泡泡袖衬衫。
+  persona_brief: Selene的贴身侍从，在冰霜山谷瀑布湖畔照顾Selene并焦急提醒比武招亲面临的危机。
+locations:
+- id: LOC_01
+  name: 雪山崖边
+  visual_desc: 漆黑寒冷的风雪山路与陡峭雪崖，积雪没过脚踝，视野荒凉险峻，为Lucan父女归来及教训劫匪之地。
+- id: LOC_02
+  name: 冰霜山谷·瀑布湖畔
+  visual_desc: 冰霜山谷领地内的寒冷瀑布与湖泊岸边，环境清冷开阔，供Selene战前休憩及与侍从Cara交谈。
+- id: LOC_03
+  name: 村庄中央圆形格斗场
+  visual_desc: 冰霜山谷举办比武招亲的露天石砌圆形竞技场，中央为格斗擂台，外围环绕观战人群与高台席位。
+- id: LOC_04
+  name: 月神殿及殿外雪阶
+  visual_desc: 供奉月神的庄严石砌神殿，顶部设有新月形天窗将圣洁光束垂直投射至祭坛；殿外连接被白雪覆盖的石阶通向山谷。
+- id: LOC_05
+  name: Frost Valley城堡·外围与广场
+  visual_desc: 冰霜山谷城堡大门外围及开阔的石砌广场，背靠城堡主建筑，用于家族迎宾及Ryker Bane率众入侵的对峙冲突。
+- id: LOC_06
+  name: Frost Valley城堡·主殿
+  visual_desc: 城堡内部带有高挑哥特式拱窗的宏伟主殿，石砖地面宽阔，前后纵深明显，领主夫妇在此居高临下接见并试探Lucan。
+- id: LOC_07
+  name: Frost Valley城堡·石砌宴会餐厅
+  visual_desc: 城堡内部厚重石壁环绕的宴会大厅，中央设长条木石餐桌，主客座次分明，为晚宴御刀对峙及全员遇袭的核心室内空间。
+key_props:
+- id: P01
+  name: 狼头红宝石项链
+  owner_or_rel: C02, C05
+  symbolic_func: House Frost女性王室成员的家族信物与高贵血脉象征。
+- id: P02
+  name: 狼头权杖
+  owner_or_rel: C04
+  symbolic_func: 象征冰霜山谷Alpha领主的至高权威，在第三集被Lucan轻易捡起并钉入地砖，形成强烈的战力与权威反差。
+- id: P03
+  name: 蜂蜜棒 / 棒棒糖
+  owner_or_rel: C03
+  symbolic_func: Mia随身携带的零食，强化其天真无畏的萌娃特质，反衬周围残酷的战斗与权势压迫。
+- id: P04
+  name: 黑色重型石锤
+  owner_or_rel: C07
+  symbolic_func: Gorren的招牌重武器，第一集被Lucan单指击碎，作为展现男主顶级实力的直观载体。
+- id: P05
+  name: 月神誓言符文布带
+  owner_or_rel: C01, C02
+  symbolic_func: 第二集月神殿绑定血脉誓言的仪式道具，系结后二人胸口涌出星河般的红线，暗示二人命定伴侣的深厚羁绊。
+- id: P06
+  name: 银质餐刀与餐叉
+  owner_or_rel: C01, C05
+  symbolic_func: 第四、五集餐桌冲突核心道具，领主夫人以蓝眼异能御使群刀悬刺Lucan，却被其轻松以餐叉化解。
+episode_arcs:
+- episode_id: EP01
+  title: 狼王归来擂台破锤
+  duration_sec: 239.07
+  recap_overlap_sec: 0.0
+  pacing_pattern: 开篇高能揭开身份悬念，中段立住男女主强强人设，末尾通过实力打脸与惊人求婚将节奏推向顶点。
+  core_arc: 隐居狼王Lucan教训劫匪后带女儿 Mia 重返视野，并在比武招亲中救下力竭的Selene，因其实力震撼全场被当众求婚。
+  primary_twist_time: '03:15.4'
+  cliffhanger_time: '03:52.4'
+  beat_deltas:
+  - beat_id: B01
+    time: 00:00.0-00:37.6
+    func: hook_setup
+    plot_delta: 揭示Lucan狼王身份及深厚实力，确立其护女心切的人设。
+    relation_deltas: []
+  - beat_id: B02
+    time: 00:37.6-01:24.4
+    func: persona_contrast
+    plot_delta: 交代Selene继承权危机，确立其对狼王的寻找与不服输的斗志。
+    relation_deltas: []
+  - beat_id: B03
+    time: 01:24.5-01:50.0
+    func: hook_setup
+    plot_delta: 展示Selene强大的武力值与Moon Power。
+    relation_deltas: []
+  - beat_id: B04
+    time: 01:50.1-02:11.0
+    func: persona_contrast
+    plot_delta: Mia单方面确定了Selene作为“妈妈”的身份。
+    relation_deltas: []
+  - beat_id: B05
+    time: 02:11.1-02:44.9
+    func: cliffhanger_reversal
+    plot_delta: Gorren趁虚而入，Lucan为女出头决定下场参赛。
+    relation_deltas: []
+  - beat_id: B06
+    time: 02:44.9-03:08.9
+    func: verbal_confrontation
+    plot_delta: 众人的鄙视与Selene微妙的直觉形成冲突。
+    relation_deltas: []
+  - beat_id: B07
+    time: 03:08.9-03:22.9
+    func: power_reveal_first
+    plot_delta: Lucan展示碾压级的肉体力量，石锤被毁。
+    relation_deltas: []
+  - beat_id: B08
+    time: 03:22.9-03:43.4
+    func: climax_combat
+    plot_delta: Lucan彻底打败Gorren一行，确立场上唯一强者的地位。
+    relation_deltas: []
+  - beat_id: B09
+    time: 03:43.9-03:59.0
+    func: cliffhanger_reversal
+    plot_delta: Selene为了守护家族与获取强者支持，当众向身份成谜的Lucan求婚。
+    relation_deltas: []
+  continuity_hooks:
+  - Lucan会接受Selene的当众求婚吗？
+  - Selene是否会发现这个“无狼魂流浪汉”就是她苦寻的狼王？
+  - 贝恩家族在Gorren落败后会有怎样的报复行动？
+  - Mia会如何继续助攻这段契约婚姻？
+- episode_id: EP02
+  title: 月神立誓城堡试探
+  duration_sec: 128.13
+  recap_overlap_sec: 0.0
+  pacing_pattern: 仪式显圣确立羁绊 -> 萌娃调侃缓和转场 -> 城堡门前立威交锋 -> 主殿受辱与童言立旗 -> Alpha握手试探悬念收尾
+  core_arc: Lucan与Selene在月神殿缔结惊世血脉誓言后携Mia返回冰霜山谷城堡，顶住领主夫人的公开羞辱并正面迎击领主的Alpha威压试探。
+  primary_twist_time: '00:10.6'
+  cliffhanger_time: '02:04.0'
+  beat_deltas:
+  - beat_id: B01
+    time: 00:00.0-00:21.1
+    func: bond_initiation
+    plot_delta: Lucan与Selene通过了月神殿的血脉誓言仪式，且二人誓言之线的异常规模揭示了极强的命定羁绊，令祭司极度震惊。
+    relation_deltas:
+    - source_id: C01
+      target_id: C02
+      change: 契约关系正式确立，虽然Selene内心仍有隔阂，但仪式揭示了两人的灵魂深度契合。
+  - beat_id: B02
+    time: 00:21.1-00:34.1
+    func: persona_contrast
+    plot_delta: Mia的天真助攻让原本尴尬的关系略显活泼，但也揭示了Lucan与Selene依然是有名无实的盟友。
+    relation_deltas: []
+  - beat_id: B03
+    time: 00:34.1-00:47.1
+    func: silent_sabotage
+    plot_delta: Selene明确了契约的界限（仅是仪式而非真正的标记），并向Lucan发出了武力挑战。
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: Selene通过言语维持自己的强势地位，对Lucan的能力表示怀疑与试探。
+  - beat_id: B04
+    time: 00:47.1-01:02.0
+    func: hook_setup
+    plot_delta: 主角团到达敌意环伺的冰霜山谷城堡，Selene提前警告Lucan即将面对岳父岳母的残酷强者评判。
+    relation_deltas: []
+  - beat_id: B05
+    time: 01:02.0-01:10.0
+    func: persona_contrast
+    plot_delta: Lucan毫不畏惧冰霜家族的强者铁律并坦然迎战，Selene表面维持高冷不屑，实则对其淡定态度暗生探究。
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 由于Lucan的淡定态度，Selene虽嘴硬却对他产生了一丝探究欲。
+  - beat_id: B06
+    time: 01:10.0-01:15.0
+    func: hook_setup
+    plot_delta: Mia的调侃确认了她对Selene作为母亲角色的迅速接纳，并加深了Lucan的好父亲人设。
+    relation_deltas:
+    - source_id: C03
+      target_id: C02
+      change: Mia在内心已单方面确认Selene为母，并借父女玩笑将其拉入家庭圈。
+  - beat_id: B07
+    time: 01:15.0-01:25.5
+    func: hook_setup
+    plot_delta: 正式引见，家族冲突一触即发，卷轴象征着法律上的联姻既成事实。
+    relation_deltas:
+    - source_id: C02
+      target_id: C04
+      change: Selene顶住压力，正式向父权权威提出挑战，将平民带入家族核心。
+  - beat_id: B08
+    time: 01:25.5-01:47.0
+    func: persona_contrast
+    plot_delta: 领主夫人代表家族公开拒认Lucan，Mia的童言在大人眼中是谎言，实则是为后续反转埋下的真相伏笔。
+    relation_deltas:
+    - source_id: C05
+      target_id: C01
+      change: 夫人的极度蔑视将双方关系降至冰点。
+    - source_id: C03
+      target_id: C01
+      change: Mia对Lucan展现出绝对的崇拜与血脉自豪感。
+  - beat_id: B09
+    time: 01:47.0-02:08.1
+    func: cliffhanger_setup
+    plot_delta: 领主发起的必杀试探被Lucan正面接下，剧情进入高潮博弈点。
+    relation_deltas:
+    - source_id: C04
+      target_id: C01
+      change: 领主试图通过暴力确立阶级，却即将遭遇力量反噬。
+    - source_id: C02
+      target_id: C01
+      change: Selene下意识的阻拦暴露了她对Lucan安危的非理性关切。
+  continuity_hooks:
+  - 领主C04注入紫色Alpha威压的握手试探被Lucan正面接下，双方交握后的力量反噬结果待下集揭晓。
+  - 月神殿誓言仪式中涌现出如星河般的漫天红线，两人异常深厚的命定羁绊背后隐藏的真实血脉身份尚未揭开。
+  - 领主夫人C05极度鄙视毫无狼族气息的Lucan，后续家族内部必然还有更严苛的规矩发难与羞辱。
+- episode_id: EP03
+  title: 权杖钉地血脉反噬
+  duration_sec: 69.43
+  recap_overlap_sec: 0.0
+  pacing_pattern: 先是紧张的力量较量，随后转入两人较为柔和的私下交谈。
+  core_arc: Lucan 展示了压倒性的力量，让领主当众难堪，也拉近了他与 Selene 的距离。
+  primary_twist_time: '00:22.4'
+  cliffhanger_time: '01:06.6'
+  beat_deltas:
+  - beat_id: B01
+    time: 00:00.0-00:25.0
+    func: persona_contrast
+    plot_delta: 领主C04试图通过Alpha之力震慑Lucan失败，反而被Lucan体内更强大的神秘力量震慑并解除武装。
+    relation_deltas: []
+  - beat_id: B02
+    time: 00:25.0-00:33.5
+    func: silent_sabotage
+    plot_delta: 领主C04力量反噬导致能力暂时丧失，Lucan反客为主掌控了象征权威的权杖。
+    relation_deltas: []
+  - beat_id: B03
+    time: 00:33.5-00:50.5
+    func: persona_contrast
+    plot_delta: Lucan以绝对力量优势在不接触的情况下彻底羞辱了领主C04，确立了其在此场景的隐形掌控力。
+    relation_deltas:
+    - source_id: C04
+      target_id: C01
+      change: 由于力量被压制，由纯粹的蔑视转变为惊恐与仇恨交织的挫败感。
+  - beat_id: B04
+    time: 00:50.5-01:09.4
+    func: persona_contrast
+    plot_delta: Selene在私下场合流露出对Lucan的真情实感，但为了家族尊严在言语上依旧保持强硬。
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 好感度进一步提升，但处于极力否认和克制状态。
+  continuity_hooks:
+  - 领主会为这次受辱报复 Lucan 吗？
+  - 家族知道 Lucan 隐藏着这样的力量后会如何反应？
+  - Selene 会在什么时候承认自己对 Lucan 的感情？
+- episode_id: EP04
+  title: 晚宴飞刀御刃对峙
+  duration_sec: 90.7
+  recap_overlap_sec: 0.0
+  pacing_pattern: 前半段文戏铺垫家庭矛盾，中后段通过高频快切展现餐桌暗战，节奏由缓入急，最终以魔幻异能对峙收尾。
+  core_arc: 领主夫人因轻视Lucan而在晚宴发难，Lucan仅用餐叉便化解其飞刀攻击并予以后辈式调侃。
+  primary_twist_time: '01:09.1'
+  cliffhanger_time: '01:27.6'
+  beat_deltas:
+  - beat_id: B01
+    time: 00:00.0-00:16.8
+    func: persona_contrast
+    plot_delta: 确立Lucan在家族中的处境：虽有女儿相伴，但在Frost Valley高层眼中仍是不受欢迎的异类。
+    relation_deltas: []
+  - beat_id: B02
+    time: 00:16.8-00:37.1
+    func: hook_setup
+    plot_delta: 领主夫人不信丈夫的挫败，决定亲自使用武力/异能驱逐Lucan。
+    relation_deltas:
+    - source_id: C05
+      target_id: C01
+      change: 敌意由嫌弃升级为准备实质性的武力攻击
+  - beat_id: B03
+    time: 00:37.1-00:48.4
+    func: persona_contrast
+    plot_delta: Lucan公然通过违反礼仪来挑战领主夫人的权威。
+    relation_deltas: []
+  - beat_id: B04
+    time: 00:48.4-00:58.3
+    func: action_skirmish
+    plot_delta: 第一轮实质性攻击发生，Selene揭示了夫人的战力地位，强化危机感。
+    relation_deltas: []
+  - beat_id: B05
+    time: 00:58.3-01:21.8
+    func: skill_demonstration
+    plot_delta: Lucan展示了跨越层级的战斗技巧，将敌人的致命攻击转化为日常的“切肉”，造成极大的心理落差。
+    relation_deltas:
+    - source_id: C02
+      target_id: C01
+      change: 被Lucan表现出的惊人实力初步震慑，认知产生动摇
+  - beat_id: B06
+    time: 01:21.8-01:30.7
+    func: cliffhanger_reversal
+    plot_delta: 领主夫人不再隐藏实力，开启异能模式进行饱和式攻击，悬念锁定在Lucan如何应对刀阵。
+    relation_deltas: []
+  continuity_hooks:
+  - 领主夫人全功率开启Alpha异能，Lucan是否能继续仅凭餐具维持神秘平民身份？
+  - 面对波及女儿的刀阵威胁，Lucan是否会动用真正的狼王威压进行反制？
+  - 领主本人（C04）是否会在此时介入阻止这场致命对局？
+- episode_id: EP05
+  title: 强敌来袭单手擒凶
+  duration_sec: 113.45
+  recap_overlap_sec: 0.0
+  pacing_pattern: 先抑后扬、危机骤起并极速反转的高压爽感节奏：前半段承接餐桌暗战余波并穿插夫妻默契互动，中段反派破门强压制造全员溃败危机，结尾以隐世狼王瞬移擒凶达成震撼高潮。
+  core_arc: 卢肯轻描淡写化解岳母飞刀攻击后，贝恩家族少主瑞克·贝恩突袭城堡重伤冰霜领主夫妇并威胁女儿米娅，彻底激怒卢肯单手将其凌空锁喉制服。
+  primary_twist_time: '01:45.1'
+  cliffhanger_time: '01:50.1'
+  beat_deltas:
+  - beat_id: B01
+    time: 00:00.0-00:06.8
+    func: cliffhanger_reversal
+    plot_delta: 卢肯轻描淡写地化解了领主夫人的杀招，展现出深藏不露的防御力。
+    relation_deltas: []
+  - beat_id: B02
+    time: 00:06.8-00:11.4
+    func: persona_contrast
+    plot_delta: 冰霜领主开始正视卢肯，承认其并非泛泛之辈。
+    relation_deltas:
+    - source_id: C04
+      target_id: C01
+      change: 由于卢肯化解攻击，领主对其由轻视转为深度好奇与谨慎认可。
+  - beat_id: B03
+    time: 00:11.4-00:31.9
+    func: persona_contrast
+    plot_delta: 塞琳娜公开与母亲抗衡以保护卢肯，两人关系正式确立为生死契约。
+    relation_deltas: []
+  - beat_id: B04
+    time: 00:31.9-00:43.6
+    func: persona_contrast
+    plot_delta: 塞琳娜误以为是自己救了卢肯，卢肯顺势以‘夫人’相称，两人关系产生化学反应。
+    relation_deltas: []
+  - beat_id: B05
+    time: 00:43.6-00:54.8
+    func: hook_setup
+    plot_delta: 贝恩家族少主瑞克突袭城堡，冰霜山谷面临战争威胁。
+    relation_deltas: []
+  - beat_id: B06
+    time: 00:54.8-01:09.3
+    func: hook_setup
+    plot_delta: 瑞克透露其即将加冕至尊阿尔法的野心，并宣布要彻底吞并/驱逐冰霜山谷。
+    relation_deltas: []
+  - beat_id: B07
+    time: 01:09.3-01:30.0
+    func: cliffhanger_reversal
+    plot_delta: 反派瑞克展现实压倒性的恐怖力量，重伤领主夫妇，提出以塞琳娜为代价的交换条件。
+    relation_deltas: []
+  - beat_id: B08
+    time: 01:30.0-01:35.8
+    func: silent_sabotage
+    plot_delta: 反派将矛头指向卢肯，公开羞辱其平民身份。
+    relation_deltas:
+    - source_id: C06
+      target_id: C01
+      change: 由于卢肯身上毫无狼王气息，瑞克对其产生极度的不屑与轻蔑。
+  - beat_id: B09
+    time: 01:35.8-01:42.8
+    func: persona_contrast
+    plot_delta: 米娅的童言无忌激怒了瑞克，反派将杀意转向了孩子。
+    relation_deltas: []
+  - beat_id: B10
+    time: 01:42.8-01:53.4
+    func: cliffhanger_reversal
+    plot_delta: 卢肯因米娅遇袭彻底爆发，瞬间反压制反派，真正的狼王气息开始展露。
+    relation_deltas: []
+  continuity_hooks:
+  - 卢肯单手锁喉制服瑞克·贝恩后，冰霜领主夫妇与塞琳娜将如何面对其隐世狼王级别的恐怖实力
+  - 瑞克·贝恩被擒后是否会引出贝恩家族更大规模的报复，以及明日阿尔法试炼第四场对决的后续走向
+  - 塞琳娜与父母对卢肯真实身份的认知将发生怎样的颠覆

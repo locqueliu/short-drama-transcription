@@ -1,0 +1,511 @@
+{
+  "schema_version": "short_drama_ir_v2",
+  "episode_meta": {
+    "episode_id": "EP03",
+    "episode_num": 3,
+    "title": "晨起人空全城寻踪",
+    "duration_sec": 184.39,
+    "recap_overlap_sec": 3.5,
+    "pacing_pattern": "前段维持暧昧缓慢的情感流转，中段通过蒙太奇衔接时空，后段节奏陡然转为冷峻与悬疑",
+    "core_arc": "鹿鸣于与段休冥在酒店共度一夜后，鹿鸣于不辞而别，段休冥由动心转为由于被背叛感产生的强烈的征服欲，开启全城搜索",
+    "primary_twist_time": "02:15.6",
+    "cliffhanger_time": "03:03.1"
+  },
+  "appearing_character_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "appearing_location_ids": [
+    "LOC_04"
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "time_range": "00:00.0-00:32.4",
+      "location_id": "LOC_04",
+      "time_of_day": "night",
+      "narrative_func": "persona_contrast",
+      "camera_and_visual_style": "极近距离面部特写与手部特写切换，暖黄灯光营造私密暧昧氛围，景深极浅，强调两人肌肤相贴的触感",
+      "audio_atmosphere": "呼吸声清晰，背景伴随极弱的抒情电吉他旋律，语调低沉慵懒，充满试探性的张力",
+      "events": [
+        {
+          "t": "00:00.0-00:02.1",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "沉醉且温柔",
+          "content": "段休冥低头深吻躺在白枕上的鹿鸣于",
+          "is_recap_overlap": true
+        },
+        {
+          "t": "00:02.2-00:03.2",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "慵懒调侃的低音",
+          "content": "第一次啊？",
+          "is_recap_overlap": true
+        },
+        {
+          "t": "00:03.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "微弱且羞涩",
+          "content": "嗯。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:05.2-00:06.2",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "清冷微嗔",
+          "content": "这有什么好说的。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:10.2",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "霸道按压",
+          "content": "段休冥在枕边用力攥住鹿鸣于的手，手指紧紧扣入枕头",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:13.2-00:15.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "沙哑温柔",
+          "content": "你要是早说，我能温柔一点呢。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:18.2-00:19.2",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "慵懒回嘴",
+          "content": "不都一样。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:22.2-00:26.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "玩味挑衅",
+          "content": "你在床上也这么温柔啊？还是没吃饱饭？",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:28.7",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "强硬占有",
+          "content": "段休冥再次用力反握住鹿鸣于的手，十指交叉紧扣在枕上",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:30.7-00:31.7",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "低沉威胁带笑意",
+          "content": "你死定了。",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "鹿鸣于通过言语挑衅打破了事后的沉闷，展现出不服输的野性，段休冥对其兴趣愈发浓厚",
+      "relation_deltas": [
+        {
+          "source_id": "C02",
+          "target_id": "C01",
+          "change": "因发现对方是第一次而产生保护欲，并被对方的伶牙俐齿激起征服欲"
+        },
+        {
+          "source_id": "C01",
+          "target_id": "C02",
+          "change": "在极致亲密中仍保持言语上的攻击性，试图消解被支配的弱势感"
+        }
+      ]
+    },
+    {
+      "beat_id": "B02",
+      "time_range": "00:32.5-01:07.7",
+      "location_id": "LOC_04",
+      "time_of_day": "night",
+      "narrative_func": "hook_setup",
+      "camera_and_visual_style": "快切蒙太奇。包括穿衣的背影特写、镜中倒影的烛光、纠缠的手指及模糊的远景。色调从暖橘转为冷蓝，隐喻激情后的宁静与未知的变数",
+      "audio_atmosphere": "英文插曲《Just want to come alive》响起，节奏鼓点强烈，歌词表达渴望与重生的情感氛围",
+      "events": [
+        {
+          "t": "00:33.2",
+          "event_type": "sfx_or_bgm",
+          "actor_or_speaker_id": "ENV",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "BGM强起，充满律动感的欧美流行曲风，强化情欲张力",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:39.7-00:41.2",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": "雄性力量感",
+          "content": "段休冥赤裸上身的背部特写，肌肉线条分明，他正披上黑色睡袍",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:48.2-00:48.7",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "镜中倒影",
+          "content": "穿过前景跳动的烛光，画面远端镜子里映射出两人在床上的缠绵身影",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "00:54.2-00:55.7",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "紧紧攀附",
+          "content": "鹿鸣于的手在段休冥紧致的背部抓挠下压，指甲陷入皮肤",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:05.2-01:07.7",
+          "event_type": "action",
+          "actor_or_speaker_id": "ENV",
+          "target_id": null,
+          "tone_or_expression": "蓝调冷感",
+          "content": "视角移至窗外或门后，隔着带有蓝色滤镜的玻璃模糊俯瞰卧室内景",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "通过视听蒙太奇极度升华了两人的情欲互动，为后续两人的深度纠缠奠定情感基础",
+      "relation_deltas": []
+    },
+    {
+      "beat_id": "B03",
+      "time_range": "01:07.8-01:30.2",
+      "location_id": "LOC_04",
+      "time_of_day": "night",
+      "narrative_func": "silent_sabotage",
+      "camera_and_visual_style": "从全景拉近至依偎特写。开启台灯后，暖光重新覆盖冷蓝，特写镜头捕捉到段休冥眼中罕见的真诚与鹿鸣于的若有所思",
+      "audio_atmosphere": "音乐转为柔和的钢琴尾奏，低沉的人声打破寂静，带有某种神圣契约感的坦白",
+      "events": [
+        {
+          "t": "01:11.7-01:12.7",
+          "event_type": "offscreen_speech",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "试探且温柔",
+          "content": "能开灯吗？",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:14.2-01:15.2",
+          "event_type": "offscreen_speech",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "依恋感",
+          "content": "我想看看你。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:19.2",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": null,
+          "tone_or_expression": "从容",
+          "content": "鹿鸣于伸手按下床头灯开关，暖黄光线亮起",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:20.2-01:23.7",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "亲昵相依",
+          "content": "灯光下，鹿鸣于赤裸肩膀依偎在段休冥怀里，段休冥搂着她低头垂眸",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:28.7-01:30.2",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "极度真诚且低沉",
+          "content": "我也是第一次。",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "段休冥坦白自己也是第一次，消弭了两人的身份差距和对立感，建立了初步的共情联系",
+      "relation_deltas": [
+        {
+          "source_id": "C02",
+          "target_id": "C01",
+          "change": "卸下暗脉少主的防备与冷酷，展示内心最私密真实的一面"
+        },
+        {
+          "source_id": "C01",
+          "target_id": "C02",
+          "change": "对这个男人的认知产生偏移，从单纯的过客工具人转变为产生好奇的对象"
+        }
+      ]
+    },
+    {
+      "beat_id": "B04",
+      "time_range": "01:30.3-02:13.6",
+      "location_id": "LOC_04",
+      "time_of_day": "night",
+      "narrative_func": "persona_contrast",
+      "camera_and_visual_style": "极近距离的大特写与中景切换，暖黄色柔光背景，强调两人肌肤相贴的亲密感与暧昧氛围",
+      "audio_atmosphere": "柔和缠绵的背景音乐，人声低沉沙哑，夹杂着轻微的呼吸声，营造私密感",
+      "events": [
+        {
+          "t": "01:30.7-01:36.1",
+          "event_type": "action",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "惊讶后微甜的笑",
+          "content": "鹿鸣于睁开眼抬头看向段休冥，嘴角露出一抹意味深长的微笑，两人在床上相拥",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:36.6",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "低沉戏谑 / 侧颜特写",
+          "content": "你什么意思啊？",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:38.6",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "慵懒随性 / 睁眼对视",
+          "content": "喜欢啊。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:43.1-01:44.6",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "认真中带点好奇",
+          "content": "你连我是谁你都不知道，",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:45.6-01:47.1",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "低声强调",
+          "content": "你就喜欢。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:50.1-01:51.1",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "直白大胆 / 眼神拉丝",
+          "content": "吻技喜欢。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:54.6-01:56.1",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "极度好奇 / 贴面近景",
+          "content": "你到底什么性格？",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "01:57.6-01:58.6",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C01",
+          "target_id": "C02",
+          "tone_or_expression": "调皮而不走心",
+          "content": "人格分裂啊。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:01.1-02:03.1",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "热烈纠缠",
+          "content": "段休冥翻身亲吻鹿鸣于，两人在床上激烈拥吻",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:08.6-02:09.1",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "镜头特写段休冥戴着黑色耳钉与戒指的手按下床头灯开关，画面变暗",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "鹿鸣于与段休冥在酒精与叛逆情绪驱使下共度一夜，鹿鸣于对段休冥的身份毫不在意，只表现出对其“吻技”的兴趣",
+      "relation_deltas": [
+        {
+          "source_id": "C02",
+          "target_id": "C01",
+          "change": "被女方的大胆与变幻莫测的性格吸引，产生强烈的征服欲与好奇心"
+        },
+        {
+          "source_id": "C01",
+          "target_id": "C02",
+          "change": "仅将其视为一时的欢愉对象，并未打算建立真实情感连接"
+        }
+      ]
+    },
+    {
+      "beat_id": "B05",
+      "time_range": "02:13.7-03:04.3",
+      "location_id": "LOC_04",
+      "time_of_day": "day",
+      "narrative_func": "hook_setup",
+      "camera_and_visual_style": "清冷的蓝调晨光通过磨砂玻璃映射，与前一段的暖色形成对比。从浴室门口到卧室大床的全景平移，展现空旷寂寥感",
+      "audio_atmosphere": "BGM转为略带悬疑与爵士节奏的抒情乐，打火机的咔哒声打破寂静",
+      "events": [
+        {
+          "t": "02:13.7-02:14.1",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "自然放松 / 画外音",
+          "content": "我冲完了，",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:14.6-02:15.6",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C01",
+          "tone_or_expression": "期待 / 走出浴室",
+          "content": "一起去吃饭。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:15.6-02:22.6",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "段休冥身穿黑底银格纹浴袍走出，用毛巾擦脸。当他走向大床时，发现床上空无一人，被褥凌乱",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:23.1-02:25.1",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": "自嘲且不满",
+          "content": "睡完我穿上裙子就跑，",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:25.6-02:27.1",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": "冷笑 / 侧头特写",
+          "content": "真绝情啊。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:35.1-02:40.1",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "段休冥坐在单人沙发上，拿出一支细长香烟点燃，烟雾缭绕中眼神变得冷冽睿智",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:40.1",
+          "event_type": "sfx_or_bgm",
+          "actor_or_speaker_id": "ENV",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "打火机点火的“嚓”声清脆，节奏转重",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:47.1-02:48.1",
+          "event_type": "action",
+          "actor_or_speaker_id": "C02",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "段休冥拿起手机，拨通电话",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:49.6-02:50.6",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C03",
+          "tone_or_expression": "命令口气",
+          "content": "喂。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "02:52.6-02:54.1",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C03",
+          "tone_or_expression": "威严不容置疑 / 仰拍全景",
+          "content": "帮我找一个人。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "03:00.6-03:01.6",
+          "event_type": "spoken",
+          "actor_or_speaker_id": "C02",
+          "target_id": "C03",
+          "tone_or_expression": "冷峻 / 画面扫向空床特写",
+          "content": "一个女人。",
+          "is_recap_overlap": false
+        },
+        {
+          "t": "03:03.1",
+          "event_type": "onscreen_text",
+          "actor_or_speaker_id": "ENV",
+          "target_id": null,
+          "tone_or_expression": null,
+          "content": "画面正中出现书法字体“未完待续”",
+          "is_recap_overlap": false
+        }
+      ],
+      "plot_state_delta": "鹿鸣于趁段休冥洗澡时悄然离开，段休冥醒后发现被“始乱终弃”，随即动用家族势力搜寻这名神秘女子",
+      "relation_deltas": [
+        {
+          "source_id": "C02",
+          "target_id": "C01",
+          "change": "由于鹿鸣于的这种“利用完即弃”的行为，段休冥对其产生了强烈的占有欲，将其定为必须找回的猎物"
+        }
+      ]
+    }
+  ],
+  "continuity_hooks": [
+    "段休冥动用暗脉势力全城搜寻，鹿鸣于是否能成功掩藏身份？",
+    "鹿鸣于离开后会回到鹿家面对何种责难？",
+    "段休冥口中的“我也是第一次”是否会成为两人未来关系的伏笔？"
+  ]
+}
